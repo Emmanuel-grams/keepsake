@@ -1,0 +1,1043 @@
+#name	日本語
+# Keepsake in 日本語: a draft, to be checked by someone whose language it is. English, a tab, then the words in
+# this language; \n is a new line. Keep %1, %2… and {name}, {date}, {time}, {clipboard} as they are.
+All files (*)	すべてのファイル (*)
+Backed up: %1 items	バックアップしました：%1 件
+Backed up: 1 item	バックアップしました：1 件
+Close	閉じる
+It happened %1 times since Keepsake last said so. This is the newest report.	Keepsake が前回お知らせしてから %1 回起きました。これは最新のレポートです。
+Keepsake backups (*.keepsake)	Keepsake のバックアップ (*.keepsake)
+Keepsake couldn't make its backup	Keepsake はバックアップを作成できませんでした
+Keepsake stopped unexpectedly	Keepsake が予期せず停止しました
+Open folder	フォルダーを開く
+Report the problem…	問題を報告…
+Restore from a backup	バックアップから復元
+Settings	設定
+Sorry about that. Nothing you copied was lost, apart from what was copied in the last moment. Keepsake kept a short report of where it was; it has nothing you copied in it.	申し訳ありません。コピーしたものは、最後の一瞬にコピーしたもの以外は失われていません。Keepsake はどこで止まったかの短いレポートを保存しました。コピーしたものは含まれていません。
+The backup couldn't be made. %1	バックアップを作成できませんでした。%1
+The backup password has to be set again on this PC, in Settings › Backups.	この PC でバックアップのパスワードをもう一度設定する必要があります（設定 › バックアップ）。
+The folder %1 isn't there. Is its drive connected?	フォルダー %1 が見つかりません。ドライブは接続されていますか？
+The page for reporting problems couldn't be opened.	問題を報告するページを開けませんでした。
+The report	レポート
+Unlock Keepsake first, then back it up.	先に Keepsake のロックを解除してから、バックアップしてください。
+Unlock Keepsake first.	先に Keepsake のロックを解除してください。
+What happened, and what were you doing just before?	何が起きましたか？その直前に何をしていましたか？
+%1 times	%1 回
+, %1 lines	、%1 行
+All of it	全体
+Asks for	入力を求める項目
+Choose an item to see all of it here.	項目を選ぶと、ここに全体が表示されます。
+Copied	コピー済み
+Copy	コピー
+Copy as plain text	書式なしテキストとしてコピー
+Copy text	テキストをコピー
+Copy the text in the picture	画像内のテキストをコピー
+Delete	削除
+Details	詳細
+Edit	編集
+First copied	最初のコピー
+From	コピー元
+Hidden, because it looks like %1. It can still be copied without being shown.	%1のように見えるため非表示です。表示せずにコピーすることはできます。
+Hide the details	詳細を隠す
+It isn't secret	秘密ではありません
+Kept	保持
+Kept, because it's pinned	ピン留めされているため保持
+Loading…	読み込み中…
+Name	名前
+Nothing chosen	何も選ばれていません
+Private window	プライベート ウィンドウ
+Put it on the clipboard	クリップボードに置く
+Saved	保存済み
+Show it	表示する
+Site	サイト
+Size	サイズ
+Snippet	スニペット
+Tags	タグ
+This picture couldn't be read.	この画像を読み取れませんでした。
+Used	使用回数
+Without the formatting	書式なし
+%1 of %2 ticked	%2 件中 %1 件にチェック
+%1 of them are left out	そのうち %1 件は除外されます
+.keepsake: encrypted, and only Keepsake opens it	.keepsake：暗号化され、Keepsake でのみ開けます
+1 of them is left out	そのうち 1 件は除外されます
+A table for Excel and the like	Excel などで使える表
+Add the tag %1	タグ %1 を追加
+All	すべて
+Anyone who opens a %1 file can read it. Pictures and hidden items are left out.	%1 ファイルを開く人は誰でも読めます。画像と非表示の項目は除外されます。
+Anyone with the file and Keepsake, on any PC	ファイルと Keepsake があれば、どの PC でも誰でも
+Anyone with the password, on any PC	パスワードを知っていれば、どの PC でも誰でも
+Both	両方
+Cancel	キャンセル
+Change it, then save it in its place, or as a new item beside the one you have.	変更して、元の場所に保存するか、今の項目の横に新しい項目として保存します。
+Dear {name},\n\nThank you for your message of {date}.	{name} 様\n\n{date} のご連絡ありがとうございます。
+Easy to guess	推測されやすい
+Encrypted twice, with AES-256 and ChaCha20. Only Keepsake opens .keepsake files, and only with this password. Without it, nobody can get it back.	AES-256 と ChaCha20 で二重に暗号化されます。.keepsake ファイルを開けるのは Keepsake だけで、このパスワードが必要です。パスワードがなければ誰も復元できません。
+Encrypted twice, with AES-256 and ChaCha20. Only Keepsake, signed in to this Windows account, opens it.	AES-256 と ChaCha20 で二重に暗号化されます。この Windows アカウントにサインインした Keepsake だけが開けます。
+Erase and reset	消去してリセット
+Erase it	消去する
+Export	エクスポート
+Export without password…	パスワードなしでエクスポート…
+Export…	エクスポート…
+Fair	普通
+Fill in	入力
+Find items	項目を検索
+Good	良い
+Hidden item	非表示の項目
+Hide the password	パスワードを隠す
+In use	使用中
+It asks for: %1	入力を求める項目：%1
+It stays on this PC just as it is, locked with the old password. Only that password opens it: if you remember it, open it from Settings › Privacy and security, and its items come back.	古いパスワードでロックされたまま、この PC にそのまま残ります。開けるのはそのパスワードだけです。覚えていれば、設定 › プライバシーとセキュリティから開くと、項目が戻ってきます。
+It's overwritten and deleted from this PC. Nobody can ever read it again, not even with the old password.	上書きされ、この PC から削除されます。古いパスワードがあっても、もう誰も読めません。
+It's pasted just as it is.	そのまま貼り付けられます。
+Items to export	エクスポートする項目
+Keep it locked	ロックしたままにする
+Keepsake	Keepsake
+Kind of file	ファイルの種類
+Leave out pinned	ピン留めを除く
+My Windows account	自分の Windows アカウント
+New password	新しいパスワード
+No item has a tag yet	タグの付いた項目はまだありません
+No password	パスワードなし
+Nobody can open your history without its password, not even Keepsake, so it can't be recovered. Start again with a new password, and choose what happens to the history you have now.	履歴はパスワードがなければ Keepsake でも開けないため、復元できません。新しいパスワードで始め直し、今の履歴をどうするか選んでください。
+None	なし
+Not encrypted with a password: anyone who has the file can open it in Keepsake, on any PC. Hidden items are left out.	パスワードで暗号化されません。ファイルを持っている人は誰でも、どの PC の Keepsake でも開けます。非表示の項目は除外されます。
+Only %1 tags	タグ %1 のみ
+Only tags	タグのみ
+Only you, on this Windows account, and only with the password	この Windows アカウントで、パスワードを使うあなただけ
+Only you, signed in to this Windows account	この Windows アカウントにサインインしたあなただけ
+Open	開く
+Password	パスワード
+Picture	画像
+Plain text that other programs can read	ほかのプログラムでも読める書式なしテキスト
+Reply to a customer	お客様への返信
+Reset password	パスワードをリセット
+Reset the password	パスワードのリセット
+Save	保存
+Save as new	新規として保存
+Show the password	パスワードを表示
+Strong	強い
+Tags, separated by commas	タグ（カンマ区切り）
+Text	テキスト
+That's one of the passwords people guess first. Choose another.	最初に推測されるパスワードの一つです。別のものを選んでください。
+The same password again	同じパスワードをもう一度
+The two passwords aren't the same.	2 つのパスワードが一致しません。
+Tick every item shown	表示中の項目をすべてチェック
+Tick only the items with the tags you choose	選んだタグの付いた項目だけをチェック
+Tick the items to put in the file, then choose what kind of file it is and who can open it.	ファイルに入れる項目にチェックを付け、ファイルの種類と開ける人を選んでください。
+Untick every item shown	表示中の項目のチェックをすべて外す
+Untick the pinned ones	ピン留めのチェックを外す
+Use at least 8 characters.	8 文字以上にしてください。
+Use more than one or two different characters.	1 種類や 2 種類だけでなく、いろいろな文字を使ってください。
+What goes in its place, for each of these:	それぞれの代わりに入れる内容：
+Who can open it	開ける人
+With pictures	画像を含める
+Words in braces, like {name}, are asked for each time you use it. {date}, {time} and {clipboard} fill themselves in.	{name} のように波かっこで囲んだ言葉は、使うたびに入力を求められます。{date}、{time}、{clipboard} は自動で入ります。
+Words to find it by: search for #work, or choose a tag in the filter. Separate them with commas.	探すための言葉：#仕事 で検索するか、フィルターでタグを選びます。カンマで区切ってください。
+work, code, address	仕事, コード, 住所
+Your history now	今の履歴
+ and %1 more	 ほか %1 件
+%1 characters	%1 文字
+%1 files	%1 個のファイル
+%1 min ago	%1 分前
+(only spaces)	（スペースのみ）
+1 character	1 文字
+1 file	1 個のファイル
+Colour	色
+File	ファイル
+Files	ファイル
+Formatted text	書式付きテキスト
+Just now	たった今
+Link	リンク
+Today %1	今日 %1
+Yesterday %1	昨日 %1
+%1 is taken by another app. Choose another shortcut to paste the next one in Settings › General.	%1 は別のアプリが使っています。設定 › 全般 で、次を貼り付けるショートカットを別のものにしてください。
+All %1 pasted	%1 件すべて貼り付けました
+Any app	すべてのアプリ
+Any tag or none	どのタグでも、タグなしでも
+Any time	いつでも
+Clear filters	フィルターをクリア
+Copied %1 files	%1 個のファイルをコピーしました
+Copied %1 lines, starting with “%2”	%1 行をコピーしました（「%2」から）
+Copied a picture	画像をコピーしました
+Copied any time	コピー日時：すべて
+Copied “%1”	「%1」をコピーしました
+Copied. It looks like %1, so it stays hidden.	コピーしました。%1のようなので非表示にします。
+Couldn't look for a new version: %1.	新しいバージョンを確認できませんでした：%1。
+Downloading the new version… %1%	新しいバージョンをダウンロード中… %1%
+Downloading version %1…	バージョン %1 をダウンロード中…
+Downloading version %1… %2%	バージョン %1 をダウンロード中… %2%
+Edit snippet	スニペットを編集
+Filter	フィルター
+Filter: %1	フィルター：%1
+From %1	%1 から
+From any app	すべてのアプリから
+Hidden items can't be edited. If it's harmless, choose “It isn't secret” first.	非表示の項目は編集できません。問題なければ、先に「秘密ではありません」を選んでください。
+Install	インストール
+Install version %1?	バージョン %1 をインストールしますか？
+Installing version %1…	バージョン %1 をインストール中…
+Install…	インストール…
+Keepsake closes while it's installed, and starts again after. Your history and settings stay as they are.	インストール中は Keepsake が閉じ、その後また起動します。履歴と設定はそのままです。
+Last %1 days	過去 %1 日
+Looking for a new version…	新しいバージョンを確認中…
+New snippet	新しいスニペット
+No tags yet. %1 gives the chosen items some.	まだタグはありません。%1 で選んだ項目にタグを付けられます。
+No tags yet. “Tags…” in an item's menu gives it some.	まだタグはありません。項目のメニューの「タグ…」でタグを付けられます。
+No text was found in this picture. In another language? Add it in Settings › General.	この画像にテキストは見つかりませんでした。別の言語ですか？ 設定 › 全般 で追加してください。
+No text was found there. In another language? Add it in Settings › General.	そこにテキストは見つかりませんでした。別の言語ですか？ 設定 › 全般 で追加してください。
+Nothing copied yet	まだ何もコピーされていません
+Only text, links and colours can be edited.	編集できるのはテキスト、リンク、色だけです。
+Paste	貼り付け
+Pasting %1 items one after another, in the order they were copied. Press %2 in any app for each next one.	%1 件をコピーした順に 1 つずつ貼り付けます。どのアプリでも %2 を押すと次が貼り付けられます。
+Pasting one after another stopped	順番の貼り付けを終了しました
+Pictures can't be joined. Choose text, links or files.	画像は結合できません。テキスト、リンク、ファイルを選んでください。
+Reading the text in the picture…	画像内のテキストを読み取り中…
+Reading the text…	テキストを読み取り中…
+Recording is paused, so it isn't kept.	記録が一時停止中のため、保持されません。
+Saved as a new item. Enter pastes it.	新しい項目として保存しました。Enter で貼り付けます。
+Saved. Enter pastes it.	保存しました。Enter で貼り付けます。
+Show only what came from one app, has a tag, or was copied lately	特定のアプリから来たもの、タグの付いたもの、最近コピーしたものだけを表示
+Showing only: %1	表示中：%1 のみ
+Since yesterday	昨日から
+Snippet saved	スニペットを保存しました
+Snippet saved. Its blanks are filled in each time you use it.	スニペットを保存しました。空欄は使うたびに入力されます。
+Stop	停止
+Tagged #%1	タグ #%1 を付けました
+That couldn't be put on the clipboard. Another app may be using it; try again.	クリップボードに置けませんでした。別のアプリが使っている可能性があります。もう一度お試しください。
+The first of %1 is on the clipboard. Paste it, then press %2 for each next one.	%1 件の最初の 1 つがクリップボードにあります。貼り付けたら、%2 を押すたびに次が入ります。
+The installer couldn't be started.	インストーラーを起動できませんでした。
+The new version couldn't be downloaded: %1.	新しいバージョンをダウンロードできませんでした：%1。
+The picture can't be read from the disk.	ディスクから画像を読み取れません。
+The screen couldn't be read. Try again.	画面を読み取れませんでした。もう一度お試しください。
+The text couldn't be copied. Try again.	テキストをコピーできませんでした。もう一度お試しください。
+The text in the picture is copied, and kept as a new item	画像内のテキストをコピーし、新しい項目として保持しました
+The text is kept as a new item, but couldn't be copied.	テキストは新しい項目として保持しましたが、コピーできませんでした。
+Today	今日
+Unlocking…	ロックを解除中…
+Version %1 couldn't be downloaded: %2.	バージョン %1 をダウンロードできませんでした：%2。
+Version %1 is ready to install	バージョン %1 をインストールできます
+Version %1 is ready to install.	バージョン %1 をインストールできます。
+Version %1 is ready to install. Open Keepsake to install it.	バージョン %1 をインストールできます。Keepsake を開いてインストールしてください。
+Windows can't read text yet. Add a language in Settings › General › Languages it reads.	Windows はまだテキストを読み取れません。設定 › 全般 › 読み取る言語 で言語を追加してください。
+Windows Hello couldn't open Keepsake. Enter your password.	Windows Hello で Keepsake を開けませんでした。パスワードを入力してください。
+Windows Hello isn't available right now. Enter your password.	Windows Hello は今使えません。パスワードを入力してください。
+Windows Hello was set up anew, so it no longer opens Keepsake. Enter your password, then turn it on again in Settings › Privacy and security.	Windows Hello が設定し直されたため、Keepsake を開けなくなりました。パスワードを入力してから、設定 › プライバシーとセキュリティ でもう一度オンにしてください。
+With any tag or none	どのタグでも、タグなしでも
+You have the newest version	最新バージョンです
+Part of the history couldn't be read. A copy of the file was put aside.	履歴の一部を読み取れませんでした。ファイルのコピーを別に保存しました。
+Hidden item, looks like %1, %2	非表示の項目、%1のようです、%2
+Picture, %1, %2	画像、%1、%2
+%1 items merged into a new one, at the top	%1 件を新しい 1 件にまとめ、一番上に置きました
+%1 taken out, %2 added.	%1 削除、%2 追加。
+%1 tracking parts taken out. The clean link is copied.	追跡用の部分を %1 個削除しました。きれいなリンクをコピーしました。
+%1 words	%1 語
+%1 words added.	%1 語を追加。
+%1 words taken out.	%1 語を削除。
+1 tracking part taken out. The clean link is copied.	追跡用の部分を 1 個削除しました。きれいなリンクをコピーしました。
+1 word	1 語
+1 word added.	1 語を追加。
+1 word taken out.	1 語を削除。
+an app	アプリ
+Anyone who can see your screen, or a photo of it, can read this code.	画面やその写真を見た人は誰でもこのコードを読み取れます。
+Changed, kept as a new item, and copied	変更し、新しい項目として保持してコピーしました
+Choose two or more texts, links or files to merge. Pictures can't be merged.	結合するテキスト、リンク、ファイルを 2 つ以上選んでください。画像は結合できません。
+Compare	比較
+Copy picture	画像をコピー
+Done	完了
+For %1 minutes	%1 分間
+For 1 hour	1 時間
+From the older item to the newer one. What was taken out is struck through; what was added is underlined.	古い項目から新しい項目への変化です。削除された部分は取り消し線、追加された部分は下線で示します。
+Hidden: it looks like %1.	非表示：%1のようです。
+It couldn't be saved there. Choose another folder.	そこには保存できませんでした。別のフォルダーを選んでください。
+It looks like %1. In a file it isn't encrypted: anyone who can open the file can read it.	%1のようです。ファイル内では暗号化されないため、ファイルを開ける人は誰でも読めます。
+It's kept as a new item, but couldn't be copied. Try again.	新しい項目として保持しましたが、コピーできませんでした。もう一度お試しください。
+It's too long for a QR code: at most %1 letters fit, fewer in other alphabets.	QR コードには長すぎます。入るのは最大 %1 文字で、ほかの文字体系ではさらに少なくなります。
+JPEG picture (*.jpg *.jpeg)	JPEG 画像 (*.jpg *.jpeg)
+Newer: %1, from %2	新しい方：%1、%2 から
+Nothing to change: it's like that already.	変更するものはありません。すでにそうなっています。
+Nothing to take out of this link.	このリンクから削除するものはありません。
+Older: %1, from %2	古い方：%1、%2 から
+Only spaces, line breaks or punctuation differ.	違いはスペース、改行、句読点だけです。
+Pause for %1 minutes	%1 分間一時停止
+Pause for 1 hour	1 時間一時停止
+Pause recording	記録を一時停止
+Pause until I turn it back on	再開するまで一時停止
+Picture %1	画像 %1
+PNG picture (*.png)	PNG 画像 (*.png)
+Point your phone's camera at the code. A link opens in its browser; text can be copied there.	スマートフォンのカメラをコードに向けてください。リンクはブラウザーで開き、テキストはそこでコピーできます。
+QR code	QR コード
+Resume recording	記録を再開
+Save anyway	このまま保存
+Save as file	ファイルとして保存
+Save it as a file?	ファイルとして保存しますか？
+Save picture…	画像を保存…
+Save the QR code	QR コードを保存
+Saved as %1	%1 として保存しました
+Send to your phone	スマートフォンに送る
+Text (*.txt)	テキスト (*.txt)
+The differences	違い
+There's no item %1.	項目 %1 はありません。
+They're the same.	同じです。
+Until I turn it back on	再開するまで
+Web page, with its formatting (*.html)	Web ページ（書式付き） (*.html)
+%1 belongs to Windows. Choose another.	%1 は Windows のものです。別のものを選んでください。
+%1 copies, pastes or undoes in the search and the list. Choose another.	%1 は検索欄とリストでのコピー、貼り付け、元に戻すに使われます。別のものを選んでください。
+%1 moves through the list or edits the search. Choose another.	%1 はリストの移動や検索の編集に使われます。別のものを選んでください。
+%1 types in the search. Use it with Ctrl or Alt.	%1 は検索欄への入力になります。Ctrl か Alt と組み合わせてください。
+Keys with Win belong to Windows here. Use Ctrl or Alt.	ここでは Win を使うキーは Windows のものです。Ctrl か Alt を使ってください。
+Use Ctrl or Alt with the numbers, so they can still be typed in the search.	数字は Ctrl か Alt と組み合わせてください。そうすれば検索欄に数字を入力できます。
+Use it with Win, Ctrl or Alt, so it doesn't get in the way of typing in other apps.	Win、Ctrl、Alt のいずれかと組み合わせてください。ほかのアプリでの入力の邪魔になりません。
+After “Paste one after another”, press it in any app for each next item.	「順番に貼り付け」の後、どのアプリでも押すたびに次の項目を貼り付けます。
+Clear the search, or go back	検索をクリア、または戻る
+Copy the text in a picture	画像内のテキストをコピー
+Drag over any part of the screen, or click a window, and the text there is copied.	画面の好きな部分をドラッグするか、ウィンドウをクリックすると、そこのテキストがコピーされます。
+Edit the text before pasting it	貼り付ける前にテキストを編集
+Paste or copy one of the first nine	最初の 9 件のどれかを貼り付けまたはコピー
+Paste or copy the chosen item	選んだ項目を貼り付けまたはコピー
+Paste the next one	次を貼り付け
+Pin or unpin	ピン留め／解除
+Press it in any app: Keepsake comes up with the search ready, and Enter pastes what you chose.	どのアプリでも押せます。Keepsake が検索できる状態で開き、Enter で選んだものを貼り付けます。
+Press the keys with a number. Hold them to see the numbers.	数字と一緒にキーを押します。押し続けると数字が表示されます。
+Quick list at the text cursor	テキスト カーソルの位置にクイック リスト
+Show or hide the details	詳細を表示／非表示
+The same, as plain text	同じ操作を書式なしテキストで
+%1 hidden as secret	%1 件を秘密として非表示
+%1 is taken by another app. Choose another shortcut in Settings.	%1 は別のアプリが使っています。設定で別のショートカットを選んでください。
+%1 items	%1 件
+%1 items brought back from the old history. Its file was erased.	古い履歴から %1 件を戻しました。そのファイルは消去しました。
+%1 items deleted	%1 件を削除しました
+%1 items imported with their dates and times	%1 件を日時付きでインポートしました
+%1 minutes	%1 分
+%1 more wrong ones erase the history.	あと %1 回間違えると履歴が消去されます。
+%1 of %2	%2 件中 %1 件
+%1 seconds	%1 秒
+%1 were here already	%1 件はすでにありました
+1 item	1 件
+1 item brought back from the old history. Its file was erased.	古い履歴から 1 件を戻しました。そのファイルは消去しました。
+1 item imported with its date and time	1 件を日時付きでインポートしました
+1 minute	1 分
+1 second	1 秒
+1 was here already	1 件はすでにありました
+After %1 wrong passwords in a row, the history was erased, as set in Settings.	パスワードを %1 回続けて間違えたため、設定どおり履歴を消去しました。
+Back again	元に戻しました
+Back to the history	履歴に戻る
+Change text	テキストを変更
+Clear	クリア
+Clear history…	履歴をクリア…
+Clear the history?	履歴をクリアしますか？
+Click “Paused” at the bottom to go on, and what you copy appears here.	下の「一時停止中」をクリックすると再開し、コピーしたものがここに表示されます。
+Clipboard history %1	クリップボードの履歴 %1
+Copied as plain text	書式なしテキストとしてコピーしました
+Copied. The clipboard is cleared in %1 seconds.	コピーしました。%1 秒後にクリップボードを空にします。
+Copy from screen	画面からコピー
+Copy something in any app and it appears here.	どのアプリでも何かをコピーすると、ここに表示されます。
+Copy something in any app and it appears here. Open Keepsake from anywhere with %1.	どのアプリでも何かをコピーすると、ここに表示されます。%1 でどこからでも Keepsake を開けます。
+Copy text from the screen	画面からテキストをコピー
+Copy the text in any part of the screen, also where it can't be selected	画面のどこからでもテキストをコピー（選択できない場所も）
+Copy the text in it	中のテキストをコピー
+Copy together	まとめてコピー
+Copy without tracking	追跡なしでコピー
+CSV (*.csv)	CSV (*.csv)
+Delete %1 items	%1 件を削除
+Deleted	削除しました
+Each on a line of its own	1 件ずつ別の行に
+Edit snippet…	スニペットを編集…
+Edit…	編集…
+Encrypted	暗号化済み
+Encrypted twice, with AES-256 and ChaCha20. It opens only with your password, on your Windows account.	AES-256 と ChaCha20 で二重に暗号化されています。あなたの Windows アカウントで、パスワードを使う場合だけ開けます。
+Encrypted twice, with AES-256 and ChaCha20. Only your Windows account can open it.	AES-256 と ChaCha20 で二重に暗号化されています。あなたの Windows アカウントだけが開けます。
+Enter the password it was locked with. Its items come back into your history, with their dates and times, and the old file is erased.	ロックに使ったパスワードを入力してください。項目は日時とともに履歴に戻り、古いファイルは消去されます。
+Enter your password to see your history. %1 new copies are waiting.	履歴を見るにはパスワードを入力してください。新しいコピーが %1 件待っています。
+Enter your password to see your history. 1 new copy is waiting.	履歴を見るにはパスワードを入力してください。新しいコピーが 1 件待っています。
+Enter your password to see your history. What you copy is still recorded.	履歴を見るにはパスワードを入力してください。コピーしたものは引き続き記録されています。
+Enter your password.	パスワードを入力してください。
+Erase everything	すべて消去
+Erase everything?	すべて消去しますか？
+Everything except your %1 pinned items and your snippets is erased from this PC. This can't be undone.	ピン留めした %1 件とスニペット以外は、すべてこの PC から消去されます。元に戻せません。
+Everything in “%1” is here already.	「%1」の内容はすべてすでにあります。
+Everything is erased	すべて消去しました
+Everything you copied is erased from this PC. Snippets stay. This can't be undone.	コピーしたものはすべてこの PC から消去されます。スニペットは残ります。元に戻せません。
+Everything you copy is kept. Click to pause it for a while.	コピーしたものはすべて保持されます。クリックすると一時停止できます。
+Export %1 items…	%1 件をエクスポート…
+Export history	履歴をエクスポート
+Export the history	履歴のエクスポート
+Exported to “%1”	「%1」にエクスポートしました
+Forgot the password?	パスワードを忘れた場合
+History	履歴
+Import	インポート
+Import entries with their dates and times	項目を日時付きでインポート
+Import…	インポート…
+JSON (*.json)	JSON (*.json)
+Keep on top	常に手前に表示
+Keepsake asks for it when it starts and after it locks.	Keepsake の起動時とロック後に入力を求められます。
+Keepsake export (*.keepsake)	Keepsake のエクスポート (*.keepsake)
+Keepsake is locked	Keepsake はロックされています
+Keepsake: %1 of %2 pasted. %3 pastes the next one.	Keepsake：%2 件中 %1 件を貼り付けました。%3 で次を貼り付けます。
+Keepsake: recording is paused	Keepsake：記録は一時停止中です
+Keepsake: recording is paused until %1	Keepsake：%1 まで記録を一時停止中です
+Lock	ロック
+Lock (set a password first)	ロック（先にパスワードを設定）
+Maximize	最大化
+Merge into one item	1 つの項目にまとめる
+Minimize	最小化
+More	その他
+More kinds	その他の種類
+New password set. The old history is kept, locked with the old password, in Settings › Privacy and security.	新しいパスワードを設定しました。古い履歴は古いパスワードでロックされたまま、設定 › プライバシーとセキュリティ に残っています。
+New password set. The old history was erased for good.	新しいパスワードを設定しました。古い履歴は完全に消去しました。
+No snippets yet. %1 makes one: text with a name, to use again. Write {name} where something should be filled in each time.	まだスニペットはありません。%1 で作成できます。名前の付いた、再利用できるテキストです。毎回入力したい場所には {name} と書いてください。
+No snippets yet. “Save as snippet…” in an item's menu makes one: text with a name, to use again. Write {name} where something should be filled in each time.	まだスニペットはありません。項目のメニューの「スニペットとして保存…」で作成できます。名前の付いた、再利用できるテキストです。毎回入力したい場所には {name} と書いてください。
+Nothing found	見つかりませんでした
+Nothing here matches the filter.	フィルターに合うものはありません。
+Nothing here matches the filter. %1 clears it.	フィルターに合うものはありません。%1 でクリアできます。
+Nothing of this kind has been copied yet.	この種類のものはまだコピーされていません。
+Nothing you copied matches “%1”.	「%1」に合うコピーはありません。
+On one line, with commas	1 行に、カンマ区切りで
+On one line, with spaces	1 行に、スペース区切りで
+One more wrong one erases the history.	あと 1 回間違えると履歴が消去されます。
+Open it from anywhere with %1	%1 でどこからでも開けます
+Open Keepsake	Keepsake を開く
+Open the old history	古い履歴を開く
+Open “%1”	「%1」を開く
+Opening your history…	履歴を開いています…
+Paste one after another	順番に貼り付け
+Paste together	まとめて貼り付け
+Paused	一時停止中
+Paused, %1 min left	一時停止中、残り %1 分
+Pin	ピン留め
+Pinned. Pinned items stay until you unpin them.	ピン留めしました。ピン留めした項目は解除するまで残ります。
+Privacy and security	プライバシーとセキュリティ
+Quit Keepsake	Keepsake を終了
+Recording	記録中
+Recording goes on by itself at %1. Click to go on now.	%1 に自動で記録を再開します。クリックするとすぐに再開します。
+Recording is paused	記録は一時停止中です
+Recording is paused. Click to go on.	記録は一時停止中です。クリックすると再開します。
+Restore	元に戻す
+Save as file…	ファイルとして保存…
+Save as snippet…	スニペットとして保存…
+Search the history	履歴を検索
+Search what you copied	検索
+Send to phone…	スマートフォンに送る…
+Set a password	パスワードを設定
+Set a password first. Then Keepsake can lock, and nobody can read the history without it.	先にパスワードを設定してください。そうすれば Keepsake をロックでき、パスワードがなければ誰も履歴を読めません。
+Set a password first: a portable Keepsake needs one.	先にパスワードを設定してください。ポータブル版の Keepsake には必要です。
+Set password	パスワードを設定
+Show	表示
+Show everything	すべて表示
+Show: %1	表示：%1
+Start a new history	新しい履歴を始める
+Start a new history?	新しい履歴を始めますか？
+Start a new history…	新しい履歴を始める…
+Tags…	タグ…
+The export couldn't be written. %1	エクスポートを書き込めませんでした。%1
+The file that can't be opened is kept in Keepsake's folder, in case it can be read later. A new, empty history begins.	開けないファイルは、後で読めるかもしれないので Keepsake のフォルダーに残します。新しい空の履歴が始まります。
+The history is cleared	履歴をクリアしました
+The history was erased after %1 wrong passwords.	パスワードを %1 回間違えたため、履歴を消去しました。
+The password couldn't be reset. Is the disk full?	パスワードをリセットできませんでした。ディスクがいっぱいではありませんか？
+The password couldn't be reset: the old history couldn't be put aside.	パスワードをリセットできませんでした。古い履歴を別に保存できませんでした。
+The whole history, pinned items and snippets too, is erased from this PC. This can't be undone.	ピン留めした項目とスニペットも含め、履歴全体がこの PC から消去されます。元に戻せません。
+There's nothing to export yet.	エクスポートするものはまだありません。
+This export is locked with a password. Only Keepsake can open it, and only with that password.	このエクスポートはパスワードでロックされています。開けるのは Keepsake だけで、そのパスワードが必要です。
+Too many wrong passwords. Try again in %1.	パスワードの間違いが多すぎます。%1 後にもう一度お試しください。
+Undo	元に戻す
+Unlock	ロック解除
+Unlock Keepsake, and “%1” is imported.	Keepsake のロックを解除すると、「%1」がインポートされます。
+Unlock with Windows Hello	Windows Hello でロック解除
+Unpin	ピン留めを解除
+Unpinned	ピン留めを解除しました
+What isn't kept	保持しないもの
+Windows Hello no longer opens this history. Enter your password, then turn Windows Hello on again in Settings.	Windows Hello ではこの履歴を開けなくなりました。パスワードを入力してから、設定で Windows Hello をもう一度オンにしてください。
+With a blank line between	間に空行を入れて
+You can put the file aside and start a new, empty history.	ファイルを別に保存して、新しい空の履歴を始めることができます。
+Your face, fingerprint or PIN	顔、指紋、または PIN
+Your history can't be opened	履歴を開けません
+“%1” can't be imported. %2	「%1」をインポートできません。%2
+“%1” has nothing to import.	「%1」にはインポートするものがありません。
+Colour values such as #ff7a3d	#ff7a3d のような色の値
+Colours	色
+Everything you copied	コピーしたものすべて
+Files and folders copied in File Explorer	エクスプローラーでコピーしたファイルとフォルダー
+Links	リンク
+Pinned	ピン留め
+Pinned items stay until you unpin them	ピン留めした項目は解除するまで残ります
+Screenshots and copied pictures	スクリーンショットとコピーした画像
+Snippets	スニペット
+Text you saved to use again, with a name. Ctrl+N makes one.	名前を付けて保存した、再利用するテキスト。Ctrl+N で作成します。
+Text, with or without formatting	テキスト（書式あり・なし）
+Web addresses and e-mail addresses	Web アドレスとメール アドレス
+Drop it to open it	ドロップして開く
+Drop them to open them	ドロップして開く
+%1 as plain text	%1 で書式なしテキスト
+%1 pastes	%1 で貼り付け
+Esc closes	Esc で閉じる
+Nothing is kept yet. What you copy shows up here.	まだ何も保持されていません。コピーしたものがここに表示されます。
+Nothing matches “%1”.	「%1」に合うものはありません。
+Quick list	クイック リスト
+Search	検索
+asks for %1 things	%1 項目の入力を求めます
+asks for 1 thing	1 項目の入力を求めます
+copied %1 times	%1 回コピー
+formatted	書式付き
+Hidden: looks like %1	非表示：%1のようです
+imported	インポート
+private window	プライベート ウィンドウ
+Drag over the text to copy, or click a window	コピーするテキストの上をドラッグするか、ウィンドウをクリックします
+Enter copies the text of the whole screen; Esc cancels.	Enter で画面全体のテキストをコピー、Esc でキャンセルします。
+Whole screen	画面全体
+a card number	カード番号
+a password	パスワード
+a payment key	決済キー
+a private key	秘密鍵
+a sign-in token	サインイン トークン
+an access key	アクセス キー
+an access token	アクセス トークン
+an API key	API キー
+an identity number	個人番号
+%1 and %2 more	%1 ほか %2 件
+%1 copies text from the screen.	%1 で画面からテキストをコピーします。
+%1 days	%1 日
+%1 hours	%1 時間
+%1 is overwritten and deleted from this PC. Nobody can ever read it again, not even with its password.	%1 は上書きされ、この PC から削除されます。パスワードがあっても、もう誰も読めません。
+%1 is taken by Windows or another app. Choose another one.	%1 は Windows か別のアプリが使っています。別のものを選んでください。
+%1 is the key for “%2”. Use it for “%3” instead? “%2” is left without a key.	%1 は「%2」のキーです。代わりに「%3」に使いますか？ 「%2」はキーなしになります。
+%1 items are older than that, and are erased now. This can't be undone.	それより古い %1 件を今すぐ消去します。元に戻せません。
+%1 MB	%1 MB
+%1 opens Keepsake from any app.	%1 でどのアプリからでも Keepsake を開けます。
+%1 shows a small list where you type.	%1 で入力中の場所に小さなリストを表示します。
+%1. %2 backups are in the folder.	%1。フォルダーにはバックアップが %2 個あります。
+%1. Text in other languages comes out wrong until Windows has them too.	%1。ほかの言語のテキストは、Windows にその言語が入るまで正しく読み取れません。
+1 day	1 日
+1 hour	1 時間
+1 MB	1 MB
+1 year	1 年
+16 MB	16 MB
+256 KB	256 KB
+4 MB	4 MB
+A backup opens only with it, on this PC or another. Keepsake can't find it out for you: keep it somewhere safe. Backups made before a change keep the password they were made with.	バックアップはこのパスワードでしか開けません（この PC でもほかの PC でも）。Keepsake はパスワードを調べられないので、安全な場所に保管してください。変更前に作ったバックアップは、作成時のパスワードのままです。
+A copy of your history in a folder you choose, such as OneDrive or a USB drive. It's locked with a password of its own, so it opens on any PC, and only with that password.	選んだフォルダー（OneDrive や USB ドライブなど）に履歴のコピーを作ります。専用のパスワードでロックされるため、どの PC でも開けますが、そのパスワードが必要です。
+A new backup password	新しいバックアップ用パスワード
+A password for your backups	バックアップ用のパスワード
+A portable Keepsake keeps its password: only the password goes with it from PC to PC.	ポータブル版の Keepsake はパスワードを保持します。PC から PC へ持ち運べるのはパスワードだけです。
+A short note by the pointer says what was kept. It doesn't take the focus or get in the way of clicks.	ポインターの近くに短いメモで保持したものを表示します。フォーカスを奪わず、クリックの邪魔もしません。
+A thick frame shows what the keyboard is on.	太い枠でキーボードの位置を示します。
+About	バージョン情報
+Accent colour	アクセント カラー
+Add	追加
+Add a language…	言語を追加…
+Add an app…	アプリを追加…
+Add languages to read	読み取る言語を追加
+Adding %1… Windows asks for permission, then downloads it. This can take a few minutes.	%1 を追加中… Windows が許可を求めてからダウンロードします。数分かかることがあります。
+And copies from private windows. Counted from when they were copied; pinned ones stay.	プライベート ウィンドウからのコピーも対象です。コピーした時点から数えます。ピン留めしたものは残ります。
+Another app has the keys for %1, so they stay as they were	%1 のキーは別のアプリが使っているため、そのままにしました
+Another app…	ほかのアプリ…
+Anywhere in Windows	Windows のどこでも
+Appearance	外観
+Apps (*.exe)	アプリ (*.exe)
+Apps to leave out	除外するアプリ
+As Windows	Windows と同じ
+Ask for a password to see the history. Without it, nobody can read the history, not even someone using your Windows account.	履歴を見るときにパスワードを求めます。パスワードがなければ、あなたの Windows アカウントを使う人でも履歴を読めません。
+Back to %1	%1 に戻る
+Back up automatically	自動でバックアップ
+Back up now	今すぐバックアップ
+Backup password	バックアップ用パスワード
+Backup password changed. The next backup uses it.	バックアップ用パスワードを変更しました。次回のバックアップから使われます。
+Backups	バックアップ
+Backups from now on open with it. The ones made before keep the password they were made with.	今後のバックアップはこのパスワードで開きます。以前のバックアップは作成時のパスワードのままです。
+Backups kept	保持するバックアップ
+Backups open only with it, on any PC. It can be the same as Keepsake's own password, or another. It can't be recovered: keep it somewhere safe.	バックアップはこのパスワードでしか開けません（どの PC でも）。Keepsake のパスワードと同じでも別でもかまいません。復元はできないので、安全な場所に保管してください。
+Brings back what's in a backup, with its dates, pins and tags. What you have now stays: nothing is replaced.	バックアップの内容を、日時、ピン留め、タグとともに戻します。今あるものは残り、何も置き換えられません。
+Change keys…	キーを変更…
+Change password	パスワードを変更
+Change the password	パスワードの変更
+Change these and every other key.	これらを含むすべてのキーを変更します。
+Change…	変更…
+Check now	今すぐ確認
+Choose a new password	新しいパスワードを選んでください
+Choose apps	アプリを選ぶ
+Choose apps…	アプリを選ぶ…
+Clean links	リンクをきれいにする
+Clear the clipboard after pasting a hidden item	非表示の項目を貼り付けた後にクリップボードを空にする
+Clear the history	履歴をクリア
+Clear the history when Keepsake quits	Keepsake の終了時に履歴をクリア
+Click a key, then press the new one. Backspace leaves it without a key; Esc keeps it as it was.	キーをクリックしてから、新しいキーを押します。Backspace でキーなし、Esc で元のままにします。
+Copies from private browser windows	ブラウザーのプライベート ウィンドウからのコピー
+Counts while Keepsake isn't in front. What you copy is still recorded while it's locked.	Keepsake が手前にない間の時間で数えます。ロック中もコピーしたものは記録されます。
+Crash reports	クラッシュ レポート
+d MMMM yyyy, HH:mm	yyyy年M月d日 H:mm
+Don't keep it	保持しない
+Double-click an export to import it, with its dates and times.	エクスポートをダブルクリックすると、日時付きでインポートします。
+Easier to see and use	見やすく使いやすく
+Enter the password you use now.	今使っているパスワードを入力してください。
+Erase	消去
+Erase deleted items from the disk at once	削除した項目をすぐにディスクから消去
+Erase everything…	すべて消去…
+Erase hidden items after	非表示の項目を消去するまでの時間
+Erase the history after 10 wrong passwords	パスワードを 10 回間違えたら履歴を消去
+Erase the old history?	古い履歴を消去しますか？
+Erase them	消去する
+Erase…	消去…
+Every day	毎日
+Every day, to %1. The newest %2 are kept.	毎日、%1 へ。最新の %2 個を保持します。
+Every key back as it was when Keepsake came.	すべてのキーを Keepsake を入れたときの状態に戻します。
+Every key is back as it was	すべてのキーを元に戻しました
+Every week	毎週
+Every week, to %1. The newest %2 are kept.	毎週、%1 へ。最新の %2 個を保持します。
+Everything except pinned items and snippets is erased from this PC.	ピン留めした項目とスニペット以外は、すべてこの PC から消去されます。
+Everything you copy is kept, newest first, until one of these limits says otherwise. Pinned items are always kept.	コピーしたものは、新しい順に、以下の上限に達するまですべて保持されます。ピン留めした項目は常に保持されます。
+Files and folders	ファイルとフォルダー
+Folder	フォルダー
+For someone who tries to guess it. After 5 wrong passwords in a row Keepsake makes them wait anyway, longer each time.	パスワードを推測しようとする人への対策です。5 回続けて間違えると、Keepsake はいずれにせよ待たせ、そのたびに待ち時間が長くなります。
+For the chosen item, switches and the main button.	選んだ項目、スイッチ、メイン ボタンに使います。
+Forget items older than	これより古い項目を忘れる
+Forget what is older?	古いものを忘れますか？
+Formatting	書式
+General	全般
+Hidden items show only “Hidden” in the list until you choose to see them, and are erased after a while.	非表示の項目は、見ることを選ぶまでリストに「非表示」とだけ表示され、しばらくすると消去されます。
+Hide it	非表示にする
+Hide the window from screenshots and screen sharing	スクリーンショットと画面共有からウィンドウを隠す
+High contrast	ハイ コントラスト
+History of %1	%1 の履歴
+How Keepsake looks. Changes show at once.	Keepsake の見た目です。変更はすぐに反映されます。
+How Keepsake starts, and how you bring it up.	Keepsake の起動方法と呼び出し方です。
+How often	頻度
+How you bring Keepsake up. This one is portable: it keeps everything in the Data folder beside it, and leaves nothing on the PC.	Keepsake の呼び出し方です。これはポータブル版で、すべてを横の Data フォルダーに保存し、PC には何も残しません。
+If Keepsake ever stops, it keeps a short report of where it was, with nothing you copied in it.	Keepsake が停止した場合は、どこで止まったかの短いレポートを保存します。コピーしたものは含まれません。
+In Keepsake	Keepsake の中で
+Incognito and InPrivate windows ask not to keep what's copied in them. For a while: you can still paste it, then it's erased with the hidden items.	シークレット ウィンドウや InPrivate ウィンドウは、そこでコピーしたものを保持しないよう求めます。しばらくの間は貼り付けられ、その後は非表示の項目と一緒に消去されます。
+Install %1…	%1 をインストール…
+It opens only with the password it had. Its items come back into your history, with their dates and times.	元のパスワードでしか開けません。項目は日時とともに履歴に戻ります。
+Keep at most	保持する上限
+Keep it as it is	そのままにする
+Keep only %1 items?	%1 件だけ保持しますか？
+Keep recording when the window is closed	ウィンドウを閉じても記録を続ける
+Keep them	保持する
+Keep them for a while	しばらく保持する
+KeePass, 1Password, Bitwarden and others tell Windows not to keep what they copy. Keepsake listens.	KeePass、1Password、Bitwarden などは、コピーしたものを保持しないよう Windows に伝えます。Keepsake はそれに従います。
+Keeps everything you copy on this PC, encrypted twice, with AES-256 and ChaCha20. Nothing is ever sent anywhere: Keepsake doesn't use the internet.	コピーしたものすべてを、AES-256 と ChaCha20 で二重に暗号化してこの PC に保持します。どこにも送信されません。Keepsake はインターネットを使いません。
+Keeps everything you copy on this PC, encrypted twice, with AES-256 and ChaCha20. Nothing you copy ever leaves this PC. The only thing Keepsake asks the internet is whether there's a new version, if you let it.	コピーしたものすべてを、AES-256 と ChaCha20 で二重に暗号化してこの PC に保持します。コピーしたものがこの PC から出ることはありません。Keepsake がインターネットに尋ねるのは、許可した場合に新しいバージョンがあるかどうかだけです。
+Keepsake asks for it when it starts and after it locks. Nobody can read the history without it, and it can't be recovered: keep it somewhere safe.	Keepsake の起動時とロック後に入力を求められます。パスワードがなければ誰も履歴を読めず、復元もできないので、安全な場所に保管してください。
+Keepsake asks for it when it starts and after it locks. Nobody can recover it: if it's forgotten, you can only start a new history, so keep it somewhere safe.	Keepsake の起動時とロック後に入力を求められます。誰も復元できません。忘れた場合は新しい履歴を始めるしかないので、安全な場所に保管してください。
+Keepsake reads %1 now	Keepsake は %1 を読み取れるようになりました
+Keepsake speaks the new language the next time it starts.	次回の起動時から、Keepsake は新しい言語で表示されます。
+Keepsake speaks the new language when it starts again. What you copy meanwhile is kept.	再起動すると、Keepsake は新しい言語で表示されます。その間にコピーしたものも保持されます。
+Keepsake starts quietly when you sign in, so nothing you copy is missed.	サインイン時に Keepsake が静かに起動するので、コピーしたものを逃しません。
+Keepsake stays in the notification area, next to the clock. Quit it from there or with %1.	Keepsake は時計の横の通知領域に残ります。終了はそこから、または %1 で行います。
+Keepsake stays in the notification area, next to the clock. Quit it from there.	Keepsake は時計の横の通知領域に残ります。終了はそこから行います。
+Keepsake's own key	Keepsake 専用のキー
+Keys	キー
+Language	言語
+Languages	言語
+Languages it reads	読み取る言語
+Larger ones aren't kept. A full-screen screenshot is about 1 to 5 MB.	これより大きいものは保持されません。画面全体のスクリーンショットは 1～5 MB ほどです。
+Largest picture	画像の最大サイズ
+Last backup	前回のバックアップ
+Leave out what password managers mark as private	パスワード マネージャーがプライベートとして示したものを除外
+Leave them out	除外する
+Less motion	動きを減らす
+Licences	ライセンス
+Lock after	ロックまでの時間
+Lock when Windows locks	Windows のロック時にロック
+Lock when you're away for	離席時にロックするまでの時間
+Locked with an old password	古いパスワードでロックされています
+Longer copies aren't kept. 1 MB is about 500 pages.	これより長いコピーは保持されません。1 MB は約 500 ページ分です。
+Longest text	テキストの最大の長さ
+Look for new versions	新しいバージョンを確認
+Made with	使用技術
+Messages stay longer	メッセージを長めに表示
+Never	しない
+No key opens Keepsake from other apps.	ほかのアプリから Keepsake を開くキーはありません。
+No limit	制限なし
+None chosen yet.	まだ選ばれていません。
+None yet.	まだありません。
+None yet. Turn backups on above to choose a folder and a password.	まだありません。上でバックアップをオンにすると、フォルダーとパスワードを選べます。
+None yet: text on the screen can't be read until Windows has a language for it.	まだありません。Windows にその言語が入るまで、画面上のテキストは読み取れません。
+None. Add the apps whose copies should never be kept.	なし。コピーを決して保持しないアプリを追加してください。
+None. Apps on this list always get plain text, without fonts or colours.	なし。この一覧のアプリには、常にフォントや色のない書式なしテキストが貼り付けられます。
+Nothing copied in these apps is kept. Password managers are on the list already.	これらのアプリでコピーしたものは保持されません。パスワード マネージャーはすでに一覧にあります。
+Off	オフ
+Off. Nothing is copied anywhere.	オフ。どこにもコピーされません。
+Older ones are deleted from the folder. Only Keepsake's own backups are ever deleted there.	古いものはフォルダーから削除されます。そこで削除されるのは Keepsake 自身のバックアップだけです。
+On	オン
+On this PC	この PC
+On, from the next time you sign in to Windows: until then, Win+V is still Windows' own clipboard history.	次に Windows にサインインしたときからオンになります。それまでは Win+V は Windows のクリップボード履歴のままです。
+On: Win+V opens Keepsake. Off gives it back to Windows' own clipboard history.	オン：Win+V で Keepsake が開きます。オフにすると Windows のクリップボード履歴に戻ります。
+Once a day, Keepsake asks for the number of the newest version, and nothing else. A new version is installed only when you say so, and only if it's signed by Keepsake's maker.	1 日 1 回、Keepsake は最新バージョンの番号だけを確認します。新しいバージョンは、あなたが指示したときに、Keepsake の作者が署名している場合だけインストールされます。
+Only if it's still there by then. Windows' own clipboard history is told not to keep it.	その時点でまだ残っている場合だけです。Windows のクリップボード履歴には保持しないよう伝えます。
+Open .keepsake files with Keepsake	.keepsake ファイルを Keepsake で開く
+Open Keepsake with Win+V?	Win+V で Keepsake を開きますか？
+Open with Win+V	Win+V で開く
+Opens the page where problems are reported, with Keepsake's version filled in. Nothing is sent until you send it there.	問題を報告するページを、Keepsake のバージョンを入力した状態で開きます。そこで送信するまで何も送られません。
+Open…	開く…
+Others in a meeting, and screenshot tools, see an empty window instead.	会議の参加者やスクリーンショット ツールには、空のウィンドウが表示されます。
+Parts of copied links that only track who clicked them, like utm_source and fbclid, are taken out. What you paste is the clean link.	コピーしたリンクから、utm_source や fbclid のようにクリックした人を追跡するだけの部分を取り除きます。貼り付けられるのはきれいなリンクです。
+Password changed	パスワードを変更しました
+Password changed. Turn on Windows Hello again in Privacy and security to use it with the new one.	パスワードを変更しました。新しいパスワードで Windows Hello を使うには、プライバシーとセキュリティでもう一度オンにしてください。
+Password removed	パスワードを削除しました
+Password set. The history is encrypted with it now.	パスワードを設定しました。履歴はこのパスワードで暗号化されています。
+Paste after choosing	選んだら貼り付け
+Paste plain text into these apps	これらのアプリには書式なしテキストを貼り付け
+Pictures	画像
+Pinned items stay, however old they are.	ピン留めした項目は、どれだけ古くても残ります。
+Pinned items stay.	ピン留めした項目は残ります。
+Remove	削除
+Remove password	パスワードを削除
+Remove the password	パスワードの削除
+Remove the password?	パスワードを削除しますか？
+Remove…	削除…
+Report a problem…	問題を報告…
+Reset all keys	すべてのキーをリセット
+Restore from a backup…	バックアップから復元…
+Screenshots and copied pictures. They are kept as PNG, encrypted like everything else.	スクリーンショットとコピーした画像。ほかのものと同じく暗号化して PNG で保持します。
+Set a password…	パスワードを設定…
+Settings pages	設定ページ
+Show “Copied” when you copy	コピー時に「コピーしました」を表示
+Something wrong?	問題がありますか？
+Start again	最初からやり直す
+Start Keepsake again?	Keepsake を再起動しますか？
+Start with Windows	Windows と一緒に起動
+Strong colours and clear edges, easy to tell apart.	はっきりした色と境界で、見分けやすくします。
+Strong keyboard focus	キーボード フォーカスを強調
+Text from web pages and documents keeps its look, to paste it as it was. Without it, only the text is kept.	Web ページや文書のテキストの見た目を保ち、そのまま貼り付けられるようにします。オフにすると、テキストだけを保持します。
+That isn't the password.	パスワードが違います。
+That's where the history itself is. Choose another folder, on another drive if you can.	そこは履歴そのものがある場所です。できれば別のドライブの、別のフォルダーを選んでください。
+The %1 oldest items that aren't pinned are erased now. This can't be undone.	ピン留めされていない古い %1 件を今すぐ消去します。元に戻せません。
+The backup password couldn't be kept on this PC.	バックアップ用パスワードをこの PC に保存できませんでした。
+The EG Tessel typeface, under the SIL Open Font License 1.1, and Qt 6, under the GNU LGPL 3.	書体 EG Tessel（SIL Open Font License 1.1）と Qt 6（GNU LGPL 3）。
+The history is encrypted again with the new one, with a new key.	履歴は新しいパスワードと新しいキーで暗号化し直されます。
+The history is written anew with a new key soon after you delete something, so it can't be recovered, not even from the disk.	何かを削除するとすぐに、履歴は新しいキーで書き直されるため、ディスクからも復元できません。
+The history stays encrypted, and only your Windows account can open it, without a password. Keepsake can't lock any more.	履歴は暗号化されたままで、パスワードなしで開けるのはあなたの Windows アカウントだけです。Keepsake はロックできなくなります。
+The last one didn't work: %1	前回は失敗しました：%1
+The newest 10	最新の 10 個
+The newest 100	最新の 100 個
+The newest 30	最新の 30 個
+The newest 5	最新の 5 個
+The old history was erased for good.	古い履歴は完全に消去しました。
+The password couldn't be changed. Is the disk full?	パスワードを変更できませんでした。ディスクがいっぱいではありませんか？
+The password couldn't be removed. Is the disk full?	パスワードを削除できませんでした。ディスクがいっぱいではありませんか？
+The password couldn't be set. Is the disk full?	パスワードを設定できませんでした。ディスクがいっぱいではありませんか？
+The short messages at the bottom stay twice as long.	下に出る短いメッセージを 2 倍の時間表示します。
+The usual ones	いつものもの
+The whole history, pinned items and snippets too. This can't be undone.	ピン留めした項目とスニペットも含む履歴全体です。元に戻せません。
+The window stays in front of other apps.	ウィンドウをほかのアプリより手前に表示します。
+The words of Keepsake itself. Translations other than English were drafted with care, and may still have mistakes.	Keepsake 自体の言葉です。英語以外の翻訳は丁寧に作成しましたが、まだ誤りがあるかもしれません。
+Theme	テーマ
+Things appear and go without moving. Windows' own setting counts as well.	動かさずに表示・非表示を切り替えます。Windows の設定も反映されます。
+Turn on backups	バックアップをオンにする
+Updates	更新
+Use %1 here?	ここで %1 を使いますか？
+Use it here	ここで使う
+Use Win+V	Win+V を使う
+Version %1	バージョン %1
+What is kept	保持するもの
+What Keepsake pastes into these apps is always plain text, without fonts, colours or links. Word or Outlook, for example, if you never want the look of what you copied.	Keepsake がこれらのアプリに貼り付けるのは、常にフォント、色、リンクのない書式なしテキストです。コピー元の見た目を使わない Word や Outlook などに。
+What you copy in File Explorer: the paths, not the files themselves.	エクスプローラーでコピーしたもの：ファイルそのものではなく、パスです。
+When something looks like a password, key or card number	パスワード、キー、カード番号のように見えるもの
+When the shortcut opened it, choosing an item pastes it into the app you were in. Off: it's only copied.	ショートカットで開いたときは、項目を選ぶと直前のアプリに貼り付けます。オフ：コピーだけします。
+When there are more, the oldest go first.	それを超えると、古いものから消えます。
+Where should backups go?	バックアップの保存先は？
+Where your history is	履歴の保存場所
+While Keepsake runs: a day it's off is made up for when it starts.	Keepsake の実行中に行います。オフだった日の分は、起動時に行います。
+Win+L, the screen saver, or sleep locks Keepsake as well.	Win+L、スクリーン セーバー、スリープでも Keepsake はロックされます。
+Win+V is Windows' own clipboard history again, after you sign in again	次回のサインイン後、Win+V は Windows のクリップボード履歴に戻ります
+Win+V opens Keepsake after you sign in to Windows again	次に Windows にサインインした後、Win+V で Keepsake が開きます
+Win+V opens Keepsake now	Win+V で Keepsake が開くようになりました
+Win+V opens Keepsake, in place of Windows' own clipboard history. %1 goes on working too.	Win+V で、Windows のクリップボード履歴の代わりに Keepsake が開きます。%1 も引き続き使えます。
+Windows couldn't add them. Check the internet connection and try again, or add the language in Windows Settings.	Windows は追加できませんでした。インターネット接続を確認してもう一度試すか、Windows の設定で言語を追加してください。
+Windows doesn't offer all of them on this PC. The others were added.	この PC では Windows がすべてを提供していません。ほかのものは追加しました。
+Windows Hello can be turned on only while the history is open with a password.	Windows Hello は、履歴がパスワードで開かれているときだけオンにできます。
+Windows Hello couldn't be turned on. Try again.	Windows Hello をオンにできませんでした。もう一度お試しください。
+Windows Hello isn't set up for your account. Set it up in Windows Settings › Accounts › Sign-in options.	このアカウントでは Windows Hello が設定されていません。Windows の設定 › アカウント › サインイン オプション で設定してください。
+Windows Hello no longer opens Keepsake	Windows Hello で Keepsake を開けなくなりました
+Windows Hello opens Keepsake now	Windows Hello で Keepsake を開けるようになりました
+Windows reads text on the screen only in the languages it has. It downloads these after asking for an administrator's permission.	Windows が画面上のテキストを読み取れるのは、入っている言語だけです。管理者の許可を求めてからダウンロードします。
+Windows' own clipboard history gives up Win+V, and Win+V opens Keepsake instead. Windows takes this in when you sign in again; until then Win+V stays Windows'. Turning this off gives it back.	Windows のクリップボード履歴が Win+V を手放し、代わりに Win+V で Keepsake が開きます。Windows がこれを反映するのは次回のサインイン時で、それまで Win+V は Windows のままです。オフにすると元に戻ります。
+Windows' setting for Win+V couldn't be changed.	Win+V の Windows 設定を変更できませんでした。
+You have version %1.	バージョン %1 を使用中です。
+You have version %1. Last looked for a new one %2.	バージョン %1 を使用中です。新しいバージョンの前回の確認：%2。
+Your face, fingerprint or PIN opens Keepsake instead of the password. The password still works, and your history stays encrypted with it.	パスワードの代わりに顔、指紋、PIN で Keepsake を開けます。パスワードも引き続き使え、履歴はパスワードで暗号化されたままです。
+Your face, fingerprint or PIN opens Keepsake. Set a password first: Windows Hello opens what the password locks.	顔、指紋、PIN で Keepsake を開けます。先にパスワードを設定してください。Windows Hello はパスワードでロックしたものを開きます。
+Your history is encrypted twice, with AES-256 and then ChaCha20, under keys only your Windows account can open. Nothing you copy ever leaves this PC.	履歴は AES-256、続いて ChaCha20 で二重に暗号化され、そのキーはあなたの Windows アカウントだけが開けます。コピーしたものがこの PC から出ることはありません。
+Your history is encrypted twice, with AES-256 and then ChaCha20, under keys that open only with your password, and only on your Windows account. Nothing you copy ever leaves this PC.	履歴は AES-256、続いて ChaCha20 で二重に暗号化され、そのキーはあなたの Windows アカウントで、パスワードを使った場合だけ開けます。コピーしたものがこの PC から出ることはありません。
+“%1” has no key now	「%1」のキーはなくなりました
+“%1” is %2 now	「%1」は %2 になりました
+Join lines	行を結合
+lower case	小文字
+Remove repeated lines	重複した行を削除
+Sentence case	文頭を大文字
+Sort lines	行を並べ替え
+Tidy spaces	スペースを整える
+Title Case	単語の先頭を大文字
+UPPER CASE	大文字
+Amber	アンバー
+Blue	ブルー
+Dark	ダーク
+Graphite	グラファイト
+Green	グリーン
+Light	ライト
+Midnight	ミッドナイト
+Orange	オレンジ
+Rose	ローズ
+Teal	ティール
+Violet	バイオレット
+CSV (*.csv *.tsv)	CSV (*.csv *.tsv)
+Everything Keepsake can bring in (*.keepsake *.egvault *.json *.csv *.tsv *.txt)	Keepsake が取り込めるものすべて (*.keepsake *.egvault *.json *.csv *.tsv *.txt)
+Keepsake files (*.keepsake *.egvault)	Keepsake ファイル (*.keepsake *.egvault)
+Part of the file is damaged; what could be read was brought in.	ファイルの一部が壊れています。読み取れた分を取り込みました。
+Text, one item per line (*.txt)	テキスト（1 行に 1 項目） (*.txt)
+The file is empty.	ファイルが空です。
+The file is too big to bring in (more than 256 MB).	ファイルが大きすぎて取り込めません（256 MB 超）。
+The file isn't valid JSON: %1.	ファイルは有効な JSON ではありません：%1。
+There is nothing in this file that Keepsake can bring in.	このファイルには Keepsake が取り込めるものがありません。
+The file can't be read.	ファイルを読み取れません。
+The file can't be written. Is the disk full?	ファイルを書き込めません。ディスクがいっぱいではありませんか？
+The file is damaged.	ファイルが壊れています。
+The file isn't there any more.	ファイルがもうありません。
+This file can only be opened by the Windows account that made it.	このファイルは、作成した Windows アカウントでしか開けません。
+This file needs its password.	このファイルにはパスワードが必要です。
+This file was made by a newer version of Keepsake. Update Keepsake to open it.	このファイルは新しいバージョンの Keepsake で作成されました。開くには Keepsake を更新してください。
+This isn't a Keepsake file.	Keepsake のファイルではありません。
+Left out: %1 is on the list of apps to leave out.	除外：%1 は除外するアプリの一覧にあります。
+Left out: it looks like %1.	除外：%1のようです。
+Left out: it was copied in a private window.	除外：プライベート ウィンドウでコピーされました。
+Left out: the app marked it as private.	除外：アプリがプライベートとして示しました。
+Left out: the picture is bigger than %1 MB.	除外：画像が %1 MB を超えています。
+Left out: the text is longer than %1 KB.	除外：テキストが %1 KB を超えています。
+A small list where you type	入力中の場所に小さなリスト
+Back up your history	履歴をバックアップ
+Done. Keepsake asks for it when it starts and after it locks.	完了しました。Keepsake の起動時とロック後に入力を求められます。
+Everything you copy is kept here, so nothing is lost. It stays on this PC, encrypted, and is never sent anywhere.	コピーしたものはすべてここに保持されるので、何も失われません。この PC に暗号化して保存され、どこにも送信されません。
+Lock it with a password	パスワードでロック
+Needed for a portable Keepsake: only the password goes with it from PC to PC. It can't be recovered.	ポータブル版の Keepsake に必要です。PC から PC へ持ち運べるのはパスワードだけです。復元はできません。
+none	なし
+Open it from any app	どのアプリからでも開ける
+Optional, and off for now. A copy in a folder you choose, such as OneDrive, that opens on any PC with its own password.	任意で、今はオフです。OneDrive など選んだフォルダーに作るコピーで、専用のパスワードでどの PC でも開けます。
+Optional. Without one, anyone signed in to your Windows account can open your history.	任意です。設定しない場合、あなたの Windows アカウントにサインインした人は誰でも履歴を開けます。
+Press %1, find what you copied, and Enter pastes it where you were. Or click Keepsake's icon by the clock.	%1 を押してコピーしたものを探し、Enter で元の場所に貼り付けます。時計の横の Keepsake のアイコンをクリックしても開けます。
+Set	設定
+Set a password first	先にパスワードを設定してください
+Set up…	設定…
+Start using Keepsake	Keepsake を使い始める
+Welcome to Keepsake	Keepsake へようこそ
+What password managers mark as private is never kept, and what looks like a password is hidden. Everything here can be changed later in Settings.	パスワード マネージャーがプライベートとして示したものは保持されず、パスワードのように見えるものは非表示になります。これらはすべて後から設定で変更できます。
+Click, then press the keys. Backspace leaves it without keys, Esc stops.	クリックしてからキーを押します。Backspace でキーなし、Esc で終了します。
+Press keys…	キーを押してください…
+Press the keys with 1…	1 と一緒にキーを押してください…
+%1, in any app	%1（どのアプリでも）
+Key	キー
+Text in it	含まれるテキスト
+pasted with %1	%1 で貼り付け
+pinned	ピン留め
+%1 is taken by Windows or another app at the moment. Choose another one.	%1 は現在 Windows か別のアプリが使っています。別のキーを選んでください。
+%1 pastes it now, in any app	%1 で、どのアプリでもこの項目を貼り付けます
+Change its key	キーを変更
+Give it a key	キーを割り当てる
+Hold Ctrl, Alt or Win with another key, like Ctrl+Shift+1.	Ctrl、Alt、Win のいずれかを押しながら別のキーを押します（例：Ctrl+Shift+1）。
+Backspace leaves it without a key.	Backspace でキーなしになります。
+It has no key now	キーの割り当てを解除しました
+Key for %1	%1 のキー
+Press the key in any app, and this item is pasted there at once.	どのアプリでもこのキーを押すと、その場でこの項目が貼り付けられます。
+%1 belongs to Windows' Game Bar. Choose another.	%1 は Windows の Game Bar が使います。別のキーを選んでください。
+On many keyboards %1 types a character, like { or €. Choose another.	多くのキーボードでは %1 で { や € などの文字が入力されます。別のキーを選んでください。
+Windows opens the apps on the taskbar with %1. Choose another.	Windows は %1 でタスクバーのアプリを開きます。別のキーを選んでください。
+%1 doesn't paste it any more	%1 ではこの項目を貼り付けなくなりました
+Change its key (%1)…	キーを変更 (%1)…
+Give it a key…	キーを割り当てる…
+Remove its key	キーを解除
+%1 h	%1 時間
+%1 min	%1 分
+1–9 pastes	1–9 で貼り付け
+Newest	最新
+Nothing is pinned yet. Pin what you paste often, and it's here.	まだピン留めした項目はありません。よく貼り付けるものをピン留めすると、ここに表示されます。
+now	たった今
+Picture, %1	画像、%1
+Pinned items	ピン留めした項目
+Shift+number as plain text	Shift+数字で書式なしテキスト
+Tab: pinned items	Tab：ピン留めした項目
+Tab: the newest	Tab：最新
+The newest things you copied	最近コピーしたもの
+Yesterday	昨日
+%1 is the key for “%2”. Choose another.	%1 は「%2」のキーです。別のキーを選んでください。
+%1 pastes another pinned item. Choose another.	%1 は別のピン留めした項目を貼り付けます。別のキーを選んでください。
+Close match	近い一致
+Picture: %1	画像：%1
+%1 pastes the pinned item now	%1 でピン留めした項目を貼り付けるようになりました
+A pinned item can have a key of its own, which pastes it in any app. Right-click it in the list, then choose Give it a key.	ピン留めした項目には専用のキーを割り当てられ、どのアプリでもそのキーで貼り付けられます。一覧で項目を右クリックし、「キーを割り当てる」を選んでください。
+No pinned item has a key yet	キーを割り当てたピン留め項目はまだありません
+Remove the key for %1	%1 のキーを解除
+Text in pictures	画像内のテキスト
+The pinned item has no key now	ピン留めした項目のキーを解除しました
+What's new	新機能
+Windows reads the text in each picture on this PC, so search finds a screenshot by what's written in it. Turned off, the text read so far is forgotten.	この PC 上で Windows が各画像のテキストを読み取るので、書かれている内容でスクリーンショットを検索できます。オフにすると、これまでに読み取ったテキストは消去されます。
+Close matches show after the exact ones, so a slip of the finger still finds it.	近い一致は完全一致の後に表示されるので、打ち間違えても見つかります。
+Got it	OK
+Keys for pinned items	ピン留めした項目のキー
+New in Keepsake %1	Keepsake %1 の新機能
+Right-click a pinned item, then choose Give it a key. That key pastes it in any app.	ピン留めした項目を右クリックし、「キーを割り当てる」を選びます。そのキーで、どのアプリにも貼り付けられます。
+Search finds screenshots by the words in them. Windows reads them on this PC.	スクリーンショットを、中に書かれた言葉で検索できます。読み取りはこの PC 上で Windows が行います。
+Search forgives typos	打ち間違えても検索できます
+The nine newest things you copied, right where you type. A number key pastes one, and typing searches them all.	最近コピーした 9 個を、入力中の場所に表示します。数字キーで貼り付け、文字を入力するとすべてを検索します。
+%1 pastes by number	%1 で番号から貼り付け
+Esc goes back	Esc で戻る
+Search everything	すべてを検索
+Type to search	入力して検索
+%1 shows your nine newest items at the text cursor. Press a number to paste one, or type to search.	%1 で、最新の 9 項目をテキスト カーソルの位置に表示します。数字を押すと貼り付け、文字を入力すると検索します。
+Numbers in the quick list	クイック リストに番号
+Space: preview	Space：プレビュー
+Space: hide the preview	Space：プレビューを隠す
+Text in it: %1	含まれるテキスト：%1
+Bring in Windows' clipboard history	Windows のクリップボードの履歴を取り込む
+Bring in what Windows kept	Windows が保持していたものを取り込む
+Bring in	取り込む
+Windows' clipboard history has 1 item. Bring it in, with its date and time.	Windows のクリップボードの履歴に 1 件あります。日時付きで取り込めます。
+Windows' clipboard history has %1 items. Bring them in, with their dates and times.	Windows のクリップボードの履歴に %1 件あります。日時付きで取り込めます。
+Done. What Windows kept is in your history now, with its dates and times.	完了しました。Windows が保持していたものを、日時付きで履歴に入れました。
+Windows' clipboard history is off, so it has nothing to bring in. It's in Windows Settings › System › Clipboard.	Windows のクリップボードの履歴がオフなので、取り込むものはありません。Windows の設定 › システム › クリップボード にあります。
+Windows didn't let Keepsake read its clipboard history. Try again with Keepsake's window in front.	Windows が Keepsake にクリップボードの履歴の読み取りを許可しませんでした。Keepsake のウィンドウを前面にしてもう一度お試しください。
+Windows' clipboard history couldn't be read.	Windows のクリップボードの履歴を読み取れませんでした。
+Windows' clipboard history is empty.	Windows のクリップボードの履歴は空です。
+Everything in Windows' clipboard history is here already.	Windows のクリップボードの履歴にあるものは、すべてすでにここにあります。
+%1 left out	%1 件は除外
+Copy as Markdown	Markdown としてコピー
+Copied as Markdown, and kept as a new item	Markdown としてコピーし、新しい項目として保持しました
+This formatting can't be made into Markdown.	この書式は Markdown に変換できません。
+Format JSON	JSON を整形
+Compact JSON	JSON を 1 行に
+Remove extra indentation	余分なインデントを削除
+URL encode	URL エンコード
+URL decode	URL デコード
+Base64 encode	Base64 エンコード
+Base64 decode	Base64 デコード
+Name…	名前を付ける…
+Rename…	名前を変更…
+Name it	名前を付ける
+Rename it	名前を変更
+Search finds it by its name. Leave it empty to take the name away.	検索で名前から見つけられます。空にすると名前を外します。
+Named. Search finds it by its name.	名前を付けました。検索で名前から見つけられます。
+The name is taken away	名前を外しました
+Name the chosen item	選んだ項目に名前を付ける
+Erase it later	あとで消去
+Erase them later	あとで消去
+In 1 hour	1 時間後
+Tomorrow, at this time	明日の同じ時刻
+After it's used once	1 回使ったら
+Don't erase it	消去しない
+Erased	消去
+Once it's used	使ったとき
+Erased after it's used	使ったら消去
+Erased at %1	%1 に消去
+Erased tomorrow at %1	明日 %1 に消去
+Erased on %1	%1 に消去
+It's erased once it's pasted or copied	貼り付けるかコピーすると消去されます
+Each is erased once it's pasted or copied	それぞれ貼り付けるかコピーすると消去されます
+It won't be erased later	あとで消去しないようにしました
+They won't be erased later	あとで消去しないようにしました
+Copied, and erased from Keepsake	コピーして Keepsake から消去しました
+Copied. It's erased from Keepsake now, and from the clipboard in %1 seconds.	コピーしました。いま Keepsake から消去し、%1 秒後にクリップボードからも消去します。
+Fill in a form	フォームに入力
+Click the first field, then press %1 to fill in %2 items.	最初の欄をクリックしてから %1 を押すと、%2 個の項目を入力します。
+%1 items filled in	%1 個の項目を入力しました
+Filled in	入力しました
+Filling in stopped	入力を止めました
+Filling in stopped after %1 of %2: another window came forward.	%2 個中 %1 個で入力を止めました：別のウィンドウが前面に出ました。
+Filling in stopped: the clipboard was busy. Try again.	入力を止めました：クリップボードが使用中でした。もう一度お試しください。
+Pick a colour from the screen	画面から色を取得
+Click to copy a colour	クリックして色をコピー
+The arrow keys move one pixel; Enter copies the colour; Esc cancels.	矢印キーで 1 ピクセル動かし、Enter で色をコピー、Esc で取り消します。
+Copied %1	%1 をコピーしました
+The colour couldn't be copied. Try again.	色をコピーできませんでした。もう一度お試しください。
+Copy as	形式を指定してコピー
+Copy as a file	ファイルとしてコピー
+Copied as “%1”. Paste it where a file can go.	「%1」としてコピーしました。ファイルを置ける場所に貼り付けてください。
+The file couldn't be made. Try again.	ファイルを作成できませんでした。もう一度お試しください。
+Rules	ルール
+No rules yet	ルールはまだありません
+A rule can tag what you copy in an app, keep a website's text without its formatting, or never keep text that has some words.	ルールを使うと、アプリでコピーしたものにタグを付けたり、Web サイトのテキストを書式なしで保持したり、特定の語を含むテキストを保持しないようにしたりできます。
+Every rule that fits a copy is used. “Don't keep it” goes before the rest.	コピーに合うルールはすべて使われます。「保持しない」がほかより優先されます。
+Add a rule…	ルールを追加…
+Add a rule	ルールを追加
+Change the rule	ルールを変更
+Change the rule: %1	ルールを変更：%1
+Remove the rule	ルールを削除
+Remove the rule: %1	ルールを削除：%1
+Add the rule	ルールを追加
+Rule added. It's used for what you copy from now on.	ルールを追加しました。これからコピーするものに使われます。
+Rule saved	ルールを保存しました
+Rule removed	ルールを削除しました
+It's used for what you copy from now on. What's kept already stays as it is.	これからコピーするものに使われます。すでに保持しているものはそのままです。
+When it's	条件
+Then	動作
+Copied in an app	アプリでコピーしたもの
+Copied from a website	Web サイトからコピーしたもの
+Text that has these words	これらの語を含むテキスト
+Text that matches a pattern	パターンに一致するテキスト
+App	アプリ
+What it looks for	探すもの
+A website, like docs.google.com	Web サイト（例：docs.google.com）
+Words, like ORDER-	語（例：ORDER-）
+A regular expression, like ^[0-9]{6}$	正規表現（例：^[0-9]{6}$）
+Add a tag	タグを付ける
+Keep it as plain text	書式なしテキストとして保持
+Hide it, like a password	パスワードのように非表示にする
+Pin it	ピン留めする
+Tag	タグ
+A tag, like code	タグ（例：code）
+Choose an app	アプリを選ぶ
+Keepsake can't read this pattern: %1	このパターンは読み取れません：%1
+That isn't the name of a website.	Web サイトの名前ではありません。
+Copied in %1	%1 でコピー
+Copied from %1	%1 からコピー
+The text has “%1”	テキストに「%1」を含む
+The text matches %1	テキストが %1 に一致
+Add the tag #%1	タグ #%1 を付ける
+Keep it as plain text, without its formatting	書式を外してテキストだけ保持
+a secret (your rule)	秘密（あなたのルール）
+Left out by your rule “%1”.	ルール「%1」により除外しました。
+Calculate	計算する
+Add the result	結果を付け加える
+Convert units	単位を換算
+Group digits	桁区切りを入れる
+Ungroup digits	桁区切りを外す
+Keepsake can't use this pattern: a repeat inside a repeat, like (a+)+, can take minutes on some text.	このパターンは使えません。(a+)+ のような繰り返しの中の繰り返しは、テキストによっては数分かかることがあります。
+Import “%1”?	「%1」をインポートしますか？
+It has 1 item. It's added to your history, marked as imported.	1 件の項目があります。履歴に追加され、インポートした項目として示されます。
+It has %1 items. They're added to your history, marked as imported.	%1 件の項目があります。履歴に追加され、インポートした項目として示されます。
+No snippet matches “%1”.	「%1」に合うスニペットはありません。
+Nothing matches “%1” while the filter is on.	フィルターがオンの間は、「%1」に合うものはありません。
+Nothing of this kind matches “%1”.	この種類で「%1」に合うものはありません。
+Nothing pinned matches “%1”.	ピン留めした項目に「%1」に合うものはありません。
+Stop filling in	入力を止める
+Stop pasting one after another	順番の貼り付けを止める
+Everything new in this version, and what it does.	このバージョンのすべての新機能と、その使い方。
+%1 new things, grouped by what you do. Some can be tried right here.	%1 個の新機能を、使う場面ごとにまとめました。ここで試せるものもあります。
+A magnifier shows each pixel. Copy the colour as HEX, RGB or HSL.	拡大鏡で 1 ピクセルずつ確認できます。色は HEX、RGB、HSL でコピーできます。
+Bring in what Win+V kept, with the times things were copied.	Win+V に残っていたものを、コピーした日時ごと取り込めます。
+Bring it in	取り込む
+Changing and copying	変更とコピー
+Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	複数の項目を選んで「フォームに入力」を選ぶと、Tab をはさみながら順番に貼り付けます。
+Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	書式付きテキストを Markdown としてコピー。JSON、Base64 と URL のエンコード、余分なインデントの削除も。
+Finding	検索
+Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	項目に名前を付けると検索で見つかります。1 時間後、明日、貼り付けた後に項目を消去することもできます。
+Give any item a name that search finds.	どの項目にも、検索で見つかる名前を付けられます。
+Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	設定 › キー でキーを割り当ててください。入力中の場所に最新の 9 項目を表示します。数字キーで貼り付け、文字を入力すると検索します。
+In an hour, tomorrow, or once it's pasted. The list says when each item goes.	1 時間後、明日、または貼り付けた後。各項目がいつ消えるかはリストに表示されます。
+Keeping	保存
+Markdown, and more changes	Markdown など、さまざまな変換
+Names	名前
+Names, and erasing later	名前と、あとで消去
+Open rules	ルールを開く
+Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	画像は PNG、テキストは .txt ファイルとして、フォルダー、メール、アップロード欄に貼り付けられます。
+Pasting	貼り付け
+Pick a colour	色を取得
+Puts this note away. Settings › About shows what's new again.	このお知らせを閉じます。設定 › バージョン情報 で新機能をもう一度表示できます。
+Rules for what you copy	コピーしたものへのルール
+See all %1	%1 個すべて表示
+See all %1 new things	%1 個の新機能をすべて表示
+See it whole before you paste	貼り付ける前に全体を確認
+Space in the quick list shows all of an item beside it.	クイック リストで Space キーを押すと、項目全体が横に表示されます。
+Sums and units	計算と単位
+Tag, hide or pin what comes from an app or a site, or never keep what matches a pattern.	アプリやサイトから来たものにタグを付けたり、隠したり、ピン留めしたり、パターンに合うものを保存しないようにしたりできます。
+Windows' clipboard history	Windows のクリップボードの履歴
+Work out a sum, convert between metric and US units, and group long numbers in thousands.	計算をしたり、メートル法と米国単位を換算したり、長い数字を 3 桁ごとに区切ったりできます。
+Your nine newest items where you type. A number key pastes one, and typing searches.	入力中の場所に最新の 9 項目を表示。数字キーで貼り付け、文字を入力すると検索します。
+Clear the search	検索をクリア
+Licence	ライセンス
+Keepsake's licence	Keepsake のライセンス
+Keepsake is free software: you may use, change and share it under the GNU General Public License v3.0. It comes without any warranty.	Keepsake はフリー ソフトウェアです。GNU General Public License v3.0 の下で、使用、変更、共有できます。保証は一切ありません。

@@ -1,0 +1,1043 @@
+#name	Français
+# Keepsake in Français: a draft, to be checked by someone whose language it is. English, a tab, then the words in
+# this language; \n is a new line. Keep %1, %2… and {name}, {date}, {time}, {clipboard} as they are.
+All files (*)	Tous les fichiers (*)
+Backed up: %1 items	Sauvegardé : %1 éléments
+Backed up: 1 item	Sauvegardé : 1 élément
+Close	Fermer
+It happened %1 times since Keepsake last said so. This is the newest report.	C’est arrivé %1 fois depuis que Keepsake l’a signalé la dernière fois. Voici le rapport le plus récent.
+Keepsake backups (*.keepsake)	Sauvegardes Keepsake (*.keepsake)
+Keepsake couldn't make its backup	Keepsake n’a pas pu faire sa sauvegarde
+Keepsake stopped unexpectedly	Keepsake s’est arrêté de façon inattendue
+Open folder	Ouvrir le dossier
+Report the problem…	Signaler le problème…
+Restore from a backup	Restaurer à partir d’une sauvegarde
+Settings	Paramètres
+Sorry about that. Nothing you copied was lost, apart from what was copied in the last moment. Keepsake kept a short report of where it was; it has nothing you copied in it.	Désolé. Rien de ce que vous avez copié n’est perdu, sauf ce qui a été copié au dernier moment. Keepsake a gardé un court rapport de l’endroit où il en était ; il ne contient rien de ce que vous avez copié.
+The backup couldn't be made. %1	La sauvegarde n’a pas pu être faite. %1
+The backup password has to be set again on this PC, in Settings › Backups.	Le mot de passe des sauvegardes doit être défini à nouveau sur ce PC, dans Paramètres › Sauvegardes.
+The folder %1 isn't there. Is its drive connected?	Le dossier %1 n’est pas là. Son lecteur est-il branché ?
+The page for reporting problems couldn't be opened.	La page de signalement des problèmes n’a pas pu s’ouvrir.
+The report	Le rapport
+Unlock Keepsake first, then back it up.	Déverrouillez d’abord Keepsake, puis sauvegardez-le.
+Unlock Keepsake first.	Déverrouillez d’abord Keepsake.
+What happened, and what were you doing just before?	Que s’est-il passé, et que faisiez-vous juste avant ?
+%1 times	%1 fois
+, %1 lines	, %1 lignes
+All of it	Tout
+Asks for	Demande
+Choose an item to see all of it here.	Choisissez un élément pour le voir en entier ici.
+Copied	Copié
+Copy	Copier
+Copy as plain text	Copier en texte brut
+Copy text	Copier le texte
+Copy the text in the picture	Copier le texte de l’image
+Delete	Supprimer
+Details	Détails
+Edit	Modifier
+First copied	Copié pour la première fois
+From	De
+Hidden, because it looks like %1. It can still be copied without being shown.	Masqué, car cela ressemble à %1. Il peut quand même être copié sans être affiché.
+Hide the details	Masquer les détails
+It isn't secret	Ce n’est pas secret
+Kept	Conservé
+Kept, because it's pinned	Conservé, car il est épinglé
+Loading…	Chargement…
+Name	Nom
+Nothing chosen	Rien de choisi
+Private window	Fenêtre privée
+Put it on the clipboard	Le mettre dans le presse-papiers
+Saved	Enregistré
+Show it	L’afficher
+Site	Site
+Size	Taille
+Snippet	Extrait
+Tags	Étiquettes
+This picture couldn't be read.	Cette image n’a pas pu être lue.
+Used	Utilisé
+Without the formatting	Sans la mise en forme
+%1 of %2 ticked	%1 sur %2 cochés
+%1 of them are left out	%1 d’entre eux sont laissés de côté
+.keepsake: encrypted, and only Keepsake opens it	.keepsake : chiffré, et seul Keepsake l’ouvre
+1 of them is left out	1 d’entre eux est laissé de côté
+A table for Excel and the like	Un tableau pour Excel et autres
+Add the tag %1	Ajouter l’étiquette %1
+All	Tout
+Anyone who opens a %1 file can read it. Pictures and hidden items are left out.	Toute personne qui ouvre un fichier %1 peut le lire. Les images et les éléments masqués sont laissés de côté.
+Anyone with the file and Keepsake, on any PC	Toute personne ayant le fichier et Keepsake, sur n’importe quel PC
+Anyone with the password, on any PC	Toute personne ayant le mot de passe, sur n’importe quel PC
+Both	Les deux
+Cancel	Annuler
+Change it, then save it in its place, or as a new item beside the one you have.	Modifiez-le, puis enregistrez-le à sa place, ou comme nouvel élément à côté de celui que vous avez.
+Dear {name},\n\nThank you for your message of {date}.	Bonjour {name},\n\nMerci pour votre message du {date}.
+Easy to guess	Facile à deviner
+Encrypted twice, with AES-256 and ChaCha20. Only Keepsake opens .keepsake files, and only with this password. Without it, nobody can get it back.	Chiffré deux fois, avec AES-256 et ChaCha20. Seul Keepsake ouvre les fichiers .keepsake, et seulement avec ce mot de passe. Sans lui, personne ne peut le récupérer.
+Encrypted twice, with AES-256 and ChaCha20. Only Keepsake, signed in to this Windows account, opens it.	Chiffré deux fois, avec AES-256 et ChaCha20. Seul Keepsake, connecté à ce compte Windows, l’ouvre.
+Erase and reset	Effacer et réinitialiser
+Erase it	L’effacer
+Export	Exporter
+Export without password…	Exporter sans mot de passe…
+Export…	Exporter…
+Fair	Moyen
+Fill in	Remplir
+Find items	Rechercher des éléments
+Good	Bon
+Hidden item	Élément masqué
+Hide the password	Masquer le mot de passe
+In use	Utilisé
+It asks for: %1	Il demande : %1
+It stays on this PC just as it is, locked with the old password. Only that password opens it: if you remember it, open it from Settings › Privacy and security, and its items come back.	Il reste sur ce PC tel quel, verrouillé avec l’ancien mot de passe. Seul ce mot de passe l’ouvre : si vous vous en souvenez, ouvrez-le depuis Paramètres › Confidentialité et sécurité, et ses éléments reviennent.
+It's overwritten and deleted from this PC. Nobody can ever read it again, not even with the old password.	Il est écrasé et supprimé de ce PC. Personne ne pourra plus jamais le lire, même avec l’ancien mot de passe.
+It's pasted just as it is.	Il est collé tel quel.
+Items to export	Éléments à exporter
+Keep it locked	Le garder verrouillé
+Keepsake	Keepsake
+Kind of file	Type de fichier
+Leave out pinned	Laisser de côté les épinglés
+My Windows account	Mon compte Windows
+New password	Nouveau mot de passe
+No item has a tag yet	Aucun élément n’a encore d’étiquette
+No password	Sans mot de passe
+Nobody can open your history without its password, not even Keepsake, so it can't be recovered. Start again with a new password, and choose what happens to the history you have now.	Personne ne peut ouvrir votre historique sans son mot de passe, pas même Keepsake, il ne peut donc pas être récupéré. Recommencez avec un nouveau mot de passe et choisissez ce que devient l’historique que vous avez maintenant.
+None	Aucun
+Not encrypted with a password: anyone who has the file can open it in Keepsake, on any PC. Hidden items are left out.	Pas chiffré avec un mot de passe : toute personne ayant le fichier peut l’ouvrir dans Keepsake, sur n’importe quel PC. Les éléments masqués sont laissés de côté.
+Only %1 tags	Seulement les étiquettes %1
+Only tags	Seulement des étiquettes
+Only you, on this Windows account, and only with the password	Vous seul, sur ce compte Windows, et seulement avec le mot de passe
+Only you, signed in to this Windows account	Vous seul, connecté à ce compte Windows
+Open	Ouvrir
+Password	Mot de passe
+Picture	Image
+Plain text that other programs can read	Texte brut que d’autres programmes peuvent lire
+Reply to a customer	Répondre à un client
+Reset password	Réinitialiser le mot de passe
+Reset the password	Réinitialiser le mot de passe
+Save	Enregistrer
+Save as new	Enregistrer comme nouveau
+Show the password	Afficher le mot de passe
+Strong	Fort
+Tags, separated by commas	Étiquettes, séparées par des virgules
+Text	Texte
+That's one of the passwords people guess first. Choose another.	C’est l’un des mots de passe que l’on devine en premier. Choisissez-en un autre.
+The same password again	Le même mot de passe encore une fois
+The two passwords aren't the same.	Les deux mots de passe ne sont pas identiques.
+Tick every item shown	Cocher tous les éléments affichés
+Tick only the items with the tags you choose	Cocher seulement les éléments ayant les étiquettes choisies
+Tick the items to put in the file, then choose what kind of file it is and who can open it.	Cochez les éléments à mettre dans le fichier, puis choisissez le type de fichier et qui peut l’ouvrir.
+Untick every item shown	Décocher tous les éléments affichés
+Untick the pinned ones	Décocher les épinglés
+Use at least 8 characters.	Utilisez au moins 8 caractères.
+Use more than one or two different characters.	Utilisez plus d’un ou deux caractères différents.
+What goes in its place, for each of these:	Ce qui va à leur place, pour chacun d’eux :
+Who can open it	Qui peut l’ouvrir
+With pictures	Avec les images
+Words in braces, like {name}, are asked for each time you use it. {date}, {time} and {clipboard} fill themselves in.	Les mots entre accolades, comme {name}, sont demandés à chaque utilisation. {date}, {time} et {clipboard} se remplissent tout seuls.
+Words to find it by: search for #work, or choose a tag in the filter. Separate them with commas.	Des mots pour le retrouver : recherchez #travail ou choisissez une étiquette dans le filtre. Séparez-les par des virgules.
+work, code, address	travail, code, adresse
+Your history now	Votre historique actuel
+ and %1 more	 et %1 de plus
+%1 characters	%1 caractères
+%1 files	%1 fichiers
+%1 min ago	il y a %1 min
+(only spaces)	(seulement des espaces)
+1 character	1 caractère
+1 file	1 fichier
+Colour	Couleur
+File	Fichier
+Files	Fichiers
+Formatted text	Texte mis en forme
+Just now	À l’instant
+Link	Lien
+Today %1	Aujourd’hui %1
+Yesterday %1	Hier %1
+%1 is taken by another app. Choose another shortcut to paste the next one in Settings › General.	%1 est pris par une autre app. Choisissez un autre raccourci pour coller le suivant dans Paramètres › Général.
+All %1 pasted	Les %1 sont collés
+Any app	N’importe quelle app
+Any tag or none	N’importe quelle étiquette ou aucune
+Any time	N’importe quand
+Clear filters	Effacer les filtres
+Copied %1 files	%1 fichiers copiés
+Copied %1 lines, starting with “%2”	%1 lignes copiées, commençant par « %2 »
+Copied a picture	Une image copiée
+Copied any time	Copié n’importe quand
+Copied “%1”	« %1 » copié
+Copied. It looks like %1, so it stays hidden.	Copié. Cela ressemble à %1, donc cela reste masqué.
+Couldn't look for a new version: %1.	Impossible de chercher une nouvelle version : %1.
+Downloading the new version… %1%	Téléchargement de la nouvelle version… %1 %
+Downloading version %1…	Téléchargement de la version %1…
+Downloading version %1… %2%	Téléchargement de la version %1… %2 %
+Edit snippet	Modifier l’extrait
+Filter	Filtre
+Filter: %1	Filtre : %1
+From %1	De %1
+From any app	De n’importe quelle app
+Hidden items can't be edited. If it's harmless, choose “It isn't secret” first.	Les éléments masqués ne peuvent pas être modifiés. S’il est sans danger, choisissez d’abord « Ce n’est pas secret ».
+Install	Installer
+Install version %1?	Installer la version %1 ?
+Installing version %1…	Installation de la version %1…
+Install…	Installer…
+Keepsake closes while it's installed, and starts again after. Your history and settings stay as they are.	Keepsake se ferme pendant l’installation et redémarre ensuite. Votre historique et vos paramètres restent tels quels.
+Last %1 days	%1 derniers jours
+Looking for a new version…	Recherche d’une nouvelle version…
+New snippet	Nouvel extrait
+No tags yet. %1 gives the chosen items some.	Pas encore d’étiquettes. %1 en donne aux éléments choisis.
+No tags yet. “Tags…” in an item's menu gives it some.	Pas encore d’étiquettes. « Étiquettes… » dans le menu d’un élément lui en donne.
+No text was found in this picture. In another language? Add it in Settings › General.	Aucun texte trouvé dans cette image. Dans une autre langue ? Ajoutez-la dans Paramètres › Général.
+No text was found there. In another language? Add it in Settings › General.	Aucun texte trouvé à cet endroit. Dans une autre langue ? Ajoutez-la dans Paramètres › Général.
+Nothing copied yet	Rien de copié pour l’instant
+Only text, links and colours can be edited.	Seuls le texte, les liens et les couleurs peuvent être modifiés.
+Paste	Coller
+Pasting %1 items one after another, in the order they were copied. Press %2 in any app for each next one.	Collage de %1 éléments l’un après l’autre, dans l’ordre où ils ont été copiés. Appuyez sur %2 dans n’importe quelle app pour chaque suivant.
+Pasting one after another stopped	Collage l’un après l’autre arrêté
+Pictures can't be joined. Choose text, links or files.	Les images ne peuvent pas être réunies. Choisissez du texte, des liens ou des fichiers.
+Reading the text in the picture…	Lecture du texte de l’image…
+Reading the text…	Lecture du texte…
+Recording is paused, so it isn't kept.	L’enregistrement est en pause, donc ce n’est pas conservé.
+Saved as a new item. Enter pastes it.	Enregistré comme nouvel élément. Entrée le colle.
+Saved. Enter pastes it.	Enregistré. Entrée le colle.
+Show only what came from one app, has a tag, or was copied lately	N’afficher que ce qui vient d’une app, a une étiquette ou a été copié récemment
+Showing only: %1	Affichage seulement : %1
+Since yesterday	Depuis hier
+Snippet saved	Extrait enregistré
+Snippet saved. Its blanks are filled in each time you use it.	Extrait enregistré. Ses blancs sont remplis à chaque utilisation.
+Stop	Arrêter
+Tagged #%1	Étiqueté #%1
+That couldn't be put on the clipboard. Another app may be using it; try again.	Impossible de le mettre dans le presse-papiers. Une autre app l’utilise peut-être ; réessayez.
+The first of %1 is on the clipboard. Paste it, then press %2 for each next one.	Le premier des %1 est dans le presse-papiers. Collez-le, puis appuyez sur %2 pour chaque suivant.
+The installer couldn't be started.	Le programme d’installation n’a pas pu démarrer.
+The new version couldn't be downloaded: %1.	La nouvelle version n’a pas pu être téléchargée : %1.
+The picture can't be read from the disk.	L’image ne peut pas être lue depuis le disque.
+The screen couldn't be read. Try again.	L’écran n’a pas pu être lu. Réessayez.
+The text couldn't be copied. Try again.	Le texte n’a pas pu être copié. Réessayez.
+The text in the picture is copied, and kept as a new item	Le texte de l’image est copié, et conservé comme nouvel élément
+The text is kept as a new item, but couldn't be copied.	Le texte est conservé comme nouvel élément, mais n’a pas pu être copié.
+Today	Aujourd’hui
+Unlocking…	Déverrouillage…
+Version %1 couldn't be downloaded: %2.	La version %1 n’a pas pu être téléchargée : %2.
+Version %1 is ready to install	La version %1 est prête à installer
+Version %1 is ready to install.	La version %1 est prête à installer.
+Version %1 is ready to install. Open Keepsake to install it.	La version %1 est prête à installer. Ouvrez Keepsake pour l’installer.
+Windows can't read text yet. Add a language in Settings › General › Languages it reads.	Windows ne sait pas encore lire le texte. Ajoutez une langue dans Paramètres › Général › Langues qu’il lit.
+Windows Hello couldn't open Keepsake. Enter your password.	Windows Hello n’a pas pu ouvrir Keepsake. Saisissez votre mot de passe.
+Windows Hello isn't available right now. Enter your password.	Windows Hello n’est pas disponible pour le moment. Saisissez votre mot de passe.
+Windows Hello was set up anew, so it no longer opens Keepsake. Enter your password, then turn it on again in Settings › Privacy and security.	Windows Hello a été reconfiguré, il n’ouvre donc plus Keepsake. Saisissez votre mot de passe, puis réactivez-le dans Paramètres › Confidentialité et sécurité.
+With any tag or none	Avec n’importe quelle étiquette ou aucune
+You have the newest version	Vous avez la version la plus récente
+Part of the history couldn't be read. A copy of the file was put aside.	Une partie de l’historique n’a pas pu être lue. Une copie du fichier a été mise de côté.
+Hidden item, looks like %1, %2	Élément masqué, ressemble à %1, %2
+Picture, %1, %2	Image, %1, %2
+%1 items merged into a new one, at the top	%1 éléments réunis en un nouveau, tout en haut
+%1 taken out, %2 added.	%1 retirés, %2 ajoutés.
+%1 tracking parts taken out. The clean link is copied.	%1 éléments de pistage retirés. Le lien propre est copié.
+%1 words	%1 mots
+%1 words added.	%1 mots ajoutés.
+%1 words taken out.	%1 mots retirés.
+1 tracking part taken out. The clean link is copied.	1 élément de pistage retiré. Le lien propre est copié.
+1 word	1 mot
+1 word added.	1 mot ajouté.
+1 word taken out.	1 mot retiré.
+an app	une app
+Anyone who can see your screen, or a photo of it, can read this code.	Toute personne qui voit votre écran, ou une photo de celui-ci, peut lire ce code.
+Changed, kept as a new item, and copied	Modifié, conservé comme nouvel élément et copié
+Choose two or more texts, links or files to merge. Pictures can't be merged.	Choisissez au moins deux textes, liens ou fichiers à réunir. Les images ne peuvent pas être réunies.
+Compare	Comparer
+Copy picture	Copier l’image
+Done	Terminé
+For %1 minutes	Pendant %1 minutes
+For 1 hour	Pendant 1 heure
+From the older item to the newer one. What was taken out is struck through; what was added is underlined.	De l’élément le plus ancien au plus récent. Ce qui a été retiré est barré ; ce qui a été ajouté est souligné.
+Hidden: it looks like %1.	Masqué : cela ressemble à %1.
+It couldn't be saved there. Choose another folder.	Impossible de l’enregistrer à cet endroit. Choisissez un autre dossier.
+It looks like %1. In a file it isn't encrypted: anyone who can open the file can read it.	Cela ressemble à %1. Dans un fichier, ce n’est pas chiffré : toute personne qui peut ouvrir le fichier peut le lire.
+It's kept as a new item, but couldn't be copied. Try again.	Il est conservé comme nouvel élément, mais n’a pas pu être copié. Réessayez.
+It's too long for a QR code: at most %1 letters fit, fewer in other alphabets.	C’est trop long pour un code QR : %1 lettres au plus y tiennent, moins dans d’autres alphabets.
+JPEG picture (*.jpg *.jpeg)	Image JPEG (*.jpg *.jpeg)
+Newer: %1, from %2	Plus récent : %1, de %2
+Nothing to change: it's like that already.	Rien à changer : c’est déjà ainsi.
+Nothing to take out of this link.	Rien à retirer de ce lien.
+Older: %1, from %2	Plus ancien : %1, de %2
+Only spaces, line breaks or punctuation differ.	Seuls les espaces, les retours à la ligne ou la ponctuation diffèrent.
+Pause for %1 minutes	Pause de %1 minutes
+Pause for 1 hour	Pause d’1 heure
+Pause recording	Mettre l’enregistrement en pause
+Pause until I turn it back on	Pause jusqu’à ce que je le réactive
+Picture %1	Image %1
+PNG picture (*.png)	Image PNG (*.png)
+Point your phone's camera at the code. A link opens in its browser; text can be copied there.	Pointez l’appareil photo de votre téléphone vers le code. Un lien s’ouvre dans son navigateur ; le texte peut y être copié.
+QR code	Code QR
+Resume recording	Reprendre l’enregistrement
+Save anyway	Enregistrer quand même
+Save as file	Enregistrer dans un fichier
+Save it as a file?	L’enregistrer dans un fichier ?
+Save picture…	Enregistrer l’image…
+Save the QR code	Enregistrer le code QR
+Saved as %1	Enregistré sous %1
+Send to your phone	Envoyer sur votre téléphone
+Text (*.txt)	Texte (*.txt)
+The differences	Les différences
+There's no item %1.	Il n’y a pas d’élément %1.
+They're the same.	Ils sont identiques.
+Until I turn it back on	Jusqu’à ce que je le réactive
+Web page, with its formatting (*.html)	Page web, avec sa mise en forme (*.html)
+%1 belongs to Windows. Choose another.	%1 appartient à Windows. Choisissez-en un autre.
+%1 copies, pastes or undoes in the search and the list. Choose another.	%1 copie, colle ou annule dans la recherche et la liste. Choisissez-en un autre.
+%1 moves through the list or edits the search. Choose another.	%1 se déplace dans la liste ou modifie la recherche. Choisissez-en un autre.
+%1 types in the search. Use it with Ctrl or Alt.	%1 écrit dans la recherche. Utilisez-le avec Ctrl ou Alt.
+Keys with Win belong to Windows here. Use Ctrl or Alt.	Ici, les touches avec Win appartiennent à Windows. Utilisez Ctrl ou Alt.
+Use Ctrl or Alt with the numbers, so they can still be typed in the search.	Utilisez Ctrl ou Alt avec les chiffres, pour qu’ils puissent encore être tapés dans la recherche.
+Use it with Win, Ctrl or Alt, so it doesn't get in the way of typing in other apps.	Utilisez-le avec Win, Ctrl ou Alt, pour qu’il ne gêne pas la saisie dans d’autres apps.
+After “Paste one after another”, press it in any app for each next item.	Après « Coller l’un après l’autre », appuyez dessus dans n’importe quelle app pour chaque élément suivant.
+Clear the search, or go back	Effacer la recherche, ou revenir en arrière
+Copy the text in a picture	Copier le texte d’une image
+Drag over any part of the screen, or click a window, and the text there is copied.	Faites glisser sur n’importe quelle partie de l’écran, ou cliquez sur une fenêtre, et le texte qui s’y trouve est copié.
+Edit the text before pasting it	Modifier le texte avant de le coller
+Paste or copy one of the first nine	Coller ou copier l’un des neuf premiers
+Paste or copy the chosen item	Coller ou copier l’élément choisi
+Paste the next one	Coller le suivant
+Pin or unpin	Épingler ou désépingler
+Press it in any app: Keepsake comes up with the search ready, and Enter pastes what you chose.	Appuyez dessus dans n’importe quelle app : Keepsake apparaît avec la recherche prête, et Entrée colle ce que vous avez choisi.
+Press the keys with a number. Hold them to see the numbers.	Appuyez sur les touches avec un chiffre. Maintenez-les pour voir les chiffres.
+Quick list at the text cursor	Liste rapide au curseur de texte
+Show or hide the details	Afficher ou masquer les détails
+The same, as plain text	Pareil, en texte brut
+%1 hidden as secret	%1 masqués comme secrets
+%1 is taken by another app. Choose another shortcut in Settings.	%1 est pris par une autre app. Choisissez un autre raccourci dans Paramètres.
+%1 items	%1 éléments
+%1 items brought back from the old history. Its file was erased.	%1 éléments récupérés de l’ancien historique. Son fichier a été effacé.
+%1 items deleted	%1 éléments supprimés
+%1 items imported with their dates and times	%1 éléments importés avec leurs dates et heures
+%1 minutes	%1 minutes
+%1 more wrong ones erase the history.	Encore %1 mauvais mots de passe et l’historique est effacé.
+%1 of %2	%1 sur %2
+%1 seconds	%1 secondes
+%1 were here already	%1 étaient déjà là
+1 item	1 élément
+1 item brought back from the old history. Its file was erased.	1 élément récupéré de l’ancien historique. Son fichier a été effacé.
+1 item imported with its date and time	1 élément importé avec sa date et son heure
+1 minute	1 minute
+1 second	1 seconde
+1 was here already	1 était déjà là
+After %1 wrong passwords in a row, the history was erased, as set in Settings.	Après %1 mauvais mots de passe d’affilée, l’historique a été effacé, comme indiqué dans les Paramètres.
+Back again	Rétabli
+Back to the history	Retour à l’historique
+Change text	Modifier le texte
+Clear	Vider
+Clear history…	Vider l’historique…
+Clear the history?	Vider l’historique ?
+Click “Paused” at the bottom to go on, and what you copy appears here.	Cliquez sur « En pause » en bas pour continuer, et ce que vous copiez apparaîtra ici.
+Clipboard history %1	Historique du presse-papiers %1
+Copied as plain text	Copié en texte brut
+Copied. The clipboard is cleared in %1 seconds.	Copié. Le presse-papiers est vidé dans %1 secondes.
+Copy from screen	Copier depuis l’écran
+Copy something in any app and it appears here.	Copiez quelque chose dans n’importe quelle app, et cela apparaîtra ici.
+Copy something in any app and it appears here. Open Keepsake from anywhere with %1.	Copiez quelque chose dans n’importe quelle app, et cela apparaîtra ici. Ouvrez Keepsake de n’importe où avec %1.
+Copy text from the screen	Copier du texte depuis l’écran
+Copy the text in any part of the screen, also where it can't be selected	Copier le texte de n’importe quelle partie de l’écran, même là où il ne peut pas être sélectionné
+Copy the text in it	Copier le texte qu’elle contient
+Copy together	Copier ensemble
+Copy without tracking	Copier sans pistage
+CSV (*.csv)	CSV (*.csv)
+Delete %1 items	Supprimer %1 éléments
+Deleted	Supprimé
+Each on a line of its own	Chacun sur sa propre ligne
+Edit snippet…	Modifier l’extrait…
+Edit…	Modifier…
+Encrypted	Chiffré
+Encrypted twice, with AES-256 and ChaCha20. It opens only with your password, on your Windows account.	Chiffré deux fois, avec AES-256 et ChaCha20. Il ne s’ouvre qu’avec votre mot de passe, sur votre compte Windows.
+Encrypted twice, with AES-256 and ChaCha20. Only your Windows account can open it.	Chiffré deux fois, avec AES-256 et ChaCha20. Seul votre compte Windows peut l’ouvrir.
+Enter the password it was locked with. Its items come back into your history, with their dates and times, and the old file is erased.	Saisissez le mot de passe avec lequel il a été verrouillé. Ses éléments reviennent dans votre historique, avec leurs dates et heures, et l’ancien fichier est effacé.
+Enter your password to see your history. %1 new copies are waiting.	Saisissez votre mot de passe pour voir votre historique. %1 nouvelles copies attendent.
+Enter your password to see your history. 1 new copy is waiting.	Saisissez votre mot de passe pour voir votre historique. 1 nouvelle copie attend.
+Enter your password to see your history. What you copy is still recorded.	Saisissez votre mot de passe pour voir votre historique. Ce que vous copiez est toujours enregistré.
+Enter your password.	Saisissez votre mot de passe.
+Erase everything	Tout effacer
+Erase everything?	Tout effacer ?
+Everything except your %1 pinned items and your snippets is erased from this PC. This can't be undone.	Tout, sauf vos %1 éléments épinglés et vos extraits, est effacé de ce PC. C’est irréversible.
+Everything in “%1” is here already.	Tout ce qui est dans « %1 » est déjà là.
+Everything is erased	Tout est effacé
+Everything you copied is erased from this PC. Snippets stay. This can't be undone.	Tout ce que vous avez copié est effacé de ce PC. Les extraits restent. C’est irréversible.
+Everything you copy is kept. Click to pause it for a while.	Tout ce que vous copiez est conservé. Cliquez pour mettre en pause un moment.
+Export %1 items…	Exporter %1 éléments…
+Export history	Exporter l’historique
+Export the history	Exporter l’historique
+Exported to “%1”	Exporté vers « %1 »
+Forgot the password?	Mot de passe oublié ?
+History	Historique
+Import	Importer
+Import entries with their dates and times	Importer des éléments avec leurs dates et heures
+Import…	Importer…
+JSON (*.json)	JSON (*.json)
+Keep on top	Toujours au premier plan
+Keepsake asks for it when it starts and after it locks.	Keepsake le demande au démarrage et après s’être verrouillé.
+Keepsake export (*.keepsake)	Export Keepsake (*.keepsake)
+Keepsake is locked	Keepsake est verrouillé
+Keepsake: %1 of %2 pasted. %3 pastes the next one.	Keepsake : %1 sur %2 collés. %3 colle le suivant.
+Keepsake: recording is paused	Keepsake : l’enregistrement est en pause
+Keepsake: recording is paused until %1	Keepsake : l’enregistrement est en pause jusqu’à %1
+Lock	Verrouiller
+Lock (set a password first)	Verrouiller (définissez d’abord un mot de passe)
+Maximize	Agrandir
+Merge into one item	Réunir en un seul élément
+Minimize	Réduire
+More	Plus
+More kinds	Autres types
+New password set. The old history is kept, locked with the old password, in Settings › Privacy and security.	Nouveau mot de passe défini. L’ancien historique est conservé, verrouillé avec l’ancien mot de passe, dans Paramètres › Confidentialité et sécurité.
+New password set. The old history was erased for good.	Nouveau mot de passe défini. L’ancien historique a été effacé définitivement.
+No snippets yet. %1 makes one: text with a name, to use again. Write {name} where something should be filled in each time.	Pas encore d’extraits. %1 en crée un : du texte avec un nom, à réutiliser. Écrivez {name} là où quelque chose doit être rempli à chaque fois.
+No snippets yet. “Save as snippet…” in an item's menu makes one: text with a name, to use again. Write {name} where something should be filled in each time.	Pas encore d’extraits. « Enregistrer comme extrait… » dans le menu d’un élément en crée un : du texte avec un nom, à réutiliser. Écrivez {name} là où quelque chose doit être rempli à chaque fois.
+Nothing found	Rien trouvé
+Nothing here matches the filter.	Rien ici ne correspond au filtre.
+Nothing here matches the filter. %1 clears it.	Rien ici ne correspond au filtre. %1 l’efface.
+Nothing of this kind has been copied yet.	Rien de ce type n’a encore été copié.
+Nothing you copied matches “%1”.	Rien de ce que vous avez copié ne correspond à « %1 ».
+On one line, with commas	Sur une ligne, avec des virgules
+On one line, with spaces	Sur une ligne, avec des espaces
+One more wrong one erases the history.	Encore un mauvais mot de passe et l’historique est effacé.
+Open it from anywhere with %1	Ouvrez-le de n’importe où avec %1
+Open Keepsake	Ouvrir Keepsake
+Open the old history	Ouvrir l’ancien historique
+Open “%1”	Ouvrir « %1 »
+Opening your history…	Ouverture de votre historique…
+Paste one after another	Coller l’un après l’autre
+Paste together	Coller ensemble
+Paused	En pause
+Paused, %1 min left	En pause, %1 min restantes
+Pin	Épingler
+Pinned. Pinned items stay until you unpin them.	Épinglé. Les éléments épinglés restent jusqu’à ce que vous les désépingliez.
+Privacy and security	Confidentialité et sécurité
+Quit Keepsake	Quitter Keepsake
+Recording	Enregistrement
+Recording goes on by itself at %1. Click to go on now.	L’enregistrement reprend tout seul à %1. Cliquez pour reprendre maintenant.
+Recording is paused	L’enregistrement est en pause
+Recording is paused. Click to go on.	L’enregistrement est en pause. Cliquez pour continuer.
+Restore	Restaurer
+Save as file…	Enregistrer dans un fichier…
+Save as snippet…	Enregistrer comme extrait…
+Search the history	Rechercher dans l’historique
+Search what you copied	Rechercher
+Send to phone…	Envoyer sur le téléphone…
+Set a password	Définir un mot de passe
+Set a password first. Then Keepsake can lock, and nobody can read the history without it.	Définissez d’abord un mot de passe. Keepsake pourra alors se verrouiller, et personne ne pourra lire l’historique sans lui.
+Set a password first: a portable Keepsake needs one.	Définissez d’abord un mot de passe : un Keepsake portable en a besoin.
+Set password	Définir le mot de passe
+Show	Afficher
+Show everything	Tout afficher
+Show: %1	Afficher : %1
+Start a new history	Commencer un nouvel historique
+Start a new history?	Commencer un nouvel historique ?
+Start a new history…	Commencer un nouvel historique…
+Tags…	Étiquettes…
+The export couldn't be written. %1	L’export n’a pas pu être écrit. %1
+The file that can't be opened is kept in Keepsake's folder, in case it can be read later. A new, empty history begins.	Le fichier qui ne peut pas être ouvert est gardé dans le dossier de Keepsake, au cas où il pourrait être lu plus tard. Un nouvel historique vide commence.
+The history is cleared	L’historique est vidé
+The history was erased after %1 wrong passwords.	L’historique a été effacé après %1 mauvais mots de passe.
+The password couldn't be reset. Is the disk full?	Le mot de passe n’a pas pu être réinitialisé. Le disque est-il plein ?
+The password couldn't be reset: the old history couldn't be put aside.	Le mot de passe n’a pas pu être réinitialisé : l’ancien historique n’a pas pu être mis de côté.
+The whole history, pinned items and snippets too, is erased from this PC. This can't be undone.	Tout l’historique, y compris les éléments épinglés et les extraits, est effacé de ce PC. C’est irréversible.
+There's nothing to export yet.	Il n’y a encore rien à exporter.
+This export is locked with a password. Only Keepsake can open it, and only with that password.	Cet export est verrouillé par un mot de passe. Seul Keepsake peut l’ouvrir, et seulement avec ce mot de passe.
+Too many wrong passwords. Try again in %1.	Trop de mauvais mots de passe. Réessayez dans %1.
+Undo	Annuler
+Unlock	Déverrouiller
+Unlock Keepsake, and “%1” is imported.	Déverrouillez Keepsake, et « %1 » sera importé.
+Unlock with Windows Hello	Déverrouiller avec Windows Hello
+Unpin	Désépingler
+Unpinned	Désépinglé
+What isn't kept	Ce qui n’est pas conservé
+Windows Hello no longer opens this history. Enter your password, then turn Windows Hello on again in Settings.	Windows Hello n’ouvre plus cet historique. Saisissez votre mot de passe, puis réactivez Windows Hello dans les Paramètres.
+With a blank line between	Avec une ligne vide entre eux
+You can put the file aside and start a new, empty history.	Vous pouvez mettre le fichier de côté et commencer un nouvel historique vide.
+Your face, fingerprint or PIN	Votre visage, votre empreinte ou votre code PIN
+Your history can't be opened	Votre historique ne peut pas être ouvert
+“%1” can't be imported. %2	« %1 » ne peut pas être importé. %2
+“%1” has nothing to import.	« %1 » n’a rien à importer.
+Colour values such as #ff7a3d	Valeurs de couleur comme #ff7a3d
+Colours	Couleurs
+Everything you copied	Tout ce que vous avez copié
+Files and folders copied in File Explorer	Fichiers et dossiers copiés dans l’Explorateur de fichiers
+Links	Liens
+Pinned	Épinglés
+Pinned items stay until you unpin them	Les éléments épinglés restent jusqu’à ce que vous les désépingliez
+Screenshots and copied pictures	Captures d’écran et images copiées
+Snippets	Extraits
+Text you saved to use again, with a name. Ctrl+N makes one.	Du texte enregistré pour être réutilisé, avec un nom. Ctrl+N en crée un.
+Text, with or without formatting	Texte, avec ou sans mise en forme
+Web addresses and e-mail addresses	Adresses web et adresses e-mail
+Drop it to open it	Déposez-le pour l’ouvrir
+Drop them to open them	Déposez-les pour les ouvrir
+%1 as plain text	%1 en texte brut
+%1 pastes	%1 colle
+Esc closes	Échap ferme
+Nothing is kept yet. What you copy shows up here.	Rien n’est encore conservé. Ce que vous copiez apparaît ici.
+Nothing matches “%1”.	Rien ne correspond à « %1 ».
+Quick list	Liste rapide
+Search	Rechercher
+asks for %1 things	demande %1 choses
+asks for 1 thing	demande 1 chose
+copied %1 times	copié %1 fois
+formatted	mis en forme
+Hidden: looks like %1	Masqué : ressemble à %1
+imported	importé
+private window	fenêtre privée
+Drag over the text to copy, or click a window	Faites glisser sur le texte à copier, ou cliquez sur une fenêtre
+Enter copies the text of the whole screen; Esc cancels.	Entrée copie le texte de tout l’écran ; Échap annule.
+Whole screen	Tout l’écran
+a card number	un numéro de carte
+a password	un mot de passe
+a payment key	une clé de paiement
+a private key	une clé privée
+a sign-in token	un jeton de connexion
+an access key	une clé d’accès
+an access token	un jeton d’accès
+an API key	une clé d’API
+an identity number	un numéro d’identité
+%1 and %2 more	%1 et %2 de plus
+%1 copies text from the screen.	%1 copie du texte depuis l’écran.
+%1 days	%1 jours
+%1 hours	%1 heures
+%1 is overwritten and deleted from this PC. Nobody can ever read it again, not even with its password.	%1 est écrasé et supprimé de ce PC. Personne ne pourra plus jamais le lire, même avec son mot de passe.
+%1 is taken by Windows or another app. Choose another one.	%1 est pris par Windows ou une autre app. Choisissez-en un autre.
+%1 is the key for “%2”. Use it for “%3” instead? “%2” is left without a key.	%1 est la touche de « %2 ». L’utiliser plutôt pour « %3 » ? « %2 » reste alors sans touche.
+%1 items are older than that, and are erased now. This can't be undone.	%1 éléments sont plus anciens et sont effacés maintenant. C’est irréversible.
+%1 MB	%1 Mo
+%1 opens Keepsake from any app.	%1 ouvre Keepsake depuis n’importe quelle app.
+%1 shows a small list where you type.	%1 affiche une petite liste là où vous tapez.
+%1. %2 backups are in the folder.	%1. %2 sauvegardes sont dans le dossier.
+%1. Text in other languages comes out wrong until Windows has them too.	%1. Le texte dans d’autres langues sort mal tant que Windows ne les a pas aussi.
+1 day	1 jour
+1 hour	1 heure
+1 MB	1 Mo
+1 year	1 an
+16 MB	16 Mo
+256 KB	256 Ko
+4 MB	4 Mo
+A backup opens only with it, on this PC or another. Keepsake can't find it out for you: keep it somewhere safe. Backups made before a change keep the password they were made with.	Une sauvegarde ne s’ouvre qu’avec lui, sur ce PC ou un autre. Keepsake ne peut pas le retrouver pour vous : gardez-le en lieu sûr. Les sauvegardes faites avant un changement gardent le mot de passe avec lequel elles ont été faites.
+A copy of your history in a folder you choose, such as OneDrive or a USB drive. It's locked with a password of its own, so it opens on any PC, and only with that password.	Une copie de votre historique dans un dossier de votre choix, comme OneDrive ou une clé USB. Elle est verrouillée par son propre mot de passe, elle s’ouvre donc sur n’importe quel PC, et seulement avec ce mot de passe.
+A new backup password	Un nouveau mot de passe pour les sauvegardes
+A password for your backups	Un mot de passe pour vos sauvegardes
+A portable Keepsake keeps its password: only the password goes with it from PC to PC.	Un Keepsake portable garde son mot de passe : seul le mot de passe le suit d’un PC à l’autre.
+A short note by the pointer says what was kept. It doesn't take the focus or get in the way of clicks.	Une courte note près du pointeur indique ce qui a été conservé. Elle ne prend pas le focus et ne gêne pas les clics.
+A thick frame shows what the keyboard is on.	Un cadre épais montre où se trouve le clavier.
+About	À propos
+Accent colour	Couleur d’accentuation
+Add	Ajouter
+Add a language…	Ajouter une langue…
+Add an app…	Ajouter une app…
+Add languages to read	Ajouter des langues à lire
+Adding %1… Windows asks for permission, then downloads it. This can take a few minutes.	Ajout de %1… Windows demande l’autorisation, puis la télécharge. Cela peut prendre quelques minutes.
+And copies from private windows. Counted from when they were copied; pinned ones stay.	Et les copies des fenêtres privées. Compté à partir du moment où elles ont été copiées ; les épinglés restent.
+Another app has the keys for %1, so they stay as they were	Une autre app a les touches de %1, elles restent donc telles quelles
+Another app…	Une autre app…
+Anywhere in Windows	Partout dans Windows
+Appearance	Apparence
+Apps (*.exe)	Apps (*.exe)
+Apps to leave out	Apps à laisser de côté
+As Windows	Comme Windows
+Ask for a password to see the history. Without it, nobody can read the history, not even someone using your Windows account.	Demander un mot de passe pour voir l’historique. Sans lui, personne ne peut lire l’historique, pas même quelqu’un qui utilise votre compte Windows.
+Back to %1	Retour à %1
+Back up automatically	Sauvegarder automatiquement
+Back up now	Sauvegarder maintenant
+Backup password	Mot de passe des sauvegardes
+Backup password changed. The next backup uses it.	Mot de passe des sauvegardes changé. La prochaine sauvegarde l’utilise.
+Backups	Sauvegardes
+Backups from now on open with it. The ones made before keep the password they were made with.	Les sauvegardes s’ouvrent désormais avec lui. Celles faites avant gardent le mot de passe avec lequel elles ont été faites.
+Backups kept	Sauvegardes conservées
+Backups open only with it, on any PC. It can be the same as Keepsake's own password, or another. It can't be recovered: keep it somewhere safe.	Les sauvegardes ne s’ouvrent qu’avec lui, sur n’importe quel PC. Il peut être le même que le mot de passe de Keepsake, ou un autre. Il ne peut pas être récupéré : gardez-le en lieu sûr.
+Brings back what's in a backup, with its dates, pins and tags. What you have now stays: nothing is replaced.	Récupère ce qui se trouve dans une sauvegarde, avec ses dates, épingles et étiquettes. Ce que vous avez maintenant reste : rien n’est remplacé.
+Change keys…	Changer les touches…
+Change password	Changer le mot de passe
+Change the password	Changer le mot de passe
+Change these and every other key.	Changer celles-ci et toutes les autres touches.
+Change…	Changer…
+Check now	Vérifier maintenant
+Choose a new password	Choisissez un nouveau mot de passe
+Choose apps	Choisir des apps
+Choose apps…	Choisir des apps…
+Clean links	Nettoyer les liens
+Clear the clipboard after pasting a hidden item	Vider le presse-papiers après avoir collé un élément masqué
+Clear the history	Vider l’historique
+Clear the history when Keepsake quits	Vider l’historique quand Keepsake se ferme
+Click a key, then press the new one. Backspace leaves it without a key; Esc keeps it as it was.	Cliquez sur une touche, puis appuyez sur la nouvelle. Backspace la laisse sans touche ; Échap la garde telle quelle.
+Copies from private browser windows	Copies des fenêtres de navigation privée
+Counts while Keepsake isn't in front. What you copy is still recorded while it's locked.	Compte tant que Keepsake n’est pas au premier plan. Ce que vous copiez est toujours enregistré pendant qu’il est verrouillé.
+Crash reports	Rapports de plantage
+d MMMM yyyy, HH:mm	d MMMM yyyy, HH:mm
+Don't keep it	Ne pas le conserver
+Double-click an export to import it, with its dates and times.	Double-cliquez sur un export pour l’importer, avec ses dates et heures.
+Easier to see and use	Plus facile à voir et à utiliser
+Enter the password you use now.	Saisissez le mot de passe que vous utilisez maintenant.
+Erase	Effacer
+Erase deleted items from the disk at once	Effacer tout de suite du disque les éléments supprimés
+Erase everything…	Tout effacer…
+Erase hidden items after	Effacer les éléments masqués après
+Erase the history after 10 wrong passwords	Effacer l’historique après 10 mauvais mots de passe
+Erase the old history?	Effacer l’ancien historique ?
+Erase them	Les effacer
+Erase…	Effacer…
+Every day	Chaque jour
+Every day, to %1. The newest %2 are kept.	Chaque jour, vers %1. Les %2 plus récentes sont conservées.
+Every key back as it was when Keepsake came.	Toutes les touches comme à l’arrivée de Keepsake.
+Every key is back as it was	Toutes les touches sont revenues comme avant
+Every week	Chaque semaine
+Every week, to %1. The newest %2 are kept.	Chaque semaine, vers %1. Les %2 plus récentes sont conservées.
+Everything except pinned items and snippets is erased from this PC.	Tout, sauf les éléments épinglés et les extraits, est effacé de ce PC.
+Everything you copy is kept, newest first, until one of these limits says otherwise. Pinned items are always kept.	Tout ce que vous copiez est conservé, le plus récent en premier, jusqu’à ce qu’une de ces limites en décide autrement. Les éléments épinglés sont toujours conservés.
+Files and folders	Fichiers et dossiers
+Folder	Dossier
+For someone who tries to guess it. After 5 wrong passwords in a row Keepsake makes them wait anyway, longer each time.	Pour quelqu’un qui essaie de le deviner. Après 5 mauvais mots de passe d’affilée, Keepsake le fait attendre de toute façon, plus longtemps à chaque fois.
+For the chosen item, switches and the main button.	Pour l’élément choisi, les interrupteurs et le bouton principal.
+Forget items older than	Oublier les éléments de plus de
+Forget what is older?	Oublier ce qui est plus ancien ?
+Formatting	Mise en forme
+General	Général
+Hidden items show only “Hidden” in the list until you choose to see them, and are erased after a while.	Les éléments masqués n’affichent que « Masqué » dans la liste jusqu’à ce que vous choisissiez de les voir, et sont effacés au bout d’un moment.
+Hide it	Le masquer
+Hide the window from screenshots and screen sharing	Masquer la fenêtre des captures d’écran et du partage d’écran
+High contrast	Contraste élevé
+History of %1	Historique du %1
+How Keepsake looks. Changes show at once.	L’apparence de Keepsake. Les changements se voient tout de suite.
+How Keepsake starts, and how you bring it up.	Comment Keepsake démarre, et comment vous l’ouvrez.
+How often	Fréquence
+How you bring Keepsake up. This one is portable: it keeps everything in the Data folder beside it, and leaves nothing on the PC.	Comment vous ouvrez Keepsake. Celui-ci est portable : il garde tout dans le dossier Data à côté de lui, et ne laisse rien sur le PC.
+If Keepsake ever stops, it keeps a short report of where it was, with nothing you copied in it.	Si Keepsake s’arrête un jour, il garde un court rapport de l’endroit où il en était, sans rien de ce que vous avez copié.
+In Keepsake	Dans Keepsake
+Incognito and InPrivate windows ask not to keep what's copied in them. For a while: you can still paste it, then it's erased with the hidden items.	Les fenêtres de navigation privée et InPrivate demandent de ne pas conserver ce qui y est copié. Pour un moment : vous pouvez encore le coller, puis il est effacé avec les éléments masqués.
+Install %1…	Installer %1…
+It opens only with the password it had. Its items come back into your history, with their dates and times.	Il ne s’ouvre qu’avec le mot de passe qu’il avait. Ses éléments reviennent dans votre historique, avec leurs dates et heures.
+Keep at most	Conserver au plus
+Keep it as it is	Le laisser tel quel
+Keep only %1 items?	Ne conserver que %1 éléments ?
+Keep recording when the window is closed	Continuer l’enregistrement quand la fenêtre est fermée
+Keep them	Les conserver
+Keep them for a while	Les conserver un moment
+KeePass, 1Password, Bitwarden and others tell Windows not to keep what they copy. Keepsake listens.	KeePass, 1Password, Bitwarden et d’autres demandent à Windows de ne pas conserver ce qu’ils copient. Keepsake les écoute.
+Keeps everything you copy on this PC, encrypted twice, with AES-256 and ChaCha20. Nothing is ever sent anywhere: Keepsake doesn't use the internet.	Conserve tout ce que vous copiez sur ce PC, chiffré deux fois, avec AES-256 et ChaCha20. Rien n’est jamais envoyé nulle part : Keepsake n’utilise pas Internet.
+Keeps everything you copy on this PC, encrypted twice, with AES-256 and ChaCha20. Nothing you copy ever leaves this PC. The only thing Keepsake asks the internet is whether there's a new version, if you let it.	Conserve tout ce que vous copiez sur ce PC, chiffré deux fois, avec AES-256 et ChaCha20. Rien de ce que vous copiez ne quitte jamais ce PC. La seule chose que Keepsake demande à Internet, c’est s’il y a une nouvelle version, si vous l’y autorisez.
+Keepsake asks for it when it starts and after it locks. Nobody can read the history without it, and it can't be recovered: keep it somewhere safe.	Keepsake le demande au démarrage et après s’être verrouillé. Personne ne peut lire l’historique sans lui, et il ne peut pas être récupéré : gardez-le en lieu sûr.
+Keepsake asks for it when it starts and after it locks. Nobody can recover it: if it's forgotten, you can only start a new history, so keep it somewhere safe.	Keepsake le demande au démarrage et après s’être verrouillé. Personne ne peut le récupérer : s’il est oublié, vous ne pouvez que commencer un nouvel historique, alors gardez-le en lieu sûr.
+Keepsake reads %1 now	Keepsake lit maintenant : %1
+Keepsake speaks the new language the next time it starts.	Keepsake parle la nouvelle langue au prochain démarrage.
+Keepsake speaks the new language when it starts again. What you copy meanwhile is kept.	Keepsake parle la nouvelle langue quand il redémarre. Ce que vous copiez entre-temps est conservé.
+Keepsake starts quietly when you sign in, so nothing you copy is missed.	Keepsake démarre discrètement quand vous vous connectez, pour que rien de ce que vous copiez ne soit manqué.
+Keepsake stays in the notification area, next to the clock. Quit it from there or with %1.	Keepsake reste dans la zone de notification, près de l’horloge. Quittez-le depuis là ou avec %1.
+Keepsake stays in the notification area, next to the clock. Quit it from there.	Keepsake reste dans la zone de notification, près de l’horloge. Quittez-le depuis là.
+Keepsake's own key	La touche de Keepsake
+Keys	Touches
+Language	Langue
+Languages	Langues
+Languages it reads	Langues qu’il lit
+Larger ones aren't kept. A full-screen screenshot is about 1 to 5 MB.	Les plus grandes ne sont pas conservées. Une capture de tout l’écran fait environ 1 à 5 Mo.
+Largest picture	Image la plus grande
+Last backup	Dernière sauvegarde
+Leave out what password managers mark as private	Laisser de côté ce que les gestionnaires de mots de passe marquent comme privé
+Leave them out	Les laisser de côté
+Less motion	Moins d’animations
+Licences	Licences
+Lock after	Verrouiller après
+Lock when Windows locks	Verrouiller quand Windows se verrouille
+Lock when you're away for	Verrouiller quand vous êtes absent depuis
+Locked with an old password	Verrouillé avec un ancien mot de passe
+Longer copies aren't kept. 1 MB is about 500 pages.	Les copies plus longues ne sont pas conservées. 1 Mo représente environ 500 pages.
+Longest text	Texte le plus long
+Look for new versions	Rechercher les nouvelles versions
+Made with	Fait avec
+Messages stay longer	Les messages restent plus longtemps
+Never	Jamais
+No key opens Keepsake from other apps.	Aucune touche n’ouvre Keepsake depuis d’autres apps.
+No limit	Sans limite
+None chosen yet.	Aucune choisie pour l’instant.
+None yet.	Aucune pour l’instant.
+None yet. Turn backups on above to choose a folder and a password.	Aucune pour l’instant. Activez les sauvegardes ci-dessus pour choisir un dossier et un mot de passe.
+None yet: text on the screen can't be read until Windows has a language for it.	Aucune pour l’instant : le texte à l’écran ne peut pas être lu tant que Windows n’a pas de langue pour lui.
+None. Add the apps whose copies should never be kept.	Aucune. Ajoutez les apps dont les copies ne doivent jamais être conservées.
+None. Apps on this list always get plain text, without fonts or colours.	Aucune. Les apps de cette liste reçoivent toujours du texte brut, sans polices ni couleurs.
+Nothing copied in these apps is kept. Password managers are on the list already.	Rien de ce qui est copié dans ces apps n’est conservé. Les gestionnaires de mots de passe sont déjà dans la liste.
+Off	Désactivé
+Off. Nothing is copied anywhere.	Désactivé. Rien n’est copié nulle part.
+Older ones are deleted from the folder. Only Keepsake's own backups are ever deleted there.	Les plus anciennes sont supprimées du dossier. Seules les propres sauvegardes de Keepsake y sont supprimées.
+On	Activé
+On this PC	Sur ce PC
+On, from the next time you sign in to Windows: until then, Win+V is still Windows' own clipboard history.	Activé, à partir de votre prochaine connexion à Windows : d’ici là, Win+V reste l’historique du presse-papiers de Windows.
+On: Win+V opens Keepsake. Off gives it back to Windows' own clipboard history.	Activé : Win+V ouvre Keepsake. Désactivé le rend à l’historique du presse-papiers de Windows.
+Once a day, Keepsake asks for the number of the newest version, and nothing else. A new version is installed only when you say so, and only if it's signed by Keepsake's maker.	Une fois par jour, Keepsake demande le numéro de la version la plus récente, et rien d’autre. Une nouvelle version n’est installée que si vous le décidez, et seulement si elle est signée par le créateur de Keepsake.
+Only if it's still there by then. Windows' own clipboard history is told not to keep it.	Seulement s’il est encore là d’ici là. L’historique du presse-papiers de Windows est prié de ne pas le conserver.
+Open .keepsake files with Keepsake	Ouvrir les fichiers .keepsake avec Keepsake
+Open Keepsake with Win+V?	Ouvrir Keepsake avec Win+V ?
+Open with Win+V	Ouvrir avec Win+V
+Opens the page where problems are reported, with Keepsake's version filled in. Nothing is sent until you send it there.	Ouvre la page où l’on signale les problèmes, avec la version de Keepsake déjà indiquée. Rien n’est envoyé tant que vous ne l’envoyez pas vous-même.
+Open…	Ouvrir…
+Others in a meeting, and screenshot tools, see an empty window instead.	Les autres participants d’une réunion, et les outils de capture, voient une fenêtre vide à la place.
+Parts of copied links that only track who clicked them, like utm_source and fbclid, are taken out. What you paste is the clean link.	Les parties des liens copiés qui servent seulement à suivre qui a cliqué, comme utm_source et fbclid, sont retirées. Ce que vous collez est le lien propre.
+Password changed	Mot de passe changé
+Password changed. Turn on Windows Hello again in Privacy and security to use it with the new one.	Mot de passe changé. Réactivez Windows Hello dans Confidentialité et sécurité pour l’utiliser avec le nouveau.
+Password removed	Mot de passe supprimé
+Password set. The history is encrypted with it now.	Mot de passe défini. L’historique est maintenant chiffré avec lui.
+Paste after choosing	Coller après avoir choisi
+Paste plain text into these apps	Coller du texte brut dans ces apps
+Pictures	Images
+Pinned items stay, however old they are.	Les éléments épinglés restent, quel que soit leur âge.
+Pinned items stay.	Les éléments épinglés restent.
+Remove	Retirer
+Remove password	Supprimer le mot de passe
+Remove the password	Supprimer le mot de passe
+Remove the password?	Supprimer le mot de passe ?
+Remove…	Retirer…
+Report a problem…	Signaler un problème…
+Reset all keys	Rétablir toutes les touches
+Restore from a backup…	Restaurer à partir d’une sauvegarde…
+Screenshots and copied pictures. They are kept as PNG, encrypted like everything else.	Captures d’écran et images copiées. Elles sont conservées en PNG, chiffrées comme tout le reste.
+Set a password…	Définir un mot de passe…
+Settings pages	Pages des paramètres
+Show “Copied” when you copy	Afficher « Copié » quand vous copiez
+Something wrong?	Un problème ?
+Start again	Recommencer
+Start Keepsake again?	Redémarrer Keepsake ?
+Start with Windows	Démarrer avec Windows
+Strong colours and clear edges, easy to tell apart.	Couleurs vives et bords nets, faciles à distinguer.
+Strong keyboard focus	Focus clavier marqué
+Text from web pages and documents keeps its look, to paste it as it was. Without it, only the text is kept.	Le texte des pages web et des documents garde son apparence, pour le coller tel qu’il était. Sans cela, seul le texte est conservé.
+That isn't the password.	Ce n’est pas le mot de passe.
+That's where the history itself is. Choose another folder, on another drive if you can.	C’est là que se trouve l’historique lui-même. Choisissez un autre dossier, sur un autre lecteur si possible.
+The %1 oldest items that aren't pinned are erased now. This can't be undone.	Les %1 éléments les plus anciens qui ne sont pas épinglés sont effacés maintenant. C’est irréversible.
+The backup password couldn't be kept on this PC.	Le mot de passe des sauvegardes n’a pas pu être gardé sur ce PC.
+The EG Tessel typeface, under the SIL Open Font License 1.1, and Qt 6, under the GNU LGPL 3.	La police EG Tessel, sous licence SIL Open Font License 1.1, et Qt 6, sous licence GNU LGPL 3.
+The history is encrypted again with the new one, with a new key.	L’historique est de nouveau chiffré avec le nouveau, avec une nouvelle clé.
+The history is written anew with a new key soon after you delete something, so it can't be recovered, not even from the disk.	L’historique est réécrit avec une nouvelle clé peu après que vous supprimez quelque chose, pour qu’il ne puisse pas être récupéré, même depuis le disque.
+The history stays encrypted, and only your Windows account can open it, without a password. Keepsake can't lock any more.	L’historique reste chiffré, et seul votre compte Windows peut l’ouvrir, sans mot de passe. Keepsake ne peut plus se verrouiller.
+The last one didn't work: %1	La dernière n’a pas fonctionné : %1
+The newest 10	Les 10 plus récentes
+The newest 100	Les 100 plus récentes
+The newest 30	Les 30 plus récentes
+The newest 5	Les 5 plus récentes
+The old history was erased for good.	L’ancien historique a été effacé définitivement.
+The password couldn't be changed. Is the disk full?	Le mot de passe n’a pas pu être changé. Le disque est-il plein ?
+The password couldn't be removed. Is the disk full?	Le mot de passe n’a pas pu être supprimé. Le disque est-il plein ?
+The password couldn't be set. Is the disk full?	Le mot de passe n’a pas pu être défini. Le disque est-il plein ?
+The short messages at the bottom stay twice as long.	Les courts messages en bas restent deux fois plus longtemps.
+The usual ones	Les habituelles
+The whole history, pinned items and snippets too. This can't be undone.	Tout l’historique, y compris les éléments épinglés et les extraits. C’est irréversible.
+The window stays in front of other apps.	La fenêtre reste devant les autres apps.
+The words of Keepsake itself. Translations other than English were drafted with care, and may still have mistakes.	Les mots de Keepsake lui-même. Les traductions autres que l’anglais ont été faites avec soin, mais peuvent encore contenir des erreurs.
+Theme	Thème
+Things appear and go without moving. Windows' own setting counts as well.	Les choses apparaissent et disparaissent sans bouger. Le réglage de Windows compte aussi.
+Turn on backups	Activer les sauvegardes
+Updates	Mises à jour
+Use %1 here?	Utiliser %1 ici ?
+Use it here	L’utiliser ici
+Use Win+V	Utiliser Win+V
+Version %1	Version %1
+What is kept	Ce qui est conservé
+What Keepsake pastes into these apps is always plain text, without fonts, colours or links. Word or Outlook, for example, if you never want the look of what you copied.	Ce que Keepsake colle dans ces apps est toujours du texte brut, sans polices, couleurs ni liens. Word ou Outlook, par exemple, si vous ne voulez jamais l’apparence de ce que vous avez copié.
+What you copy in File Explorer: the paths, not the files themselves.	Ce que vous copiez dans l’Explorateur de fichiers : les chemins, pas les fichiers eux-mêmes.
+When something looks like a password, key or card number	Quand quelque chose ressemble à un mot de passe, une clé ou un numéro de carte
+When the shortcut opened it, choosing an item pastes it into the app you were in. Off: it's only copied.	Quand le raccourci l’a ouvert, choisir un élément le colle dans l’app où vous étiez. Désactivé : il est seulement copié.
+When there are more, the oldest go first.	Quand il y en a plus, les plus anciens partent en premier.
+Where should backups go?	Où mettre les sauvegardes ?
+Where your history is	Où se trouve votre historique
+While Keepsake runs: a day it's off is made up for when it starts.	Tant que Keepsake tourne : un jour où il est éteint est rattrapé à son démarrage.
+Win+L, the screen saver, or sleep locks Keepsake as well.	Win+L, l’écran de veille ou la mise en veille verrouillent aussi Keepsake.
+Win+V is Windows' own clipboard history again, after you sign in again	Win+V redevient l’historique du presse-papiers de Windows, après votre prochaine connexion
+Win+V opens Keepsake after you sign in to Windows again	Win+V ouvre Keepsake après votre prochaine connexion à Windows
+Win+V opens Keepsake now	Win+V ouvre Keepsake maintenant
+Win+V opens Keepsake, in place of Windows' own clipboard history. %1 goes on working too.	Win+V ouvre Keepsake, à la place de l’historique du presse-papiers de Windows. %1 fonctionne aussi toujours.
+Windows couldn't add them. Check the internet connection and try again, or add the language in Windows Settings.	Windows n’a pas pu les ajouter. Vérifiez la connexion Internet et réessayez, ou ajoutez la langue dans les Paramètres de Windows.
+Windows doesn't offer all of them on this PC. The others were added.	Windows ne les propose pas toutes sur ce PC. Les autres ont été ajoutées.
+Windows Hello can be turned on only while the history is open with a password.	Windows Hello ne peut être activé que lorsque l’historique est ouvert avec un mot de passe.
+Windows Hello couldn't be turned on. Try again.	Windows Hello n’a pas pu être activé. Réessayez.
+Windows Hello isn't set up for your account. Set it up in Windows Settings › Accounts › Sign-in options.	Windows Hello n’est pas configuré pour votre compte. Configurez-le dans Paramètres Windows › Comptes › Options de connexion.
+Windows Hello no longer opens Keepsake	Windows Hello n’ouvre plus Keepsake
+Windows Hello opens Keepsake now	Windows Hello ouvre Keepsake maintenant
+Windows reads text on the screen only in the languages it has. It downloads these after asking for an administrator's permission.	Windows ne lit le texte à l’écran que dans les langues qu’il possède. Il les télécharge après avoir demandé l’autorisation d’un administrateur.
+Windows' own clipboard history gives up Win+V, and Win+V opens Keepsake instead. Windows takes this in when you sign in again; until then Win+V stays Windows'. Turning this off gives it back.	L’historique du presse-papiers de Windows cède Win+V, et Win+V ouvre Keepsake à la place. Windows en tient compte à votre prochaine connexion ; d’ici là, Win+V reste à Windows. Le désactiver le lui rend.
+Windows' setting for Win+V couldn't be changed.	Le réglage de Windows pour Win+V n’a pas pu être changé.
+You have version %1.	Vous avez la version %1.
+You have version %1. Last looked for a new one %2.	Vous avez la version %1. Dernière recherche d’une nouvelle : %2.
+Your face, fingerprint or PIN opens Keepsake instead of the password. The password still works, and your history stays encrypted with it.	Votre visage, votre empreinte ou votre code PIN ouvre Keepsake à la place du mot de passe. Le mot de passe fonctionne toujours, et votre historique reste chiffré avec lui.
+Your face, fingerprint or PIN opens Keepsake. Set a password first: Windows Hello opens what the password locks.	Votre visage, votre empreinte ou votre code PIN ouvre Keepsake. Définissez d’abord un mot de passe : Windows Hello ouvre ce que le mot de passe verrouille.
+Your history is encrypted twice, with AES-256 and then ChaCha20, under keys only your Windows account can open. Nothing you copy ever leaves this PC.	Votre historique est chiffré deux fois, avec AES-256 puis ChaCha20, avec des clés que seul votre compte Windows peut ouvrir. Rien de ce que vous copiez ne quitte jamais ce PC.
+Your history is encrypted twice, with AES-256 and then ChaCha20, under keys that open only with your password, and only on your Windows account. Nothing you copy ever leaves this PC.	Votre historique est chiffré deux fois, avec AES-256 puis ChaCha20, avec des clés qui ne s’ouvrent qu’avec votre mot de passe, et seulement sur votre compte Windows. Rien de ce que vous copiez ne quitte jamais ce PC.
+“%1” has no key now	« %1 » n’a plus de touche
+“%1” is %2 now	« %1 » est maintenant %2
+Join lines	Joindre les lignes
+lower case	minuscules
+Remove repeated lines	Retirer les lignes répétées
+Sentence case	Majuscule en début de phrase
+Sort lines	Trier les lignes
+Tidy spaces	Ranger les espaces
+Title Case	Majuscule À Chaque Mot
+UPPER CASE	MAJUSCULES
+Amber	Ambre
+Blue	Bleu
+Dark	Sombre
+Graphite	Graphite
+Green	Vert
+Light	Clair
+Midnight	Minuit
+Orange	Orange
+Rose	Rose
+Teal	Sarcelle
+Violet	Violet
+CSV (*.csv *.tsv)	CSV (*.csv *.tsv)
+Everything Keepsake can bring in (*.keepsake *.egvault *.json *.csv *.tsv *.txt)	Tout ce que Keepsake peut importer (*.keepsake *.egvault *.json *.csv *.tsv *.txt)
+Keepsake files (*.keepsake *.egvault)	Fichiers Keepsake (*.keepsake *.egvault)
+Part of the file is damaged; what could be read was brought in.	Une partie du fichier est endommagée ; ce qui a pu être lu a été importé.
+Text, one item per line (*.txt)	Texte, un élément par ligne (*.txt)
+The file is empty.	Le fichier est vide.
+The file is too big to bring in (more than 256 MB).	Le fichier est trop gros pour être importé (plus de 256 Mo).
+The file isn't valid JSON: %1.	Le fichier n’est pas du JSON valide : %1.
+There is nothing in this file that Keepsake can bring in.	Il n’y a rien dans ce fichier que Keepsake puisse importer.
+The file can't be read.	Le fichier ne peut pas être lu.
+The file can't be written. Is the disk full?	Le fichier ne peut pas être écrit. Le disque est-il plein ?
+The file is damaged.	Le fichier est endommagé.
+The file isn't there any more.	Le fichier n’est plus là.
+This file can only be opened by the Windows account that made it.	Ce fichier ne peut être ouvert que par le compte Windows qui l’a créé.
+This file needs its password.	Ce fichier a besoin de son mot de passe.
+This file was made by a newer version of Keepsake. Update Keepsake to open it.	Ce fichier a été créé par une version plus récente de Keepsake. Mettez Keepsake à jour pour l’ouvrir.
+This isn't a Keepsake file.	Ce n’est pas un fichier Keepsake.
+Left out: %1 is on the list of apps to leave out.	Laissé de côté : %1 est dans la liste des apps à laisser de côté.
+Left out: it looks like %1.	Laissé de côté : cela ressemble à %1.
+Left out: it was copied in a private window.	Laissé de côté : copié dans une fenêtre privée.
+Left out: the app marked it as private.	Laissé de côté : l’app l’a marqué comme privé.
+Left out: the picture is bigger than %1 MB.	Laissé de côté : l’image fait plus de %1 Mo.
+Left out: the text is longer than %1 KB.	Laissé de côté : le texte fait plus de %1 Ko.
+A small list where you type	Une petite liste là où vous tapez
+Back up your history	Sauvegardez votre historique
+Done. Keepsake asks for it when it starts and after it locks.	C’est fait. Keepsake le demande au démarrage et après s’être verrouillé.
+Everything you copy is kept here, so nothing is lost. It stays on this PC, encrypted, and is never sent anywhere.	Tout ce que vous copiez est conservé ici, pour que rien ne se perde. Cela reste sur ce PC, chiffré, et n’est jamais envoyé nulle part.
+Lock it with a password	Verrouillez-le avec un mot de passe
+Needed for a portable Keepsake: only the password goes with it from PC to PC. It can't be recovered.	Nécessaire pour un Keepsake portable : seul le mot de passe le suit d’un PC à l’autre. Il ne peut pas être récupéré.
+none	aucune
+Open it from any app	Ouvrez-le depuis n’importe quelle app
+Optional, and off for now. A copy in a folder you choose, such as OneDrive, that opens on any PC with its own password.	Facultatif, et désactivé pour l’instant. Une copie dans un dossier de votre choix, comme OneDrive, qui s’ouvre sur n’importe quel PC avec son propre mot de passe.
+Optional. Without one, anyone signed in to your Windows account can open your history.	Facultatif. Sans lui, toute personne connectée à votre compte Windows peut ouvrir votre historique.
+Press %1, find what you copied, and Enter pastes it where you were. Or click Keepsake's icon by the clock.	Appuyez sur %1, trouvez ce que vous avez copié, et Entrée le colle là où vous étiez. Ou cliquez sur l’icône de Keepsake près de l’horloge.
+Set	Définir
+Set a password first	Définissez d’abord un mot de passe
+Set up…	Configurer…
+Start using Keepsake	Commencer à utiliser Keepsake
+Welcome to Keepsake	Bienvenue dans Keepsake
+What password managers mark as private is never kept, and what looks like a password is hidden. Everything here can be changed later in Settings.	Ce que les gestionnaires de mots de passe marquent comme privé n’est jamais conservé, et ce qui ressemble à un mot de passe est masqué. Tout cela peut être changé plus tard dans les Paramètres.
+Click, then press the keys. Backspace leaves it without keys, Esc stops.	Cliquez, puis appuyez sur les touches. Backspace le laisse sans touches, Échap arrête.
+Press keys…	Appuyez sur les touches…
+Press the keys with 1…	Appuyez sur les touches avec 1…
+%1, in any app	%1, dans n’importe quelle app
+Key	Touche
+Text in it	Texte qu’elle contient
+pasted with %1	collé avec %1
+pinned	épinglé
+%1 is taken by Windows or another app at the moment. Choose another one.	%1 est utilisé par Windows ou une autre app en ce moment. Choisissez-en une autre.
+%1 pastes it now, in any app	%1 le colle maintenant, dans n’importe quelle app
+Change its key	Changer sa touche
+Give it a key	Lui donner une touche
+Hold Ctrl, Alt or Win with another key, like Ctrl+Shift+1.	Maintenez Ctrl, Alt ou Win avec une autre touche, comme Ctrl+Maj+1.
+Backspace leaves it without a key.	Backspace le laisse sans touche.
+It has no key now	Il n’a plus de touche
+Key for %1	Touche pour %1
+Press the key in any app, and this item is pasted there at once.	Appuyez sur la touche dans n’importe quelle app, et cet élément y est collé aussitôt.
+%1 belongs to Windows' Game Bar. Choose another.	%1 appartient à la Game Bar de Windows. Choisissez-en une autre.
+On many keyboards %1 types a character, like { or €. Choose another.	Sur beaucoup de claviers, %1 tape un caractère, comme { ou €. Choisissez-en une autre.
+Windows opens the apps on the taskbar with %1. Choose another.	Windows ouvre les apps de la barre des tâches avec %1. Choisissez-en une autre.
+%1 doesn't paste it any more	%1 ne le colle plus
+Change its key (%1)…	Changer sa touche (%1)…
+Give it a key…	Lui donner une touche…
+Remove its key	Retirer sa touche
+%1 h	%1 h
+%1 min	%1 min
+1–9 pastes	1–9 colle
+Newest	Récents
+Nothing is pinned yet. Pin what you paste often, and it's here.	Rien n’est encore épinglé. Épinglez ce que vous collez souvent, et ce sera ici.
+now	maintenant
+Picture, %1	Image, %1
+Pinned items	Éléments épinglés
+Shift+number as plain text	Maj+chiffre en texte brut
+Tab: pinned items	Tab : éléments épinglés
+Tab: the newest	Tab : les plus récents
+The newest things you copied	Les dernières choses copiées
+Yesterday	Hier
+%1 is the key for “%2”. Choose another.	%1 est la touche de « %2 ». Choisissez-en une autre.
+%1 pastes another pinned item. Choose another.	%1 colle un autre élément épinglé. Choisissez-en une autre.
+Close match	Correspondance proche
+Picture: %1	Image : %1
+%1 pastes the pinned item now	%1 colle maintenant l’élément épinglé
+A pinned item can have a key of its own, which pastes it in any app. Right-click it in the list, then choose Give it a key.	Un élément épinglé peut avoir sa propre touche, qui le colle dans n’importe quelle app. Faites un clic droit dessus dans la liste, puis choisissez Lui donner une touche.
+No pinned item has a key yet	Aucun élément épinglé n’a encore de touche
+Remove the key for %1	Retirer la touche de %1
+Text in pictures	Texte dans les images
+The pinned item has no key now	L’élément épinglé n’a plus de touche
+What's new	Nouveautés
+Windows reads the text in each picture on this PC, so search finds a screenshot by what's written in it. Turned off, the text read so far is forgotten.	Windows lit le texte de chaque image sur ce PC, pour que la recherche retrouve une capture d’écran par ce qui y est écrit. Désactivé, le texte lu jusqu’ici est oublié.
+Close matches show after the exact ones, so a slip of the finger still finds it.	Les correspondances proches s’affichent après les exactes : même avec une faute de frappe, vous le retrouvez.
+Got it	Compris
+Keys for pinned items	Touches pour les éléments épinglés
+New in Keepsake %1	Nouveau dans Keepsake %1
+Right-click a pinned item, then choose Give it a key. That key pastes it in any app.	Faites un clic droit sur un élément épinglé, puis choisissez Lui donner une touche. Cette touche le colle dans n’importe quelle app.
+Search finds screenshots by the words in them. Windows reads them on this PC.	La recherche retrouve les captures d’écran par les mots qu’elles contiennent. Windows les lit sur ce PC.
+Search forgives typos	La recherche pardonne les fautes de frappe
+The nine newest things you copied, right where you type. A number key pastes one, and typing searches them all.	Les neuf dernières choses copiées, juste là où vous tapez. Une touche numérique en colle une, et taper lance une recherche dans tout.
+%1 pastes by number	%1 colle par numéro
+Esc goes back	Échap revient en arrière
+Search everything	Tout rechercher
+Type to search	Tapez pour rechercher
+%1 shows your nine newest items at the text cursor. Press a number to paste one, or type to search.	%1 affiche vos neuf éléments les plus récents au curseur de texte. Appuyez sur un chiffre pour en coller un, ou tapez pour rechercher.
+Numbers in the quick list	Des numéros dans la liste rapide
+Space: preview	Espace : aperçu
+Space: hide the preview	Espace : masquer l’aperçu
+Text in it: %1	Texte qu’elle contient : %1
+Bring in Windows' clipboard history	Importer l’historique du Presse-papiers de Windows
+Bring in what Windows kept	Importer ce que Windows a gardé
+Bring in	Importer
+Windows' clipboard history has 1 item. Bring it in, with its date and time.	L’historique du Presse-papiers de Windows contient 1 élément. Importez-le, avec sa date et son heure.
+Windows' clipboard history has %1 items. Bring them in, with their dates and times.	L’historique du Presse-papiers de Windows contient %1 éléments. Importez-les, avec leurs dates et heures.
+Done. What Windows kept is in your history now, with its dates and times.	C’est fait. Ce que Windows avait gardé est maintenant dans votre historique, avec les dates et heures.
+Windows' clipboard history is off, so it has nothing to bring in. It's in Windows Settings › System › Clipboard.	L’historique du Presse-papiers de Windows est désactivé : il n’y a rien à importer. Il se trouve dans Paramètres Windows › Système › Presse-papiers.
+Windows didn't let Keepsake read its clipboard history. Try again with Keepsake's window in front.	Windows n’a pas laissé Keepsake lire son historique du Presse-papiers. Réessayez avec la fenêtre de Keepsake au premier plan.
+Windows' clipboard history couldn't be read.	Impossible de lire l’historique du Presse-papiers de Windows.
+Windows' clipboard history is empty.	L’historique du Presse-papiers de Windows est vide.
+Everything in Windows' clipboard history is here already.	Tout ce que contient l’historique du Presse-papiers de Windows est déjà ici.
+%1 left out	%1 laissés de côté
+Copy as Markdown	Copier en Markdown
+Copied as Markdown, and kept as a new item	Copié en Markdown et conservé comme nouvel élément
+This formatting can't be made into Markdown.	Cette mise en forme ne peut pas être convertie en Markdown.
+Format JSON	Mettre en forme le JSON
+Compact JSON	Compacter le JSON
+Remove extra indentation	Retirer le retrait en trop
+URL encode	Encoder pour URL
+URL decode	Décoder l’URL
+Base64 encode	Encoder en Base64
+Base64 decode	Décoder le Base64
+Name…	Nommer…
+Rename…	Renommer…
+Name it	Le nommer
+Rename it	Le renommer
+Search finds it by its name. Leave it empty to take the name away.	La recherche le trouve par son nom. Laissez le champ vide pour retirer le nom.
+Named. Search finds it by its name.	Nommé. La recherche le trouve par son nom.
+The name is taken away	Le nom est retiré
+Name the chosen item	Nommer l’élément choisi
+Erase it later	L’effacer plus tard
+Erase them later	Les effacer plus tard
+In 1 hour	Dans 1 heure
+Tomorrow, at this time	Demain à la même heure
+After it's used once	Après une utilisation
+Don't erase it	Ne pas l’effacer
+Erased	Effacé
+Once it's used	Dès qu’il est utilisé
+Erased after it's used	Effacé après utilisation
+Erased at %1	Effacé à %1
+Erased tomorrow at %1	Effacé demain à %1
+Erased on %1	Effacé le %1
+It's erased once it's pasted or copied	Il est effacé dès qu’il est collé ou copié
+Each is erased once it's pasted or copied	Chacun est effacé dès qu’il est collé ou copié
+It won't be erased later	Il ne sera plus effacé plus tard
+They won't be erased later	Ils ne seront plus effacés plus tard
+Copied, and erased from Keepsake	Copié, et effacé de Keepsake
+Copied. It's erased from Keepsake now, and from the clipboard in %1 seconds.	Copié. Il est effacé de Keepsake maintenant, et du Presse-papiers dans %1 secondes.
+Fill in a form	Remplir un formulaire
+Click the first field, then press %1 to fill in %2 items.	Cliquez dans le premier champ, puis appuyez sur %1 pour remplir %2 éléments.
+%1 items filled in	%1 éléments remplis
+Filled in	Rempli
+Filling in stopped	Remplissage arrêté
+Filling in stopped after %1 of %2: another window came forward.	Remplissage arrêté après %1 sur %2 : une autre fenêtre est passée au premier plan.
+Filling in stopped: the clipboard was busy. Try again.	Remplissage arrêté : le Presse-papiers était occupé. Réessayez.
+Pick a colour from the screen	Prélever une couleur à l’écran
+Click to copy a colour	Cliquez pour copier une couleur
+The arrow keys move one pixel; Enter copies the colour; Esc cancels.	Les flèches déplacent d’un pixel ; Entrée copie la couleur ; Échap annule.
+Copied %1	%1 copié
+The colour couldn't be copied. Try again.	La couleur n’a pas pu être copiée. Réessayez.
+Copy as	Copier en
+Copy as a file	Copier en tant que fichier
+Copied as “%1”. Paste it where a file can go.	Copié en tant que « %1 ». Collez-le là où un fichier peut aller.
+The file couldn't be made. Try again.	Le fichier n’a pas pu être créé. Réessayez.
+Rules	Règles
+No rules yet	Aucune règle pour l’instant
+A rule can tag what you copy in an app, keep a website's text without its formatting, or never keep text that has some words.	Une règle peut étiqueter ce que vous copiez dans une app, garder le texte d’un site sans sa mise en forme, ou ne jamais garder un texte qui contient certains mots.
+Every rule that fits a copy is used. “Don't keep it” goes before the rest.	Chaque règle qui correspond à une copie est appliquée. « Ne pas le conserver » passe avant les autres.
+Add a rule…	Ajouter une règle…
+Add a rule	Ajouter une règle
+Change the rule	Modifier la règle
+Change the rule: %1	Modifier la règle : %1
+Remove the rule	Supprimer la règle
+Remove the rule: %1	Supprimer la règle : %1
+Add the rule	Ajouter la règle
+Rule added. It's used for what you copy from now on.	Règle ajoutée. Elle s’applique à ce que vous copiez à partir de maintenant.
+Rule saved	Règle enregistrée
+Rule removed	Règle supprimée
+It's used for what you copy from now on. What's kept already stays as it is.	Elle s’applique à ce que vous copiez à partir de maintenant. Ce qui est déjà gardé reste tel quel.
+When it's	Quand c’est
+Then	Alors
+Copied in an app	Copié dans une app
+Copied from a website	Copié depuis un site web
+Text that has these words	Un texte qui contient ces mots
+Text that matches a pattern	Un texte qui correspond à un motif
+App	App
+What it looks for	Ce qu’elle cherche
+A website, like docs.google.com	Un site, comme docs.google.com
+Words, like ORDER-	Des mots, comme ORDER-
+A regular expression, like ^[0-9]{6}$	Une expression régulière, comme ^[0-9]{6}$
+Add a tag	Ajouter une étiquette
+Keep it as plain text	Le garder en texte brut
+Hide it, like a password	Le masquer, comme un mot de passe
+Pin it	L’épingler
+Tag	Étiquette
+A tag, like code	Une étiquette, comme code
+Choose an app	Choisir une app
+Keepsake can't read this pattern: %1	Keepsake ne peut pas lire ce motif : %1
+That isn't the name of a website.	Ce n’est pas le nom d’un site web.
+Copied in %1	Copié dans %1
+Copied from %1	Copié depuis %1
+The text has “%1”	Le texte contient « %1 »
+The text matches %1	Le texte correspond à %1
+Add the tag #%1	Ajouter l’étiquette #%1
+Keep it as plain text, without its formatting	Le garder en texte brut, sans mise en forme
+a secret (your rule)	un secret (votre règle)
+Left out by your rule “%1”.	Laissé de côté par votre règle « %1 ».
+Calculate	Calculer
+Add the result	Ajouter le résultat
+Convert units	Convertir les unités
+Group digits	Grouper les chiffres
+Ungroup digits	Dégrouper les chiffres
+Keepsake can't use this pattern: a repeat inside a repeat, like (a+)+, can take minutes on some text.	Keepsake ne peut pas utiliser ce motif : une répétition dans une répétition, comme (a+)+, peut prendre des minutes sur certains textes.
+Import “%1”?	Importer « %1 » ?
+It has 1 item. It's added to your history, marked as imported.	Il contient 1 élément. Il est ajouté à votre historique, marqué comme importé.
+It has %1 items. They're added to your history, marked as imported.	Il contient %1 éléments. Ils sont ajoutés à votre historique, marqués comme importés.
+No snippet matches “%1”.	Aucun extrait ne correspond à « %1 ».
+Nothing matches “%1” while the filter is on.	Rien ne correspond à « %1 » tant que le filtre est activé.
+Nothing of this kind matches “%1”.	Rien de ce type ne correspond à « %1 ».
+Nothing pinned matches “%1”.	Rien d’épinglé ne correspond à « %1 ».
+Stop filling in	Arrêter le remplissage
+Stop pasting one after another	Arrêter le collage l’un après l’autre
+Everything new in this version, and what it does.	Toutes les nouveautés de cette version, et ce qu’elles font.
+%1 new things, grouped by what you do. Some can be tried right here.	%1 nouveautés, regroupées selon ce que vous faites. Certaines peuvent être essayées ici même.
+A magnifier shows each pixel. Copy the colour as HEX, RGB or HSL.	Une loupe montre chaque pixel. Copiez la couleur en HEX, RGB ou HSL.
+Bring in what Win+V kept, with the times things were copied.	Importez ce que Win+V a gardé, avec l’heure à laquelle chaque élément a été copié.
+Bring it in	L’importer
+Changing and copying	Modifier et copier
+Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	Choisissez plusieurs éléments, puis Remplir un formulaire : ils sont collés l’un après l’autre, avec Tab entre eux.
+Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	Copiez du texte mis en forme en Markdown. JSON, encodage Base64 et URL, et retrait superflu supprimé.
+Finding	Trouver
+Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	Donnez à un élément un nom que la recherche trouve. Faites effacer un élément dans une heure, demain ou une fois collé.
+Give any item a name that search finds.	Donnez à n’importe quel élément un nom que la recherche trouve.
+Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	Donnez-lui une touche dans Paramètres › Touches. Elle affiche vos neuf éléments les plus récents là où vous tapez : une touche numérique en colle un, et taper lance une recherche.
+In an hour, tomorrow, or once it's pasted. The list says when each item goes.	Dans une heure, demain ou une fois collé. La liste indique quand chaque élément disparaît.
+Keeping	Conserver
+Markdown, and more changes	Markdown, et d’autres modifications
+Names	Noms
+Names, and erasing later	Des noms, et l’effacement plus tard
+Open rules	Ouvrir les règles
+Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	Collez une image en PNG, ou du texte en fichier .txt, dans un dossier, un e-mail ou une zone d’envoi.
+Pasting	Coller
+Pick a colour	Prélever une couleur
+Puts this note away. Settings › About shows what's new again.	Range cette note. Paramètres › À propos affiche de nouveau les nouveautés.
+Rules for what you copy	Des règles pour ce que vous copiez
+See all %1	Voir les %1
+See all %1 new things	Voir les %1 nouveautés
+See it whole before you paste	Le voir en entier avant de coller
+Space in the quick list shows all of an item beside it.	Espace dans la liste rapide affiche un élément en entier à côté.
+Sums and units	Calculs et unités
+Tag, hide or pin what comes from an app or a site, or never keep what matches a pattern.	Étiquetez, masquez ou épinglez ce qui vient d’une app ou d’un site, ou ne gardez jamais ce qui correspond à un motif.
+Windows' clipboard history	Historique du Presse-papiers de Windows
+Work out a sum, convert between metric and US units, and group long numbers in thousands.	Calculez une opération, convertissez entre unités métriques et américaines, et groupez les longs nombres par milliers.
+Your nine newest items where you type. A number key pastes one, and typing searches.	Vos neuf éléments les plus récents là où vous tapez. Une touche numérique en colle un, et taper lance une recherche.
+Clear the search	Effacer la recherche
+Licence	Licence
+Keepsake's licence	Licence de Keepsake
+Keepsake is free software: you may use, change and share it under the GNU General Public License v3.0. It comes without any warranty.	Keepsake est un logiciel libre : vous pouvez l’utiliser, le modifier et le partager selon la GNU General Public License v3.0. Il est fourni sans aucune garantie.

@@ -1,0 +1,19 @@
+# Build output (build.ps1)
+build/
+dist/
+releases/
+build-log.txt
+__pycache__/
+
+# HTML previews of designs, for looking at before they're built
+preview/
+
+# EG Tessel is built into the program from the EG font family folder; its files never go into this repository
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# a release key's backup never goes anywhere near here
+*.pfx
+*.p12

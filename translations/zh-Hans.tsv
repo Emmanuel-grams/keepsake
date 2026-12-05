@@ -1,0 +1,1043 @@
+#name	简体中文
+# Keepsake in 简体中文: a draft, to be checked by someone whose language it is. English, a tab, then the words in
+# this language; \n is a new line. Keep %1, %2… and {name}, {date}, {time}, {clipboard} as they are.
+All files (*)	所有文件 (*)
+Backed up: %1 items	已备份：%1 个项目
+Backed up: 1 item	已备份：1 个项目
+Close	关闭
+It happened %1 times since Keepsake last said so. This is the newest report.	自 Keepsake 上次告知以来，这已发生 %1 次。这是最新的报告。
+Keepsake backups (*.keepsake)	Keepsake 备份 (*.keepsake)
+Keepsake couldn't make its backup	Keepsake 无法完成备份
+Keepsake stopped unexpectedly	Keepsake 意外停止
+Open folder	打开文件夹
+Report the problem…	报告问题…
+Restore from a backup	从备份还原
+Settings	设置
+Sorry about that. Nothing you copied was lost, apart from what was copied in the last moment. Keepsake kept a short report of where it was; it has nothing you copied in it.	很抱歉。你复制的内容都没有丢失，只有最后一刻复制的可能除外。Keepsake 保存了一份简短报告，记录它当时所在的位置；报告中没有任何你复制的内容。
+The backup couldn't be made. %1	无法完成备份。%1
+The backup password has to be set again on this PC, in Settings › Backups.	需要在这台电脑上重新设置备份密码，位置：设置 › 备份。
+The folder %1 isn't there. Is its drive connected?	找不到文件夹 %1。它所在的驱动器已连接吗？
+The page for reporting problems couldn't be opened.	无法打开报告问题的页面。
+The report	报告
+Unlock Keepsake first, then back it up.	请先解锁 Keepsake，然后再备份。
+Unlock Keepsake first.	请先解锁 Keepsake。
+What happened, and what were you doing just before?	发生了什么？在那之前你正在做什么？
+%1 times	%1 次
+, %1 lines	，%1 行
+All of it	全部内容
+Asks for	需要填写
+Choose an item to see all of it here.	选择一个项目，即可在此查看完整内容。
+Copied	已复制
+Copy	复制
+Copy as plain text	复制为纯文本
+Copy text	复制文本
+Copy the text in the picture	复制图片中的文字
+Delete	删除
+Details	详细信息
+Edit	编辑
+First copied	首次复制
+From	来源
+Hidden, because it looks like %1. It can still be copied without being shown.	已隐藏，因为它看起来像%1。仍可以在不显示的情况下复制。
+Hide the details	隐藏详细信息
+It isn't secret	这不是机密
+Kept	保留
+Kept, because it's pinned	已保留，因为它已固定
+Loading…	正在加载…
+Name	名称
+Nothing chosen	未选择任何内容
+Private window	隐私窗口
+Put it on the clipboard	放到剪贴板上
+Saved	已保存
+Show it	显示
+Site	网站
+Size	大小
+Snippet	片段
+Tags	标签
+This picture couldn't be read.	无法读取此图片。
+Used	已使用
+Without the formatting	不带格式
+%1 of %2 ticked	已勾选 %1 / %2
+%1 of them are left out	其中 %1 个不包括在内
+.keepsake: encrypted, and only Keepsake opens it	.keepsake：已加密，只有 Keepsake 能打开
+1 of them is left out	其中 1 个不包括在内
+A table for Excel and the like	适用于 Excel 等程序的表格
+Add the tag %1	添加标签 %1
+All	全部
+Anyone who opens a %1 file can read it. Pictures and hidden items are left out.	任何人打开 %1 文件都能读取其内容。图片和隐藏的项目不包括在内。
+Anyone with the file and Keepsake, on any PC	任何拥有该文件和 Keepsake 的人，在任何电脑上
+Anyone with the password, on any PC	任何知道密码的人，在任何电脑上
+Both	两者都要
+Cancel	取消
+Change it, then save it in its place, or as a new item beside the one you have.	修改后，保存到原处，或另存为旁边的新项目。
+Dear {name},\n\nThank you for your message of {date}.	{name}，你好：\n\n感谢你在 {date} 的来信。
+Easy to guess	容易猜到
+Encrypted twice, with AES-256 and ChaCha20. Only Keepsake opens .keepsake files, and only with this password. Without it, nobody can get it back.	使用 AES-256 和 ChaCha20 双重加密。只有 Keepsake 能打开 .keepsake 文件，而且必须使用此密码。没有密码，任何人都无法恢复。
+Encrypted twice, with AES-256 and ChaCha20. Only Keepsake, signed in to this Windows account, opens it.	使用 AES-256 和 ChaCha20 双重加密。只有登录此 Windows 帐户的 Keepsake 才能打开。
+Erase and reset	清除并重置
+Erase it	清除
+Export	导出
+Export without password…	不设密码导出…
+Export…	导出…
+Fair	一般
+Fill in	填写
+Find items	查找项目
+Good	良好
+Hidden item	隐藏的项目
+Hide the password	隐藏密码
+In use	使用中
+It asks for: %1	需要填写：%1
+It stays on this PC just as it is, locked with the old password. Only that password opens it: if you remember it, open it from Settings › Privacy and security, and its items come back.	它会原样保留在这台电脑上，用旧密码锁定。只有那个密码能打开它：如果你还记得，可在“设置 › 隐私和安全”中打开，其中的项目就会回来。
+It's overwritten and deleted from this PC. Nobody can ever read it again, not even with the old password.	它会被覆盖并从这台电脑上删除。任何人都无法再读取它，即使用旧密码也不行。
+It's pasted just as it is.	它会按原样粘贴。
+Items to export	要导出的项目
+Keep it locked	保持锁定
+Keepsake	Keepsake
+Kind of file	文件类型
+Leave out pinned	不包括已固定的
+My Windows account	我的 Windows 帐户
+New password	新密码
+No item has a tag yet	还没有项目带标签
+No password	无密码
+Nobody can open your history without its password, not even Keepsake, so it can't be recovered. Start again with a new password, and choose what happens to the history you have now.	没有密码，任何人都无法打开你的历史记录，Keepsake 也不行，因此无法找回。请用新密码重新开始，并选择如何处理现在的历史记录。
+None	无
+Not encrypted with a password: anyone who has the file can open it in Keepsake, on any PC. Hidden items are left out.	未用密码加密：任何拥有该文件的人都能在任何电脑上用 Keepsake 打开它。隐藏的项目不包括在内。
+Only %1 tags	仅限标签 %1
+Only tags	仅限标签
+Only you, on this Windows account, and only with the password	仅限你本人，在此 Windows 帐户上，并且需要密码
+Only you, signed in to this Windows account	仅限你本人，登录此 Windows 帐户时
+Open	打开
+Password	密码
+Picture	图片
+Plain text that other programs can read	其他程序也能读取的纯文本
+Reply to a customer	回复客户
+Reset password	重置密码
+Reset the password	重置密码
+Save	保存
+Save as new	另存为新项目
+Show the password	显示密码
+Strong	强
+Tags, separated by commas	标签，用逗号分隔
+Text	文本
+That's one of the passwords people guess first. Choose another.	这是最容易被猜到的密码之一。请换一个。
+The same password again	再次输入相同的密码
+The two passwords aren't the same.	两次输入的密码不一致。
+Tick every item shown	勾选显示的所有项目
+Tick only the items with the tags you choose	只勾选带有所选标签的项目
+Tick the items to put in the file, then choose what kind of file it is and who can open it.	勾选要放入文件的项目，然后选择文件类型以及谁能打开它。
+Untick every item shown	取消勾选显示的所有项目
+Untick the pinned ones	取消勾选已固定的项目
+Use at least 8 characters.	至少使用 8 个字符。
+Use more than one or two different characters.	请使用多于一两种不同的字符。
+What goes in its place, for each of these:	对每一项，要替换成的内容：
+Who can open it	谁能打开
+With pictures	包含图片
+Words in braces, like {name}, are asked for each time you use it. {date}, {time} and {clipboard} fill themselves in.	花括号中的词（例如 {name}）在每次使用时都会询问。{date}、{time} 和 {clipboard} 会自动填写。
+Words to find it by: search for #work, or choose a tag in the filter. Separate them with commas.	用来查找它的词：搜索 #工作，或在筛选中选择一个标签。用逗号分隔。
+work, code, address	工作, 代码, 地址
+Your history now	你现在的历史记录
+ and %1 more	 和另外 %1 个
+%1 characters	%1 个字符
+%1 files	%1 个文件
+%1 min ago	%1 分钟前
+(only spaces)	（只有空格）
+1 character	1 个字符
+1 file	1 个文件
+Colour	颜色
+File	文件
+Files	文件
+Formatted text	带格式的文本
+Just now	刚刚
+Link	链接
+Today %1	今天 %1
+Yesterday %1	昨天 %1
+%1 is taken by another app. Choose another shortcut to paste the next one in Settings › General.	%1 已被其他应用占用。请在“设置 › 常规”中为“粘贴下一个”选择其他快捷键。
+All %1 pasted	已粘贴全部 %1 个
+Any app	任何应用
+Any tag or none	任何标签或无标签
+Any time	任何时间
+Clear filters	清除筛选
+Copied %1 files	已复制 %1 个文件
+Copied %1 lines, starting with “%2”	已复制 %1 行，开头为“%2”
+Copied a picture	已复制一张图片
+Copied any time	任何时间复制的
+Copied “%1”	已复制“%1”
+Copied. It looks like %1, so it stays hidden.	已复制。它看起来像%1，因此保持隐藏。
+Couldn't look for a new version: %1.	无法检查新版本：%1。
+Downloading the new version… %1%	正在下载新版本… %1%
+Downloading version %1…	正在下载版本 %1…
+Downloading version %1… %2%	正在下载版本 %1… %2%
+Edit snippet	编辑片段
+Filter	筛选
+Filter: %1	筛选：%1
+From %1	来自 %1
+From any app	来自任何应用
+Hidden items can't be edited. If it's harmless, choose “It isn't secret” first.	隐藏的项目无法编辑。如果它无害，请先选择“这不是机密”。
+Install	安装
+Install version %1?	安装版本 %1？
+Installing version %1…	正在安装版本 %1…
+Install…	安装…
+Keepsake closes while it's installed, and starts again after. Your history and settings stay as they are.	安装期间 Keepsake 会关闭，之后重新启动。你的历史记录和设置保持不变。
+Last %1 days	最近 %1 天
+Looking for a new version…	正在检查新版本…
+New snippet	新建片段
+No tags yet. %1 gives the chosen items some.	还没有标签。%1 可为所选项目添加标签。
+No tags yet. “Tags…” in an item's menu gives it some.	还没有标签。项目菜单中的“标签…”可为它添加标签。
+No text was found in this picture. In another language? Add it in Settings › General.	在此图片中未找到文字。是其他语言吗？请在“设置 › 常规”中添加。
+No text was found there. In another language? Add it in Settings › General.	在那里未找到文字。是其他语言吗？请在“设置 › 常规”中添加。
+Nothing copied yet	尚未复制任何内容
+Only text, links and colours can be edited.	只有文本、链接和颜色可以编辑。
+Paste	粘贴
+Pasting %1 items one after another, in the order they were copied. Press %2 in any app for each next one.	正在按复制顺序逐个粘贴 %1 个项目。在任何应用中按 %2 粘贴下一个。
+Pasting one after another stopped	已停止逐个粘贴
+Pictures can't be joined. Choose text, links or files.	图片无法合并。请选择文本、链接或文件。
+Reading the text in the picture…	正在读取图片中的文字…
+Reading the text…	正在读取文字…
+Recording is paused, so it isn't kept.	记录已暂停，因此不会保留。
+Saved as a new item. Enter pastes it.	已另存为新项目。按 Enter 粘贴。
+Saved. Enter pastes it.	已保存。按 Enter 粘贴。
+Show only what came from one app, has a tag, or was copied lately	只显示来自某个应用、带标签或最近复制的内容
+Showing only: %1	仅显示：%1
+Since yesterday	从昨天起
+Snippet saved	片段已保存
+Snippet saved. Its blanks are filled in each time you use it.	片段已保存。每次使用时都会填写其中的空白。
+Stop	停止
+Tagged #%1	已加标签 #%1
+That couldn't be put on the clipboard. Another app may be using it; try again.	无法放到剪贴板上。可能有其他应用正在使用它；请重试。
+The first of %1 is on the clipboard. Paste it, then press %2 for each next one.	%1 个中的第一个已在剪贴板上。粘贴后，每按一次 %2 粘贴下一个。
+The installer couldn't be started.	无法启动安装程序。
+The new version couldn't be downloaded: %1.	无法下载新版本：%1。
+The picture can't be read from the disk.	无法从磁盘读取图片。
+The screen couldn't be read. Try again.	无法读取屏幕。请重试。
+The text couldn't be copied. Try again.	无法复制文字。请重试。
+The text in the picture is copied, and kept as a new item	图片中的文字已复制，并保留为新项目
+The text is kept as a new item, but couldn't be copied.	文字已保留为新项目，但无法复制。
+Today	今天
+Unlocking…	正在解锁…
+Version %1 couldn't be downloaded: %2.	无法下载版本 %1：%2。
+Version %1 is ready to install	版本 %1 已可安装
+Version %1 is ready to install.	版本 %1 已可安装。
+Version %1 is ready to install. Open Keepsake to install it.	版本 %1 已可安装。打开 Keepsake 进行安装。
+Windows can't read text yet. Add a language in Settings › General › Languages it reads.	Windows 还无法读取文字。请在“设置 › 常规 › 识别的语言”中添加一种语言。
+Windows Hello couldn't open Keepsake. Enter your password.	Windows Hello 无法打开 Keepsake。请输入密码。
+Windows Hello isn't available right now. Enter your password.	Windows Hello 现在不可用。请输入密码。
+Windows Hello was set up anew, so it no longer opens Keepsake. Enter your password, then turn it on again in Settings › Privacy and security.	Windows Hello 已重新设置，因此不再能打开 Keepsake。请输入密码，然后在“设置 › 隐私和安全”中重新打开它。
+With any tag or none	带任何标签或无标签
+You have the newest version	你使用的是最新版本
+Part of the history couldn't be read. A copy of the file was put aside.	部分历史记录无法读取。已将文件的副本另外存放。
+Hidden item, looks like %1, %2	隐藏的项目，看起来像%1，%2
+Picture, %1, %2	图片，%1，%2
+%1 items merged into a new one, at the top	已将 %1 个项目合并为一个新项目，位于最上方
+%1 taken out, %2 added.	删除了 %1，添加了 %2。
+%1 tracking parts taken out. The clean link is copied.	已去除 %1 个跟踪部分。已复制干净的链接。
+%1 words	%1 个词
+%1 words added.	添加了 %1 个词。
+%1 words taken out.	删除了 %1 个词。
+1 tracking part taken out. The clean link is copied.	已去除 1 个跟踪部分。已复制干净的链接。
+1 word	1 个词
+1 word added.	添加了 1 个词。
+1 word taken out.	删除了 1 个词。
+an app	某个应用
+Anyone who can see your screen, or a photo of it, can read this code.	任何能看到你屏幕或其照片的人都能读取此代码。
+Changed, kept as a new item, and copied	已修改，保留为新项目并已复制
+Choose two or more texts, links or files to merge. Pictures can't be merged.	请选择两个或更多文本、链接或文件进行合并。图片无法合并。
+Compare	比较
+Copy picture	复制图片
+Done	完成
+For %1 minutes	%1 分钟
+For 1 hour	1 小时
+From the older item to the newer one. What was taken out is struck through; what was added is underlined.	从较旧的项目到较新的项目。删除的内容带删除线；添加的内容带下划线。
+Hidden: it looks like %1.	已隐藏：它看起来像%1。
+It couldn't be saved there. Choose another folder.	无法保存到那里。请选择其他文件夹。
+It looks like %1. In a file it isn't encrypted: anyone who can open the file can read it.	它看起来像%1。在文件中它不会被加密：任何能打开该文件的人都能读取它。
+It's kept as a new item, but couldn't be copied. Try again.	已保留为新项目，但无法复制。请重试。
+It's too long for a QR code: at most %1 letters fit, fewer in other alphabets.	内容太长，无法生成二维码：最多容纳 %1 个字母，其他文字更少。
+JPEG picture (*.jpg *.jpeg)	JPEG 图片 (*.jpg *.jpeg)
+Newer: %1, from %2	较新：%1，来自 %2
+Nothing to change: it's like that already.	无需更改：已经是这样了。
+Nothing to take out of this link.	此链接中没有需要去除的内容。
+Older: %1, from %2	较旧：%1，来自 %2
+Only spaces, line breaks or punctuation differ.	只有空格、换行或标点不同。
+Pause for %1 minutes	暂停 %1 分钟
+Pause for 1 hour	暂停 1 小时
+Pause recording	暂停记录
+Pause until I turn it back on	暂停，直到我重新打开
+Picture %1	图片 %1
+PNG picture (*.png)	PNG 图片 (*.png)
+Point your phone's camera at the code. A link opens in its browser; text can be copied there.	将手机摄像头对准此代码。链接会在手机浏览器中打开；文字可以在那里复制。
+QR code	二维码
+Resume recording	继续记录
+Save anyway	仍然保存
+Save as file	另存为文件
+Save it as a file?	另存为文件？
+Save picture…	保存图片…
+Save the QR code	保存二维码
+Saved as %1	已另存为 %1
+Send to your phone	发送到手机
+Text (*.txt)	文本 (*.txt)
+The differences	差异
+There's no item %1.	没有项目 %1。
+They're the same.	两者相同。
+Until I turn it back on	直到我重新打开
+Web page, with its formatting (*.html)	网页，带格式 (*.html)
+%1 belongs to Windows. Choose another.	%1 属于 Windows。请换一个。
+%1 copies, pastes or undoes in the search and the list. Choose another.	%1 用于在搜索框和列表中复制、粘贴或撤消。请换一个。
+%1 moves through the list or edits the search. Choose another.	%1 用于在列表中移动或编辑搜索。请换一个。
+%1 types in the search. Use it with Ctrl or Alt.	%1 会输入到搜索框中。请与 Ctrl 或 Alt 一起使用。
+Keys with Win belong to Windows here. Use Ctrl or Alt.	此处带 Win 的组合键属于 Windows。请使用 Ctrl 或 Alt。
+Use Ctrl or Alt with the numbers, so they can still be typed in the search.	数字请与 Ctrl 或 Alt 一起使用，这样仍可在搜索框中输入数字。
+Use it with Win, Ctrl or Alt, so it doesn't get in the way of typing in other apps.	请与 Win、Ctrl 或 Alt 一起使用，以免妨碍在其他应用中打字。
+After “Paste one after another”, press it in any app for each next item.	使用“逐个粘贴”后，在任何应用中按它即可粘贴下一个项目。
+Clear the search, or go back	清除搜索或返回
+Copy the text in a picture	复制图片中的文字
+Drag over any part of the screen, or click a window, and the text there is copied.	在屏幕的任意部分拖动，或单击一个窗口，那里的文字就会被复制。
+Edit the text before pasting it	粘贴前编辑文字
+Paste or copy one of the first nine	粘贴或复制前九个之一
+Paste or copy the chosen item	粘贴或复制所选项目
+Paste the next one	粘贴下一个
+Pin or unpin	固定或取消固定
+Press it in any app: Keepsake comes up with the search ready, and Enter pastes what you chose.	在任何应用中按下它：Keepsake 会打开并准备好搜索，按 Enter 即可粘贴你选择的内容。
+Press the keys with a number. Hold them to see the numbers.	按住组合键再按一个数字。按住组合键可以看到数字。
+Quick list at the text cursor	在文本光标处显示快速列表
+Show or hide the details	显示或隐藏详细信息
+The same, as plain text	同上，以纯文本形式
+%1 hidden as secret	%1 个作为机密隐藏
+%1 is taken by another app. Choose another shortcut in Settings.	%1 已被其他应用占用。请在设置中选择其他快捷键。
+%1 items	%1 个项目
+%1 items brought back from the old history. Its file was erased.	已从旧历史记录中找回 %1 个项目。其文件已清除。
+%1 items deleted	已删除 %1 个项目
+%1 items imported with their dates and times	已导入 %1 个项目及其日期和时间
+%1 minutes	%1 分钟
+%1 more wrong ones erase the history.	再输错 %1 次密码将清除历史记录。
+%1 of %2	%1 / %2
+%1 seconds	%1 秒
+%1 were here already	%1 个已存在
+1 item	1 个项目
+1 item brought back from the old history. Its file was erased.	已从旧历史记录中找回 1 个项目。其文件已清除。
+1 item imported with its date and time	已导入 1 个项目及其日期和时间
+1 minute	1 分钟
+1 second	1 秒
+1 was here already	1 个已存在
+After %1 wrong passwords in a row, the history was erased, as set in Settings.	连续输错 %1 次密码后，已按设置清除历史记录。
+Back again	已恢复
+Back to the history	返回历史记录
+Change text	更改文字
+Clear	清除
+Clear history…	清除历史记录…
+Clear the history?	清除历史记录？
+Click “Paused” at the bottom to go on, and what you copy appears here.	单击底部的“已暂停”即可继续，你复制的内容会出现在这里。
+Clipboard history %1	剪贴板历史记录 %1
+Copied as plain text	已复制为纯文本
+Copied. The clipboard is cleared in %1 seconds.	已复制。剪贴板将在 %1 秒后清空。
+Copy from screen	从屏幕复制
+Copy something in any app and it appears here.	在任何应用中复制内容，它就会出现在这里。
+Copy something in any app and it appears here. Open Keepsake from anywhere with %1.	在任何应用中复制内容，它就会出现在这里。随时按 %1 打开 Keepsake。
+Copy text from the screen	从屏幕复制文字
+Copy the text in any part of the screen, also where it can't be selected	复制屏幕任意部分的文字，包括无法选中的地方
+Copy the text in it	复制其中的文字
+Copy together	一起复制
+Copy without tracking	去除跟踪后复制
+CSV (*.csv)	CSV (*.csv)
+Delete %1 items	删除 %1 个项目
+Deleted	已删除
+Each on a line of its own	每项单独一行
+Edit snippet…	编辑片段…
+Edit…	编辑…
+Encrypted	已加密
+Encrypted twice, with AES-256 and ChaCha20. It opens only with your password, on your Windows account.	使用 AES-256 和 ChaCha20 双重加密。只能在你的 Windows 帐户上用你的密码打开。
+Encrypted twice, with AES-256 and ChaCha20. Only your Windows account can open it.	使用 AES-256 和 ChaCha20 双重加密。只有你的 Windows 帐户能打开它。
+Enter the password it was locked with. Its items come back into your history, with their dates and times, and the old file is erased.	请输入锁定它时使用的密码。其中的项目会带着日期和时间回到你的历史记录中，旧文件会被清除。
+Enter your password to see your history. %1 new copies are waiting.	输入密码即可查看历史记录。有 %1 个新复制的内容在等待。
+Enter your password to see your history. 1 new copy is waiting.	输入密码即可查看历史记录。有 1 个新复制的内容在等待。
+Enter your password to see your history. What you copy is still recorded.	输入密码即可查看历史记录。你复制的内容仍在记录。
+Enter your password.	请输入密码。
+Erase everything	全部清除
+Erase everything?	全部清除？
+Everything except your %1 pinned items and your snippets is erased from this PC. This can't be undone.	除你的 %1 个已固定项目和片段外，其他所有内容都将从这台电脑上清除。此操作无法撤消。
+Everything in “%1” is here already.	“%1”中的所有内容都已存在。
+Everything is erased	已全部清除
+Everything you copied is erased from this PC. Snippets stay. This can't be undone.	你复制的所有内容都将从这台电脑上清除。片段会保留。此操作无法撤消。
+Everything you copy is kept. Click to pause it for a while.	你复制的所有内容都会保留。单击可暂停一段时间。
+Export %1 items…	导出 %1 个项目…
+Export history	导出历史记录
+Export the history	导出历史记录
+Exported to “%1”	已导出到“%1”
+Forgot the password?	忘记密码？
+History	历史记录
+Import	导入
+Import entries with their dates and times	导入项目及其日期和时间
+Import…	导入…
+JSON (*.json)	JSON (*.json)
+Keep on top	置顶
+Keepsake asks for it when it starts and after it locks.	Keepsake 会在启动时和锁定后要求输入。
+Keepsake export (*.keepsake)	Keepsake 导出文件 (*.keepsake)
+Keepsake is locked	Keepsake 已锁定
+Keepsake: %1 of %2 pasted. %3 pastes the next one.	Keepsake：已粘贴 %1 / %2。按 %3 粘贴下一个。
+Keepsake: recording is paused	Keepsake：记录已暂停
+Keepsake: recording is paused until %1	Keepsake：记录已暂停至 %1
+Lock	锁定
+Lock (set a password first)	锁定（请先设置密码）
+Maximize	最大化
+Merge into one item	合并为一个项目
+Minimize	最小化
+More	更多
+More kinds	更多类型
+New password set. The old history is kept, locked with the old password, in Settings › Privacy and security.	已设置新密码。旧历史记录已保留，用旧密码锁定，位置：设置 › 隐私和安全。
+New password set. The old history was erased for good.	已设置新密码。旧历史记录已永久清除。
+No snippets yet. %1 makes one: text with a name, to use again. Write {name} where something should be filled in each time.	还没有片段。%1 可创建一个：带名称、可重复使用的文本。在每次需要填写内容的地方写上 {name}。
+No snippets yet. “Save as snippet…” in an item's menu makes one: text with a name, to use again. Write {name} where something should be filled in each time.	还没有片段。项目菜单中的“另存为片段…”可创建一个：带名称、可重复使用的文本。在每次需要填写内容的地方写上 {name}。
+Nothing found	未找到任何内容
+Nothing here matches the filter.	这里没有符合筛选条件的内容。
+Nothing here matches the filter. %1 clears it.	这里没有符合筛选条件的内容。%1 可清除筛选。
+Nothing of this kind has been copied yet.	尚未复制过此类内容。
+Nothing you copied matches “%1”.	你复制的内容中没有与“%1”匹配的。
+On one line, with commas	在一行中，用逗号分隔
+On one line, with spaces	在一行中，用空格分隔
+One more wrong one erases the history.	再输错一次密码将清除历史记录。
+Open it from anywhere with %1	随时按 %1 打开
+Open Keepsake	打开 Keepsake
+Open the old history	打开旧历史记录
+Open “%1”	打开“%1”
+Opening your history…	正在打开你的历史记录…
+Paste one after another	逐个粘贴
+Paste together	一起粘贴
+Paused	已暂停
+Paused, %1 min left	已暂停，还剩 %1 分钟
+Pin	固定
+Pinned. Pinned items stay until you unpin them.	已固定。固定的项目会一直保留，直到你取消固定。
+Privacy and security	隐私和安全
+Quit Keepsake	退出 Keepsake
+Recording	正在记录
+Recording goes on by itself at %1. Click to go on now.	记录将于 %1 自动继续。单击可立即继续。
+Recording is paused	记录已暂停
+Recording is paused. Click to go on.	记录已暂停。单击即可继续。
+Restore	还原
+Save as file…	另存为文件…
+Save as snippet…	另存为片段…
+Search the history	搜索历史记录
+Search what you copied	搜索
+Send to phone…	发送到手机…
+Set a password	设置密码
+Set a password first. Then Keepsake can lock, and nobody can read the history without it.	请先设置密码。这样 Keepsake 才能锁定，没有密码任何人都无法读取历史记录。
+Set a password first: a portable Keepsake needs one.	请先设置密码：便携版 Keepsake 需要密码。
+Set password	设置密码
+Show	显示
+Show everything	显示全部
+Show: %1	显示：%1
+Start a new history	开始新的历史记录
+Start a new history?	开始新的历史记录？
+Start a new history…	开始新的历史记录…
+Tags…	标签…
+The export couldn't be written. %1	无法写入导出文件。%1
+The file that can't be opened is kept in Keepsake's folder, in case it can be read later. A new, empty history begins.	无法打开的文件会保留在 Keepsake 的文件夹中，以便日后可能读取。新的空白历史记录将开始。
+The history is cleared	历史记录已清除
+The history was erased after %1 wrong passwords.	输错 %1 次密码后，历史记录已被清除。
+The password couldn't be reset. Is the disk full?	无法重置密码。磁盘已满吗？
+The password couldn't be reset: the old history couldn't be put aside.	无法重置密码：无法将旧历史记录另外存放。
+The whole history, pinned items and snippets too, is erased from this PC. This can't be undone.	整个历史记录，包括已固定的项目和片段，都将从这台电脑上清除。此操作无法撤消。
+There's nothing to export yet.	还没有可导出的内容。
+This export is locked with a password. Only Keepsake can open it, and only with that password.	此导出文件已用密码锁定。只有 Keepsake 能打开它，而且必须使用该密码。
+Too many wrong passwords. Try again in %1.	密码输错次数太多。请在 %1 后重试。
+Undo	撤消
+Unlock	解锁
+Unlock Keepsake, and “%1” is imported.	解锁 Keepsake 后，将导入“%1”。
+Unlock with Windows Hello	使用 Windows Hello 解锁
+Unpin	取消固定
+Unpinned	已取消固定
+What isn't kept	不保留的内容
+Windows Hello no longer opens this history. Enter your password, then turn Windows Hello on again in Settings.	Windows Hello 不再能打开此历史记录。请输入密码，然后在设置中重新打开 Windows Hello。
+With a blank line between	中间空一行
+You can put the file aside and start a new, empty history.	你可以将文件另外存放，开始新的空白历史记录。
+Your face, fingerprint or PIN	你的面部、指纹或 PIN
+Your history can't be opened	无法打开你的历史记录
+“%1” can't be imported. %2	无法导入“%1”。%2
+“%1” has nothing to import.	“%1”中没有可导入的内容。
+Colour values such as #ff7a3d	颜色值，例如 #ff7a3d
+Colours	颜色
+Everything you copied	你复制的所有内容
+Files and folders copied in File Explorer	在文件资源管理器中复制的文件和文件夹
+Links	链接
+Pinned	已固定
+Pinned items stay until you unpin them	固定的项目会一直保留，直到你取消固定
+Screenshots and copied pictures	屏幕截图和复制的图片
+Snippets	片段
+Text you saved to use again, with a name. Ctrl+N makes one.	你保存以便重复使用的带名称文本。按 Ctrl+N 创建一个。
+Text, with or without formatting	文本，带或不带格式
+Web addresses and e-mail addresses	网址和电子邮件地址
+Drop it to open it	松开即可打开
+Drop them to open them	松开即可打开它们
+%1 as plain text	%1 以纯文本形式
+%1 pastes	%1 粘贴
+Esc closes	按 Esc 关闭
+Nothing is kept yet. What you copy shows up here.	尚未保留任何内容。你复制的内容会显示在这里。
+Nothing matches “%1”.	没有与“%1”匹配的内容。
+Quick list	快速列表
+Search	搜索
+asks for %1 things	需要填写 %1 项
+asks for 1 thing	需要填写 1 项
+copied %1 times	复制了 %1 次
+formatted	带格式
+Hidden: looks like %1	已隐藏：看起来像%1
+imported	已导入
+private window	隐私窗口
+Drag over the text to copy, or click a window	在要复制的文字上拖动，或单击一个窗口
+Enter copies the text of the whole screen; Esc cancels.	按 Enter 复制整个屏幕的文字；按 Esc 取消。
+Whole screen	整个屏幕
+a card number	银行卡号
+a password	密码
+a payment key	支付密钥
+a private key	私钥
+a sign-in token	登录令牌
+an access key	访问密钥
+an access token	访问令牌
+an API key	API 密钥
+an identity number	身份证号码
+%1 and %2 more	%1 和另外 %2 个
+%1 copies text from the screen.	%1 从屏幕复制文字。
+%1 days	%1 天
+%1 hours	%1 小时
+%1 is overwritten and deleted from this PC. Nobody can ever read it again, not even with its password.	%1 将被覆盖并从这台电脑上删除。任何人都无法再读取它，即使用它的密码也不行。
+%1 is taken by Windows or another app. Choose another one.	%1 已被 Windows 或其他应用占用。请换一个。
+%1 is the key for “%2”. Use it for “%3” instead? “%2” is left without a key.	%1 是“%2”的快捷键。改为用于“%3”吗？“%2”将没有快捷键。
+%1 items are older than that, and are erased now. This can't be undone.	有 %1 个项目早于此时间，现在将被清除。此操作无法撤消。
+%1 MB	%1 MB
+%1 opens Keepsake from any app.	%1 可从任何应用打开 Keepsake。
+%1 shows a small list where you type.	%1 会在你打字的位置显示一个小列表。
+%1. %2 backups are in the folder.	%1。文件夹中有 %2 个备份。
+%1. Text in other languages comes out wrong until Windows has them too.	%1。在 Windows 也安装其他语言之前，那些语言的文字会识别错误。
+1 day	1 天
+1 hour	1 小时
+1 MB	1 MB
+1 year	1 年
+16 MB	16 MB
+256 KB	256 KB
+4 MB	4 MB
+A backup opens only with it, on this PC or another. Keepsake can't find it out for you: keep it somewhere safe. Backups made before a change keep the password they were made with.	备份只能用它打开，无论在这台电脑还是其他电脑上。Keepsake 无法替你找回它：请妥善保管。更改前创建的备份仍使用创建时的密码。
+A copy of your history in a folder you choose, such as OneDrive or a USB drive. It's locked with a password of its own, so it opens on any PC, and only with that password.	将你的历史记录副本保存到你选择的文件夹，例如 OneDrive 或 U 盘。它用自己的密码锁定，因此可以在任何电脑上打开，但必须使用该密码。
+A new backup password	新的备份密码
+A password for your backups	备份密码
+A portable Keepsake keeps its password: only the password goes with it from PC to PC.	便携版 Keepsake 会保留其密码：只有密码会随它从一台电脑带到另一台电脑。
+A short note by the pointer says what was kept. It doesn't take the focus or get in the way of clicks.	指针旁会显示一条简短提示，说明保留了什么。它不会抢占焦点，也不会妨碍单击。
+A thick frame shows what the keyboard is on.	用粗边框显示键盘焦点所在位置。
+About	关于
+Accent colour	强调色
+Add	添加
+Add a language…	添加语言…
+Add an app…	添加应用…
+Add languages to read	添加要识别的语言
+Adding %1… Windows asks for permission, then downloads it. This can take a few minutes.	正在添加 %1… Windows 会先请求权限，然后下载。这可能需要几分钟。
+And copies from private windows. Counted from when they were copied; pinned ones stay.	以及来自隐私窗口的复制内容。从复制时开始计算；已固定的会保留。
+Another app has the keys for %1, so they stay as they were	%1 的快捷键已被其他应用占用，因此保持不变
+Another app…	其他应用…
+Anywhere in Windows	在 Windows 中的任何位置
+Appearance	外观
+Apps (*.exe)	应用 (*.exe)
+Apps to leave out	不记录的应用
+As Windows	跟随 Windows
+Ask for a password to see the history. Without it, nobody can read the history, not even someone using your Windows account.	查看历史记录时要求输入密码。没有密码，任何人都无法读取历史记录，即使是使用你的 Windows 帐户的人也不行。
+Back to %1	返回%1
+Back up automatically	自动备份
+Back up now	立即备份
+Backup password	备份密码
+Backup password changed. The next backup uses it.	备份密码已更改。下次备份将使用它。
+Backups	备份
+Backups from now on open with it. The ones made before keep the password they were made with.	今后的备份将用它打开。之前的备份仍使用创建时的密码。
+Backups kept	保留的备份
+Backups open only with it, on any PC. It can be the same as Keepsake's own password, or another. It can't be recovered: keep it somewhere safe.	备份只能用它打开，在任何电脑上都是如此。它可以与 Keepsake 的密码相同，也可以不同。它无法找回：请妥善保管。
+Brings back what's in a backup, with its dates, pins and tags. What you have now stays: nothing is replaced.	恢复备份中的内容，包括日期、固定和标签。你现在的内容会保留：不会替换任何内容。
+Change keys…	更改快捷键…
+Change password	更改密码
+Change the password	更改密码
+Change these and every other key.	更改这些快捷键以及其他所有快捷键。
+Change…	更改…
+Check now	立即检查
+Choose a new password	请选择新密码
+Choose apps	选择应用
+Choose apps…	选择应用…
+Clean links	清理链接
+Clear the clipboard after pasting a hidden item	粘贴隐藏的项目后清空剪贴板
+Clear the history	清除历史记录
+Clear the history when Keepsake quits	退出 Keepsake 时清除历史记录
+Click a key, then press the new one. Backspace leaves it without a key; Esc keeps it as it was.	单击一个快捷键，然后按下新的组合键。按 Backspace 使其没有快捷键；按 Esc 保持原样。
+Copies from private browser windows	来自浏览器隐私窗口的复制内容
+Counts while Keepsake isn't in front. What you copy is still recorded while it's locked.	在 Keepsake 不在前台时计时。锁定期间你复制的内容仍会记录。
+Crash reports	崩溃报告
+d MMMM yyyy, HH:mm	yyyy年M月d日 HH:mm
+Don't keep it	不保留
+Double-click an export to import it, with its dates and times.	双击导出文件即可导入，并保留其日期和时间。
+Easier to see and use	更易于查看和使用
+Enter the password you use now.	请输入你现在使用的密码。
+Erase	清除
+Erase deleted items from the disk at once	立即从磁盘清除已删除的项目
+Erase everything…	全部清除…
+Erase hidden items after	隐藏的项目在此时间后清除
+Erase the history after 10 wrong passwords	输错 10 次密码后清除历史记录
+Erase the old history?	清除旧历史记录？
+Erase them	清除
+Erase…	清除…
+Every day	每天
+Every day, to %1. The newest %2 are kept.	每天，保存到 %1。保留最新的 %2 个。
+Every key back as it was when Keepsake came.	将所有快捷键恢复为 Keepsake 安装时的样子。
+Every key is back as it was	所有快捷键已恢复原样
+Every week	每周
+Every week, to %1. The newest %2 are kept.	每周，保存到 %1。保留最新的 %2 个。
+Everything except pinned items and snippets is erased from this PC.	除已固定的项目和片段外，所有内容都将从这台电脑上清除。
+Everything you copy is kept, newest first, until one of these limits says otherwise. Pinned items are always kept.	你复制的所有内容都会保留，最新的在前，直到达到下列某个限制。已固定的项目始终保留。
+Files and folders	文件和文件夹
+Folder	文件夹
+For someone who tries to guess it. After 5 wrong passwords in a row Keepsake makes them wait anyway, longer each time.	针对试图猜测密码的人。连续输错 5 次后，Keepsake 无论如何都会让对方等待，而且每次等待更久。
+For the chosen item, switches and the main button.	用于所选项目、开关和主按钮。
+Forget items older than	忘记早于此时间的项目
+Forget what is older?	忘记较旧的内容？
+Formatting	格式
+General	常规
+Hidden items show only “Hidden” in the list until you choose to see them, and are erased after a while.	隐藏的项目在列表中只显示“隐藏”，直到你选择查看，并会在一段时间后清除。
+Hide it	隐藏
+Hide the window from screenshots and screen sharing	在屏幕截图和屏幕共享中隐藏窗口
+High contrast	高对比度
+History of %1	%1 的历史记录
+How Keepsake looks. Changes show at once.	Keepsake 的外观。更改会立即显示。
+How Keepsake starts, and how you bring it up.	Keepsake 如何启动，以及如何打开它。
+How often	频率
+How you bring Keepsake up. This one is portable: it keeps everything in the Data folder beside it, and leaves nothing on the PC.	如何打开 Keepsake。这是便携版：它把所有内容都保存在旁边的 Data 文件夹中，不在电脑上留下任何东西。
+If Keepsake ever stops, it keeps a short report of where it was, with nothing you copied in it.	如果 Keepsake 意外停止，它会保存一份简短报告，记录当时所在的位置，其中没有任何你复制的内容。
+In Keepsake	在 Keepsake 中
+Incognito and InPrivate windows ask not to keep what's copied in them. For a while: you can still paste it, then it's erased with the hidden items.	无痕窗口和 InPrivate 窗口会要求不要保留在其中复制的内容。会保留一段时间：你仍可以粘贴，之后它会与隐藏的项目一起清除。
+Install %1…	安装 %1…
+It opens only with the password it had. Its items come back into your history, with their dates and times.	它只能用原来的密码打开。其中的项目会带着日期和时间回到你的历史记录中。
+Keep at most	最多保留
+Keep it as it is	保持原样
+Keep only %1 items?	只保留 %1 个项目？
+Keep recording when the window is closed	关闭窗口后继续记录
+Keep them	保留
+Keep them for a while	保留一段时间
+KeePass, 1Password, Bitwarden and others tell Windows not to keep what they copy. Keepsake listens.	KeePass、1Password、Bitwarden 等会告诉 Windows 不要保留它们复制的内容。Keepsake 会遵从。
+Keeps everything you copy on this PC, encrypted twice, with AES-256 and ChaCha20. Nothing is ever sent anywhere: Keepsake doesn't use the internet.	将你复制的所有内容保留在这台电脑上，使用 AES-256 和 ChaCha20 双重加密。不会发送到任何地方：Keepsake 不使用互联网。
+Keeps everything you copy on this PC, encrypted twice, with AES-256 and ChaCha20. Nothing you copy ever leaves this PC. The only thing Keepsake asks the internet is whether there's a new version, if you let it.	将你复制的所有内容保留在这台电脑上，使用 AES-256 和 ChaCha20 双重加密。你复制的内容绝不会离开这台电脑。在你允许的情况下，Keepsake 唯一向互联网询问的是有没有新版本。
+Keepsake asks for it when it starts and after it locks. Nobody can read the history without it, and it can't be recovered: keep it somewhere safe.	Keepsake 会在启动时和锁定后要求输入。没有它，任何人都无法读取历史记录，而且它无法找回：请妥善保管。
+Keepsake asks for it when it starts and after it locks. Nobody can recover it: if it's forgotten, you can only start a new history, so keep it somewhere safe.	Keepsake 会在启动时和锁定后要求输入。任何人都无法找回它：如果忘记了，只能开始新的历史记录，所以请妥善保管。
+Keepsake reads %1 now	Keepsake 现在可以识别 %1
+Keepsake speaks the new language the next time it starts.	Keepsake 下次启动时将使用新语言。
+Keepsake speaks the new language when it starts again. What you copy meanwhile is kept.	Keepsake 重新启动后将使用新语言。在此期间复制的内容会保留。
+Keepsake starts quietly when you sign in, so nothing you copy is missed.	登录时 Keepsake 会静默启动，不会错过你复制的任何内容。
+Keepsake stays in the notification area, next to the clock. Quit it from there or with %1.	Keepsake 会留在时钟旁的通知区域。可在那里退出，或按 %1 退出。
+Keepsake stays in the notification area, next to the clock. Quit it from there.	Keepsake 会留在时钟旁的通知区域。可在那里退出。
+Keepsake's own key	Keepsake 自己的快捷键
+Keys	快捷键
+Language	语言
+Languages	语言
+Languages it reads	识别的语言
+Larger ones aren't kept. A full-screen screenshot is about 1 to 5 MB.	更大的不会保留。全屏截图大约 1 到 5 MB。
+Largest picture	最大图片
+Last backup	上次备份
+Leave out what password managers mark as private	不记录密码管理器标记为隐私的内容
+Leave them out	不记录
+Less motion	减少动画
+Licences	许可证
+Lock after	在此时间后锁定
+Lock when Windows locks	Windows 锁定时锁定
+Lock when you're away for	离开此时间后锁定
+Locked with an old password	用旧密码锁定
+Longer copies aren't kept. 1 MB is about 500 pages.	更长的复制内容不会保留。1 MB 大约是 500 页。
+Longest text	最长文本
+Look for new versions	检查新版本
+Made with	使用的技术
+Messages stay longer	消息显示更久
+Never	从不
+No key opens Keepsake from other apps.	没有可从其他应用打开 Keepsake 的快捷键。
+No limit	无限制
+None chosen yet.	尚未选择。
+None yet.	暂无。
+None yet. Turn backups on above to choose a folder and a password.	暂无。在上方打开备份即可选择文件夹和密码。
+None yet: text on the screen can't be read until Windows has a language for it.	暂无：在 Windows 拥有相应语言之前，无法识别屏幕上的文字。
+None. Add the apps whose copies should never be kept.	无。添加你永远不希望保留其复制内容的应用。
+None. Apps on this list always get plain text, without fonts or colours.	无。此列表中的应用始终收到纯文本，不带字体或颜色。
+Nothing copied in these apps is kept. Password managers are on the list already.	在这些应用中复制的内容都不会保留。密码管理器已在列表中。
+Off	关
+Off. Nothing is copied anywhere.	关。不会复制到任何地方。
+Older ones are deleted from the folder. Only Keepsake's own backups are ever deleted there.	较旧的会从文件夹中删除。在那里只会删除 Keepsake 自己的备份。
+On	开
+On this PC	在这台电脑上
+On, from the next time you sign in to Windows: until then, Win+V is still Windows' own clipboard history.	从下次登录 Windows 起打开：在此之前，Win+V 仍是 Windows 自己的剪贴板历史记录。
+On: Win+V opens Keepsake. Off gives it back to Windows' own clipboard history.	开：Win+V 打开 Keepsake。关：将它交还给 Windows 自己的剪贴板历史记录。
+Once a day, Keepsake asks for the number of the newest version, and nothing else. A new version is installed only when you say so, and only if it's signed by Keepsake's maker.	Keepsake 每天询问一次最新版本的编号，仅此而已。新版本只有在你同意时才会安装，并且必须有 Keepsake 作者的签名。
+Only if it's still there by then. Windows' own clipboard history is told not to keep it.	仅当到那时它还在剪贴板上。会告知 Windows 自己的剪贴板历史记录不要保留它。
+Open .keepsake files with Keepsake	用 Keepsake 打开 .keepsake 文件
+Open Keepsake with Win+V?	用 Win+V 打开 Keepsake？
+Open with Win+V	用 Win+V 打开
+Opens the page where problems are reported, with Keepsake's version filled in. Nothing is sent until you send it there.	打开报告问题的页面，并已填好 Keepsake 的版本。在你于那里提交之前，不会发送任何内容。
+Open…	打开…
+Others in a meeting, and screenshot tools, see an empty window instead.	会议中的其他人和截图工具看到的是一个空白窗口。
+Parts of copied links that only track who clicked them, like utm_source and fbclid, are taken out. What you paste is the clean link.	去除复制的链接中仅用于跟踪点击者的部分，例如 utm_source 和 fbclid。你粘贴的是干净的链接。
+Password changed	密码已更改
+Password changed. Turn on Windows Hello again in Privacy and security to use it with the new one.	密码已更改。若要配合新密码使用 Windows Hello，请在“隐私和安全”中重新打开它。
+Password removed	密码已删除
+Password set. The history is encrypted with it now.	密码已设置。历史记录现在已用它加密。
+Paste after choosing	选择后粘贴
+Paste plain text into these apps	向这些应用粘贴纯文本
+Pictures	图片
+Pinned items stay, however old they are.	已固定的项目会保留，无论多旧。
+Pinned items stay.	已固定的项目会保留。
+Remove	删除
+Remove password	删除密码
+Remove the password	删除密码
+Remove the password?	删除密码？
+Remove…	删除…
+Report a problem…	报告问题…
+Reset all keys	重置所有快捷键
+Restore from a backup…	从备份还原…
+Screenshots and copied pictures. They are kept as PNG, encrypted like everything else.	屏幕截图和复制的图片。以 PNG 格式保留，与其他内容一样加密。
+Set a password…	设置密码…
+Settings pages	设置页面
+Show “Copied” when you copy	复制时显示“已复制”
+Something wrong?	遇到问题？
+Start again	重新开始
+Start Keepsake again?	重新启动 Keepsake？
+Start with Windows	随 Windows 启动
+Strong colours and clear edges, easy to tell apart.	鲜明的颜色和清晰的边缘，便于区分。
+Strong keyboard focus	醒目的键盘焦点
+Text from web pages and documents keeps its look, to paste it as it was. Without it, only the text is kept.	网页和文档中的文字保留其外观，以便原样粘贴。关闭后只保留文字。
+That isn't the password.	密码不正确。
+That's where the history itself is. Choose another folder, on another drive if you can.	那里是历史记录本身所在的位置。请选择其他文件夹，最好在另一个驱动器上。
+The %1 oldest items that aren't pinned are erased now. This can't be undone.	现在将清除 %1 个最旧的未固定项目。此操作无法撤消。
+The backup password couldn't be kept on this PC.	无法在这台电脑上保存备份密码。
+The EG Tessel typeface, under the SIL Open Font License 1.1, and Qt 6, under the GNU LGPL 3.	EG Tessel 字体，采用 SIL Open Font License 1.1；Qt 6，采用 GNU LGPL 3。
+The history is encrypted again with the new one, with a new key.	历史记录将用新密码和新密钥重新加密。
+The history is written anew with a new key soon after you delete something, so it can't be recovered, not even from the disk.	删除内容后不久，历史记录会用新密钥重写，因此无法恢复，即使从磁盘上也不行。
+The history stays encrypted, and only your Windows account can open it, without a password. Keepsake can't lock any more.	历史记录保持加密，只有你的 Windows 帐户能打开，无需密码。Keepsake 将无法再锁定。
+The last one didn't work: %1	上一次未成功：%1
+The newest 10	最新的 10 个
+The newest 100	最新的 100 个
+The newest 30	最新的 30 个
+The newest 5	最新的 5 个
+The old history was erased for good.	旧历史记录已永久清除。
+The password couldn't be changed. Is the disk full?	无法更改密码。磁盘已满吗？
+The password couldn't be removed. Is the disk full?	无法删除密码。磁盘已满吗？
+The password couldn't be set. Is the disk full?	无法设置密码。磁盘已满吗？
+The short messages at the bottom stay twice as long.	底部的简短消息显示时间加倍。
+The usual ones	常用的
+The whole history, pinned items and snippets too. This can't be undone.	整个历史记录，包括已固定的项目和片段。此操作无法撤消。
+The window stays in front of other apps.	窗口保持在其他应用前面。
+The words of Keepsake itself. Translations other than English were drafted with care, and may still have mistakes.	Keepsake 本身的文字。英语以外的翻译经过认真撰写，但仍可能有错误。
+Theme	主题
+Things appear and go without moving. Windows' own setting counts as well.	内容出现和消失时不移动。Windows 自己的设置同样有效。
+Turn on backups	打开备份
+Updates	更新
+Use %1 here?	在此处使用 %1？
+Use it here	在此处使用
+Use Win+V	使用 Win+V
+Version %1	版本 %1
+What is kept	保留的内容
+What Keepsake pastes into these apps is always plain text, without fonts, colours or links. Word or Outlook, for example, if you never want the look of what you copied.	Keepsake 粘贴到这些应用的始终是纯文本，不带字体、颜色或链接。例如 Word 或 Outlook，如果你从不想要复制内容的外观。
+What you copy in File Explorer: the paths, not the files themselves.	你在文件资源管理器中复制的内容：路径，而不是文件本身。
+When something looks like a password, key or card number	当内容看起来像密码、密钥或银行卡号时
+When the shortcut opened it, choosing an item pastes it into the app you were in. Off: it's only copied.	用快捷键打开时，选择项目会将其粘贴到你之前所在的应用。关：只复制。
+When there are more, the oldest go first.	超过时，最旧的先删除。
+Where should backups go?	备份保存到哪里？
+Where your history is	历史记录的位置
+While Keepsake runs: a day it's off is made up for when it starts.	在 Keepsake 运行时进行：关闭期间错过的一天会在启动时补上。
+Win+L, the screen saver, or sleep locks Keepsake as well.	Win+L、屏幕保护程序或睡眠也会锁定 Keepsake。
+Win+V is Windows' own clipboard history again, after you sign in again	再次登录后，Win+V 将重新成为 Windows 自己的剪贴板历史记录
+Win+V opens Keepsake after you sign in to Windows again	再次登录 Windows 后，Win+V 将打开 Keepsake
+Win+V opens Keepsake now	Win+V 现在打开 Keepsake
+Win+V opens Keepsake, in place of Windows' own clipboard history. %1 goes on working too.	Win+V 打开 Keepsake，取代 Windows 自己的剪贴板历史记录。%1 也照常可用。
+Windows couldn't add them. Check the internet connection and try again, or add the language in Windows Settings.	Windows 无法添加它们。请检查互联网连接后重试，或在 Windows 设置中添加该语言。
+Windows doesn't offer all of them on this PC. The others were added.	Windows 在这台电脑上没有提供全部语言。其他的已添加。
+Windows Hello can be turned on only while the history is open with a password.	只有在用密码打开历史记录时，才能打开 Windows Hello。
+Windows Hello couldn't be turned on. Try again.	无法打开 Windows Hello。请重试。
+Windows Hello isn't set up for your account. Set it up in Windows Settings › Accounts › Sign-in options.	你的帐户尚未设置 Windows Hello。请在“Windows 设置 › 帐户 › 登录选项”中设置。
+Windows Hello no longer opens Keepsake	Windows Hello 不再打开 Keepsake
+Windows Hello opens Keepsake now	Windows Hello 现在可以打开 Keepsake
+Windows reads text on the screen only in the languages it has. It downloads these after asking for an administrator's permission.	Windows 只能识别它已安装的语言的屏幕文字。它会在请求管理员权限后下载这些语言。
+Windows' own clipboard history gives up Win+V, and Win+V opens Keepsake instead. Windows takes this in when you sign in again; until then Win+V stays Windows'. Turning this off gives it back.	Windows 自己的剪贴板历史记录将让出 Win+V，改由 Win+V 打开 Keepsake。Windows 会在你再次登录时应用此更改；在此之前 Win+V 仍归 Windows。关闭此项即可交还。
+Windows' setting for Win+V couldn't be changed.	无法更改 Windows 的 Win+V 设置。
+You have version %1.	你使用的是版本 %1。
+You have version %1. Last looked for a new one %2.	你使用的是版本 %1。上次检查新版本：%2。
+Your face, fingerprint or PIN opens Keepsake instead of the password. The password still works, and your history stays encrypted with it.	你的面部、指纹或 PIN 可代替密码打开 Keepsake。密码仍然有效，历史记录仍用它加密。
+Your face, fingerprint or PIN opens Keepsake. Set a password first: Windows Hello opens what the password locks.	你的面部、指纹或 PIN 可打开 Keepsake。请先设置密码：Windows Hello 打开的是密码锁定的内容。
+Your history is encrypted twice, with AES-256 and then ChaCha20, under keys only your Windows account can open. Nothing you copy ever leaves this PC.	你的历史记录先用 AES-256、再用 ChaCha20 双重加密，密钥只有你的 Windows 帐户能打开。你复制的内容绝不会离开这台电脑。
+Your history is encrypted twice, with AES-256 and then ChaCha20, under keys that open only with your password, and only on your Windows account. Nothing you copy ever leaves this PC.	你的历史记录先用 AES-256、再用 ChaCha20 双重加密，密钥只有在你的 Windows 帐户上用你的密码才能打开。你复制的内容绝不会离开这台电脑。
+“%1” has no key now	“%1”现在没有快捷键
+“%1” is %2 now	“%1”现在是 %2
+Join lines	合并行
+lower case	小写
+Remove repeated lines	删除重复行
+Sentence case	句首大写
+Sort lines	排序行
+Tidy spaces	整理空格
+Title Case	每词首字母大写
+UPPER CASE	大写
+Amber	琥珀色
+Blue	蓝色
+Dark	深色
+Graphite	石墨色
+Green	绿色
+Light	浅色
+Midnight	午夜
+Orange	橙色
+Rose	玫瑰色
+Teal	青色
+Violet	紫色
+CSV (*.csv *.tsv)	CSV (*.csv *.tsv)
+Everything Keepsake can bring in (*.keepsake *.egvault *.json *.csv *.tsv *.txt)	Keepsake 可导入的所有文件 (*.keepsake *.egvault *.json *.csv *.tsv *.txt)
+Keepsake files (*.keepsake *.egvault)	Keepsake 文件 (*.keepsake *.egvault)
+Part of the file is damaged; what could be read was brought in.	文件的一部分已损坏；已导入能读取的内容。
+Text, one item per line (*.txt)	文本，每行一个项目 (*.txt)
+The file is empty.	文件为空。
+The file is too big to bring in (more than 256 MB).	文件太大，无法导入（超过 256 MB）。
+The file isn't valid JSON: %1.	文件不是有效的 JSON：%1。
+There is nothing in this file that Keepsake can bring in.	此文件中没有 Keepsake 可导入的内容。
+The file can't be read.	无法读取文件。
+The file can't be written. Is the disk full?	无法写入文件。磁盘已满吗？
+The file is damaged.	文件已损坏。
+The file isn't there any more.	文件已不存在。
+This file can only be opened by the Windows account that made it.	此文件只能由创建它的 Windows 帐户打开。
+This file needs its password.	此文件需要密码。
+This file was made by a newer version of Keepsake. Update Keepsake to open it.	此文件由较新版本的 Keepsake 创建。请更新 Keepsake 后打开。
+This isn't a Keepsake file.	这不是 Keepsake 文件。
+Left out: %1 is on the list of apps to leave out.	未记录：%1 在不记录的应用列表中。
+Left out: it looks like %1.	未记录：它看起来像%1。
+Left out: it was copied in a private window.	未记录：它是在隐私窗口中复制的。
+Left out: the app marked it as private.	未记录：该应用将其标记为隐私内容。
+Left out: the picture is bigger than %1 MB.	未记录：图片大于 %1 MB。
+Left out: the text is longer than %1 KB.	未记录：文本超过 %1 KB。
+A small list where you type	在你打字的位置显示小列表
+Back up your history	备份你的历史记录
+Done. Keepsake asks for it when it starts and after it locks.	完成。Keepsake 会在启动时和锁定后要求输入。
+Everything you copy is kept here, so nothing is lost. It stays on this PC, encrypted, and is never sent anywhere.	你复制的所有内容都会保留在这里，不会丢失。它加密保存在这台电脑上，绝不会发送到任何地方。
+Lock it with a password	用密码锁定
+Needed for a portable Keepsake: only the password goes with it from PC to PC. It can't be recovered.	便携版 Keepsake 必需：只有密码会随它从一台电脑带到另一台电脑。它无法找回。
+none	无
+Open it from any app	从任何应用打开
+Optional, and off for now. A copy in a folder you choose, such as OneDrive, that opens on any PC with its own password.	可选，目前已关闭。在你选择的文件夹（例如 OneDrive）中保存副本，可用其专用密码在任何电脑上打开。
+Optional. Without one, anyone signed in to your Windows account can open your history.	可选。如果不设置，任何登录你的 Windows 帐户的人都能打开你的历史记录。
+Press %1, find what you copied, and Enter pastes it where you were. Or click Keepsake's icon by the clock.	按 %1，找到你复制的内容，按 Enter 即可粘贴到你原来所在的位置。也可以单击时钟旁的 Keepsake 图标。
+Set	设置
+Set a password first	请先设置密码
+Set up…	设置…
+Start using Keepsake	开始使用 Keepsake
+Welcome to Keepsake	欢迎使用 Keepsake
+What password managers mark as private is never kept, and what looks like a password is hidden. Everything here can be changed later in Settings.	密码管理器标记为隐私的内容永远不会保留，看起来像密码的内容会被隐藏。这些都可以稍后在设置中更改。
+Click, then press the keys. Backspace leaves it without keys, Esc stops.	单击后按下组合键。按 Backspace 使其没有快捷键，按 Esc 停止。
+Press keys…	请按组合键…
+Press the keys with 1…	请按组合键和 1…
+%1, in any app	%1，在任何应用中
+Key	快捷键
+Text in it	其中的文字
+pasted with %1	用 %1 粘贴
+pinned	已固定
+%1 is taken by Windows or another app at the moment. Choose another one.	%1 目前被 Windows 或其他应用占用。请换一个。
+%1 pastes it now, in any app	现在在任何应用中按 %1 即可粘贴它
+Change its key	更改快捷键
+Give it a key	设置快捷键
+Hold Ctrl, Alt or Win with another key, like Ctrl+Shift+1.	按住 Ctrl、Alt 或 Win 再按另一个键，例如 Ctrl+Shift+1。
+Backspace leaves it without a key.	按 Backspace 则不设快捷键。
+It has no key now	它现在没有快捷键了
+Key for %1	%1 的快捷键
+Press the key in any app, and this item is pasted there at once.	在任何应用中按下此快捷键，就会立即在那里粘贴此项目。
+%1 belongs to Windows' Game Bar. Choose another.	%1 属于 Windows 的 Game Bar。请换一个。
+On many keyboards %1 types a character, like { or €. Choose another.	在许多键盘上，%1 会输入一个字符，例如 { 或 €。请换一个。
+Windows opens the apps on the taskbar with %1. Choose another.	Windows 用 %1 打开任务栏上的应用。请换一个。
+%1 doesn't paste it any more	%1 不再粘贴它
+Change its key (%1)…	更改快捷键 (%1)…
+Give it a key…	设置快捷键…
+Remove its key	移除快捷键
+%1 h	%1 小时
+%1 min	%1 分钟
+1–9 pastes	按 1–9 粘贴
+Newest	最新
+Nothing is pinned yet. Pin what you paste often, and it's here.	还没有固定任何内容。固定你经常粘贴的内容，它就会出现在这里。
+now	刚刚
+Picture, %1	图片，%1
+Pinned items	已固定的项目
+Shift+number as plain text	Shift+数字 粘贴为纯文本
+Tab: pinned items	Tab：已固定的项目
+Tab: the newest	Tab：最新
+The newest things you copied	你最近复制的内容
+Yesterday	昨天
+%1 is the key for “%2”. Choose another.	%1 是“%2”的快捷键。请换一个。
+%1 pastes another pinned item. Choose another.	%1 用于粘贴另一个已固定的项目。请换一个。
+Close match	相近匹配
+Picture: %1	图片：%1
+%1 pastes the pinned item now	现在按 %1 即可粘贴这个已固定的项目
+A pinned item can have a key of its own, which pastes it in any app. Right-click it in the list, then choose Give it a key.	已固定的项目可以有自己的快捷键，在任何应用中按下即可粘贴。在列表中右键单击它，然后选择“设置快捷键”。
+No pinned item has a key yet	还没有已固定的项目设置快捷键
+Remove the key for %1	移除 %1 的快捷键
+Text in pictures	图片中的文字
+The pinned item has no key now	这个已固定的项目现在没有快捷键了
+What's new	新功能
+Windows reads the text in each picture on this PC, so search finds a screenshot by what's written in it. Turned off, the text read so far is forgotten.	Windows 会在此电脑上读取每张图片中的文字，这样搜索就能按截图中写的内容找到它。关闭后，已读取的文字会被删除。
+Close matches show after the exact ones, so a slip of the finger still finds it.	相近匹配显示在完全匹配之后，所以打错字也能找到。
+Got it	知道了
+Keys for pinned items	已固定项目的快捷键
+New in Keepsake %1	Keepsake %1 新功能
+Right-click a pinned item, then choose Give it a key. That key pastes it in any app.	右键单击已固定的项目，然后选择“设置快捷键”。在任何应用中按下该快捷键即可粘贴它。
+Search finds screenshots by the words in them. Windows reads them on this PC.	搜索可按截图中的文字找到截图。文字由 Windows 在此电脑上读取。
+Search forgives typos	搜索可容忍拼写错误
+The nine newest things you copied, right where you type. A number key pastes one, and typing searches them all.	在你打字的位置显示你最近复制的九项内容。按数字键即可粘贴其中一项，直接打字则搜索全部内容。
+%1 pastes by number	%1 按编号粘贴
+Esc goes back	按 Esc 返回
+Search everything	搜索全部内容
+Type to search	输入即可搜索
+%1 shows your nine newest items at the text cursor. Press a number to paste one, or type to search.	%1 可在文本光标处显示你最新的九个项目。按数字即可粘贴其中一项，直接打字则开始搜索。
+Numbers in the quick list	快速列表中的编号
+Space: preview	空格：预览
+Space: hide the preview	空格：隐藏预览
+Text in it: %1	其中的文字：%1
+Bring in Windows' clipboard history	导入 Windows 剪贴板历史记录
+Bring in what Windows kept	导入 Windows 保留的内容
+Bring in	导入
+Windows' clipboard history has 1 item. Bring it in, with its date and time.	Windows 剪贴板历史记录中有 1 个项目。可连同其日期和时间一起导入。
+Windows' clipboard history has %1 items. Bring them in, with their dates and times.	Windows 剪贴板历史记录中有 %1 个项目。可连同其日期和时间一起导入。
+Done. What Windows kept is in your history now, with its dates and times.	完成。Windows 保留的内容现在已连同日期和时间进入你的历史记录。
+Windows' clipboard history is off, so it has nothing to bring in. It's in Windows Settings › System › Clipboard.	Windows 剪贴板历史记录已关闭，因此没有可导入的内容。它位于“Windows 设置 › 系统 › 剪贴板”。
+Windows didn't let Keepsake read its clipboard history. Try again with Keepsake's window in front.	Windows 不允许 Keepsake 读取其剪贴板历史记录。请将 Keepsake 窗口置于最前，然后重试。
+Windows' clipboard history couldn't be read.	无法读取 Windows 剪贴板历史记录。
+Windows' clipboard history is empty.	Windows 剪贴板历史记录为空。
+Everything in Windows' clipboard history is here already.	Windows 剪贴板历史记录中的所有内容都已在这里。
+%1 left out	%1 个未导入
+Copy as Markdown	复制为 Markdown
+Copied as Markdown, and kept as a new item	已复制为 Markdown，并保留为新项目
+This formatting can't be made into Markdown.	此格式无法转换为 Markdown。
+Format JSON	格式化 JSON
+Compact JSON	压缩 JSON
+Remove extra indentation	删除多余的缩进
+URL encode	URL 编码
+URL decode	URL 解码
+Base64 encode	Base64 编码
+Base64 decode	Base64 解码
+Name…	命名…
+Rename…	重命名…
+Name it	命名
+Rename it	重命名
+Search finds it by its name. Leave it empty to take the name away.	搜索时可按名称找到它。留空即可去掉名称。
+Named. Search finds it by its name.	已命名。搜索时可按名称找到它。
+The name is taken away	已去掉名称
+Name the chosen item	为所选项目命名
+Erase it later	稍后清除
+Erase them later	稍后清除
+In 1 hour	1 小时后
+Tomorrow, at this time	明天此时
+After it's used once	使用一次后
+Don't erase it	不清除
+Erased	清除
+Once it's used	使用后
+Erased after it's used	使用后清除
+Erased at %1	%1 清除
+Erased tomorrow at %1	明天 %1 清除
+Erased on %1	%1 清除
+It's erased once it's pasted or copied	粘贴或复制后即清除
+Each is erased once it's pasted or copied	每一项在粘贴或复制后即清除
+It won't be erased later	不会再稍后清除
+They won't be erased later	不会再稍后清除
+Copied, and erased from Keepsake	已复制，并已从 Keepsake 中清除
+Copied. It's erased from Keepsake now, and from the clipboard in %1 seconds.	已复制。现已从 Keepsake 中清除，%1 秒后也会从剪贴板清除。
+Fill in a form	填写表单
+Click the first field, then press %1 to fill in %2 items.	点击第一个输入框，然后按 %1 填入 %2 项。
+%1 items filled in	已填入 %1 项
+Filled in	已填入
+Filling in stopped	已停止填写
+Filling in stopped after %1 of %2: another window came forward.	已在 %1/%2 项后停止填写：另一个窗口来到了前面。
+Filling in stopped: the clipboard was busy. Try again.	已停止填写：剪贴板正被占用。请重试。
+Pick a colour from the screen	从屏幕取色
+Click to copy a colour	点击以复制颜色
+The arrow keys move one pixel; Enter copies the colour; Esc cancels.	方向键每次移动一个像素；Enter 复制颜色；Esc 取消。
+Copied %1	已复制 %1
+The colour couldn't be copied. Try again.	无法复制颜色。请重试。
+Copy as	复制为
+Copy as a file	复制为文件
+Copied as “%1”. Paste it where a file can go.	已复制为“%1”。可粘贴到能放文件的地方。
+The file couldn't be made. Try again.	无法创建文件。请重试。
+Rules	规则
+No rules yet	还没有规则
+A rule can tag what you copy in an app, keep a website's text without its formatting, or never keep text that has some words.	规则可以为在某个应用中复制的内容加标签、保留网站文字但去掉格式，或者从不保留含有某些词的文字。
+Every rule that fits a copy is used. “Don't keep it” goes before the rest.	符合某次复制的规则都会生效。“不保留”优先于其他规则。
+Add a rule…	添加规则…
+Add a rule	添加规则
+Change the rule	更改规则
+Change the rule: %1	更改规则：%1
+Remove the rule	删除规则
+Remove the rule: %1	删除规则：%1
+Add the rule	添加规则
+Rule added. It's used for what you copy from now on.	已添加规则。它会用于今后复制的内容。
+Rule saved	规则已保存
+Rule removed	规则已删除
+It's used for what you copy from now on. What's kept already stays as it is.	它会用于今后复制的内容。已保留的内容保持不变。
+When it's	条件
+Then	操作
+Copied in an app	在某个应用中复制
+Copied from a website	从某个网站复制
+Text that has these words	含有这些词的文字
+Text that matches a pattern	符合某个模式的文字
+App	应用
+What it looks for	要查找的内容
+A website, like docs.google.com	网站，例如 docs.google.com
+Words, like ORDER-	词语，例如 ORDER-
+A regular expression, like ^[0-9]{6}$	正则表达式，例如 ^[0-9]{6}$
+Add a tag	添加标签
+Keep it as plain text	保留为纯文本
+Hide it, like a password	像密码一样隐藏
+Pin it	固定
+Tag	标签
+A tag, like code	标签，例如 code
+Choose an app	选择应用
+Keepsake can't read this pattern: %1	Keepsake 无法读取此模式：%1
+That isn't the name of a website.	这不是网站名称。
+Copied in %1	在 %1 中复制
+Copied from %1	从 %1 复制
+The text has “%1”	文字中含有“%1”
+The text matches %1	文字符合 %1
+Add the tag #%1	添加标签 #%1
+Keep it as plain text, without its formatting	保留为纯文本，不带格式
+a secret (your rule)	机密（你的规则）
+Left out by your rule “%1”.	因你的规则“%1”未记录。
+Calculate	计算
+Add the result	附上结果
+Convert units	换算单位
+Group digits	数字分组
+Ungroup digits	取消数字分组
+Keepsake can't use this pattern: a repeat inside a repeat, like (a+)+, can take minutes on some text.	Keepsake 无法使用此模式：重复中嵌套重复（如 (a+)+）在某些文本上可能需要几分钟。
+Import “%1”?	导入“%1”？
+It has 1 item. It's added to your history, marked as imported.	其中有 1 个项目。它会加入你的历史记录，并标为已导入。
+It has %1 items. They're added to your history, marked as imported.	其中有 %1 个项目。它们会加入你的历史记录，并标为已导入。
+No snippet matches “%1”.	没有与“%1”匹配的片段。
+Nothing matches “%1” while the filter is on.	筛选开启时，没有与“%1”匹配的内容。
+Nothing of this kind matches “%1”.	此类内容中没有与“%1”匹配的。
+Nothing pinned matches “%1”.	已固定的内容中没有与“%1”匹配的。
+Stop filling in	停止填写
+Stop pasting one after another	停止逐个粘贴
+Everything new in this version, and what it does.	此版本的所有新功能及其用途。
+%1 new things, grouped by what you do. Some can be tried right here.	%1 项新功能，按用途分组。部分功能可以直接在这里试用。
+A magnifier shows each pixel. Copy the colour as HEX, RGB or HSL.	放大镜显示每个像素。可将颜色复制为 HEX、RGB 或 HSL。
+Bring in what Win+V kept, with the times things were copied.	导入 Win+V 保存的内容，并保留每项的复制时间。
+Bring it in	导入
+Changing and copying	更改与复制
+Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	选择多个项目，然后选“填写表单”：它们会逐个粘贴，中间用 Tab 分隔。
+Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	将带格式的文本复制为 Markdown。还有 JSON、Base64 和 URL 编码，以及去除多余缩进。
+Finding	查找
+Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	给项目起一个搜索能找到的名字。可让项目在一小时后、明天或粘贴后清除。
+Give any item a name that search finds.	可以给任何项目起一个搜索能找到的名字。
+Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	请在“设置 › 快捷键”中为它设置快捷键。它会在你输入的位置显示最近的九个项目：按数字键即可粘贴其中一个，直接打字则开始搜索。
+In an hour, tomorrow, or once it's pasted. The list says when each item goes.	一小时后、明天或粘贴后。列表会显示每个项目何时清除。
+Keeping	保存
+Markdown, and more changes	Markdown 及更多转换
+Names	名称
+Names, and erasing later	名称与稍后清除
+Open rules	打开规则
+Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	将图片作为 PNG、文字作为 .txt 文件粘贴到文件夹、邮件或上传框中。
+Pasting	粘贴
+Pick a colour	取色
+Puts this note away. Settings › About shows what's new again.	收起这条说明。可在“设置 › 关于”中再次查看新功能。
+Rules for what you copy	为复制的内容设定规则
+See all %1	查看全部 %1 项
+See all %1 new things	查看全部 %1 项新功能
+See it whole before you paste	粘贴前查看完整内容
+Space in the quick list shows all of an item beside it.	在快速列表中按空格键，会在旁边显示项目的完整内容。
+Sums and units	计算与单位
+Tag, hide or pin what comes from an app or a site, or never keep what matches a pattern.	为来自某个应用或网站的内容加标签、隐藏或固定，或永不保存与某个模式匹配的内容。
+Windows' clipboard history	Windows 剪贴板历史记录
+Work out a sum, convert between metric and US units, and group long numbers in thousands.	计算算式，在公制与美制单位之间换算，并为长数字添加千位分隔。
+Your nine newest items where you type. A number key pastes one, and typing searches.	在你输入的位置显示最近的九个项目。按数字键即可粘贴其中一个，直接打字则开始搜索。
+Clear the search	清除搜索
+Licence	许可证
+Keepsake's licence	Keepsake 的许可证
+Keepsake is free software: you may use, change and share it under the GNU General Public License v3.0. It comes without any warranty.	Keepsake 是自由软件：你可以依据 GNU General Public License v3.0 使用、修改和分享它。它不附带任何担保。

@@ -1,0 +1,7 @@
+#pragma once
+#define EGCLIP_VERSION "@PROJECT_VERSION@"
+// where updates are looked for, and the public half of the key they're signed with (empty: no updates)
+#define EGCLIP_UPDATE_URL "@EGCLIP_UPDATE_URL@"
+#define EGCLIP_UPDATE_KEY "@EGCLIP_UPDATE_KEY@"
+// where problems are reported: a page that takes ?title=&body= (empty: nowhere)
+#define EGCLIP_REPORT_URL "@EGCLIP_REPORT_URL@"
