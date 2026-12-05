@@ -787,6 +787,7 @@ void MainWindow::buildShortcuts() {
         shortcuts_.insert(QString::fromLatin1(id), s);
     };
     key("search", [this] {
+        if (pages_->currentWidget() == settings_) return settings_->findSetting();
         if (!ready()) return;
         closeSettings();
         search_->setFocus();
@@ -815,7 +816,8 @@ void MainWindow::buildShortcuts() {
         firstKeys_ << s;
     }
     key("back", [this] {
-        if (pages_->currentWidget() == settings_ || pages_->currentWidget() == news_) closeSettings();
+        if (pages_->currentWidget() == settings_ && settings_->endFinding()) settings_->findSetting();
+        else if (pages_->currentWidget() == settings_ || pages_->currentWidget() == news_) closeSettings();
         else if (!search_->text().isEmpty()) search_->clear();
         else if (model_->narrow().any()) setNarrow({}, {}, -1);
         else if (model_->filter() != HistoryModel::All) chips_.first()->click();
@@ -1768,6 +1770,7 @@ void MainWindow::closeSettings() {
     if (isVisible()) motion::switchTo(pages_, want, motion::Way::Right);
     else pages_->setCurrentWidget(want);
     if (want == historyPage_) list_->setFocus();
+    settings_->endFinding();  // next time, Settings opens as they are
 }
 
 void MainWindow::quit() {
@@ -2106,6 +2109,15 @@ void MainWindow::takeShots(const QString& folder, std::function<void()> done) {
                        }};
         *shots << Shot{"settings-privacy-" + th, [this] { openSettings(SettingsPage::Privacy); }};
         *shots << Shot{"settings-about-" + th, [this] { openSettings(SettingsPage::About); }};
+        *shots << Shot{"settings-general-" + th, [this] { openSettings(SettingsPage::General); }};
+        *shots << Shot{"settings-find-" + th, [this] {  // a setting looked for: what fits, from every page
+                           openSettings(SettingsPage::General);
+                           if (auto* f = settings_->findChild<QLineEdit*>("findSetting")) f->setText("lock");
+                       }};
+        *shots << Shot{"settings-found-none-" + th, [this] {
+                           openSettings(SettingsPage::General);
+                           if (auto* f = settings_->findChild<QLineEdit*>("findSetting")) f->setText("qwerty");
+                       }};
         *shots << Shot{"settings-left-out-" + th, [this] {  // Privacy, at "What isn't kept"
                            openSettings(SettingsPage::Privacy);
                            QTimer::singleShot(120, this, [this] {
@@ -2249,7 +2261,6 @@ void MainWindow::takeShots(const QString& folder, std::function<void()> done) {
                                QStringList out;
                                askTags(this, {"work"}, {"work", "code", "personal", "later"}, &out);
                            }, true};
-            *shots << Shot{"settings-general-dark", [this] { openSettings(SettingsPage::General); }};
             *shots << Shot{"settings-kept-dark", [this] { openSettings(SettingsPage::Kept); }};
             *shots << Shot{"settings-appearance-dark", [this] { openSettings(SettingsPage::Appearance); }};
             *shots << Shot{"search-dark", [this, history] {

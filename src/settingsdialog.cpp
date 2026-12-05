@@ -26,6 +26,7 @@
 #include <QStackedWidget>
 #include <QStandardPaths>
 #include <QStyle>
+#include <QStyledItemDelegate>
 #include <QThread>
 #include <memory>
 #include <QToolButton>
@@ -116,7 +117,7 @@ QString minutes(int m) {
 }
 
 // a row of settings: what it is and what it does on the left, its control on the right
-QWidget* makeRow(const QString& title, const QString& text, QWidget* control, QLabel** textLabel = nullptr) {
+QWidget* makeRow(const QString& title, const QString& text, QWidget* control, QLabel** textLabel = nullptr, QLabel** titleLabel = nullptr) {
     auto* r = new QWidget;
     auto* h = new QHBoxLayout(r);
     h->setContentsMargins(0, 10, 0, 10);
@@ -140,8 +141,14 @@ QWidget* makeRow(const QString& title, const QString& text, QWidget* control, QL
         tl->setBuddy(control);
     }
     if (textLabel) *textLabel = dl;
+    if (titleLabel) *titleLabel = tl;
     return r;
 }
+
+// while the pages are made: each of their rows, so that it can be found (settingsfind.cpp)
+std::function<void(QWidget* row, QVBoxLayout* home, const QString& group, const QString& title, const QString& text, QLabel* titleLabel,
+                   QLabel* textLabel)>
+    g_made;
 
 // a page of settings: its title, a line about it, then cards of rows
 class PageBuilder {
@@ -159,6 +166,7 @@ public:
         outer->addWidget(col, 1);
     }
     QLabel* title(const QString& title, const QString& sub) {
+        group_.clear();
         v_->addWidget(theme::label(title, theme::Type::Title));
         QLabel* s = theme::label(sub, theme::Type::Body, "dim");
         s->setWordWrap(true);
@@ -166,9 +174,12 @@ public:
         v_->addSpacing(theme::S2);
         return s;
     }
-    void heading(const QString& text) {
+    QLabel* heading(const QString& text) {
         v_->addSpacing(theme::S2);
-        v_->addWidget(theme::label(text, theme::Type::Strong));
+        QLabel* l = theme::label(text, theme::Type::Strong);
+        v_->addWidget(l);
+        group_ = text;
+        return l;
     }
     void card() {
         card_ = new Card;
@@ -181,8 +192,11 @@ public:
     // a row: what it is and what it does on the left, its control on the right
     QWidget* row(const QString& title, const QString& text, QWidget* control, QLabel** textLabel = nullptr) {
         if (rows_++) cv_->addWidget(hline());
-        QWidget* r = makeRow(title, text, control, textLabel);
+        QLabel *tl = nullptr, *dl = nullptr;
+        QWidget* r = makeRow(title, text, control, &dl, &tl);
+        if (textLabel) *textLabel = dl;
         cv_->addWidget(r);
+        if (g_made) g_made(r, cv_, group_, title, text, tl, dl);
         return r;
     }
     void add(QWidget* w) { v_->addWidget(w); }
@@ -193,6 +207,47 @@ private:
     Card* card_ = nullptr;
     QVBoxLayout* cv_ = nullptr;
     int rows_ = 0;
+    QString group_;  // the heading the rows are under
+};
+
+// The pages. Getting the keyboard doesn't choose one while none is chosen, which is while a setting is looked for.
+class NavList : public QListWidget {
+protected:
+    void focusInEvent(QFocusEvent* e) override {
+        const bool none = currentRow() < 0;
+        const QSignalBlocker b(this);
+        QListWidget::focusInEvent(e);
+        if (none) setCurrentRow(-1);
+    }
+};
+
+// While a setting is looked for: how many fit on each page. Pages with none are dimmed.
+class NavRows : public QStyledItemDelegate {
+public:
+    using QStyledItemDelegate::QStyledItemDelegate;
+    void paint(QPainter* p, const QStyleOptionViewItem& o, const QModelIndex& i) const override {
+        const QVariant count = i.data(Qt::UserRole + 1);
+        p->save();
+        if (count.isValid() && !count.toInt()) p->setOpacity(theme::highContrast() ? .6 : t().dark ? .45 : .5);
+        QStyledItemDelegate::paint(p, o, i);
+        if (count.toInt()) {
+            p->setFont(theme::font(theme::Type::Caption));
+            p->setPen(t().accentText);
+            p->drawText(o.rect.adjusted(0, 0, -12, 0), Qt::AlignRight | Qt::AlignVCenter, QString::number(count.toInt()));
+        }
+        p->restore();
+    }
+
+protected:
+    // a long name gives way to the number (Confidentialité et sécurité)
+    void initStyleOption(QStyleOptionViewItem* o, const QModelIndex& i) const override {
+        QStyledItemDelegate::initStyleOption(o, i);
+        const int count = i.data(Qt::UserRole + 1).toInt();
+        if (!count) return;
+        const int number = QFontMetrics(theme::font(theme::Type::Caption)).horizontalAdvance(QString::number(count));
+        const int room = o->rect.width() - o->decorationSize.width() - 30 - number - 12 - theme::S2;
+        o->text = o->fontMetrics.elidedText(o->text, Qt::ElideRight, qMax(24, room));
+    }
 };
 
 }  // namespace
@@ -207,8 +262,15 @@ SettingsPage::SettingsPage(History* history, Host* host, QWidget* parent) : QWid
     side->setFixedWidth(220);
     auto* sv = new QVBoxLayout(side);
     sv->setContentsMargins(theme::S2, theme::S3, theme::S2, theme::S3);
-    nav_ = new QListWidget;
+    sv->setSpacing(theme::S2);
+    field_ = new SearchField(tx("Find a setting"));
+    field_->setObjectName("findSetting");
+    field_->setAccessibleName(tx("Find a setting"));
+    field_->installEventFilter(this);
+    sv->addWidget(field_);
+    nav_ = new NavList;
     nav_->setObjectName("navList");
+    nav_->setItemDelegate(new NavRows(nav_));
     nav_->setFrameShape(QFrame::NoFrame);
     nav_->setIconSize(QSize(16, 16));
     nav_->setAccessibleName(tx("Settings pages"));
@@ -220,21 +282,47 @@ SettingsPage::SettingsPage(History* history, Host* host, QWidget* parent) : QWid
                                                   {"cloud", tx("Backups")},
                                                   {"palette", tx("Appearance")},
                                                   {"info", tx("About")}};
-    for (const auto& [icon, name] : pages) nav_->addItem(new QListWidgetItem(theme::icon(icon), name));
+    for (const auto& [icon, name] : pages) {
+        auto* it = new QListWidgetItem(theme::icon(icon), name);
+        it->setData(Qt::UserRole, icon);
+        nav_->addItem(it);
+    }
     sv->addWidget(nav_);
     h->addWidget(side);
 
     stack_ = new QStackedWidget;
-    stack_->addWidget(scroll(general()));
-    stack_->addWidget(scroll(keysPage()));
-    stack_->addWidget(scroll(kept()));
-    stack_->addWidget(scroll(privacy()));
-    stack_->addWidget(scroll(backups()));
-    stack_->addWidget(scroll(appearance()));
-    stack_->addWidget(scroll(about()));
+    g_made = [this](QWidget* row, QVBoxLayout* home, const QString& group, const QString& title, const QString& text, QLabel* titleLabel,
+                    QLabel* textLabel) { addSetting(row, home, group, title, text, titleLabel, textLabel); };
+    const QList<QWidget* (SettingsPage::*)()> makers = {&SettingsPage::general, &SettingsPage::keysPage, &SettingsPage::kept, &SettingsPage::privacy,
+                                                       &SettingsPage::backups, &SettingsPage::appearance, &SettingsPage::about};
+    for (int i = 0; i < makers.size(); ++i) {
+        building_ = i;
+        stack_->addWidget(scroll((this->*makers[i])()));
+    }
+    g_made = nullptr;
+    results_ = new QScrollArea;
+    results_->setObjectName("foundSettings");
+    results_->setWidgetResizable(true);
+    results_->setFrameShape(QFrame::NoFrame);
+    results_->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    stack_->addWidget(results_);
+    say_ = new QTimer(this);
+    say_->setSingleShot(true);
+    say_->setInterval(600);
+    connect(say_, &QTimer::timeout, this, [this] { access::announce(said_, field_); });
+    connect(field_, &QLineEdit::textChanged, this, &SettingsPage::find);
     h->addWidget(stack_, 1);
     connect(nav_, &QListWidget::currentRowChanged, this, [this](int row) {
-        if (row < 0 || row == stack_->currentIndex()) return;
+        if (row < 0) return;
+        if (searching_) {  // to that page, and the first setting found there
+            for (int i : std::as_const(shown_))
+                if (findable_[i].page == row) {
+                    QWidget* hit = findable_[i].target ? findable_[i].target.data() : findable_[i].row.data();
+                    if (hit) return go(hit, row);
+                }
+            endSearch(false);
+        }
+        if (row == stack_->currentIndex()) return;
         if (isVisible()) motion::switchTo(stack_, stack_->widget(row), motion::Way::Up);
         else stack_->setCurrentIndex(row);
     });
@@ -245,7 +333,7 @@ SettingsPage::SettingsPage(History* history, Host* host, QWidget* parent) : QWid
         if (chosen.size() == 1 && nav_->row(chosen.first()) != nav_->currentRow()) nav_->setCurrentRow(nav_->row(chosen.first()));
     });
     nav_->setCurrentRow(0);
-    setFocusProxy(nav_);
+    setFocusProxy(field_);
     refresh();
 }
 
@@ -259,6 +347,7 @@ QWidget* SettingsPage::scroll(QWidget* page) {
 }
 
 void SettingsPage::showPage(int page) {
+    endSearch(false);
     nav_->setCurrentRow(qBound(0, page, nav_->count() - 1));
     if (stack_->currentIndex() != nav_->currentRow()) stack_->setCurrentIndex(nav_->currentRow());
     refresh();
@@ -268,6 +357,10 @@ int SettingsPage::page() const { return nav_->currentRow(); }
 
 void SettingsPage::keyPressEvent(QKeyEvent* e) {
     if (e->key() == Qt::Key_Escape) {
+        if (endFinding()) {
+            field_->setFocus(Qt::OtherFocusReason);
+            return;
+        }
         emit back();
         return;
     }
@@ -277,6 +370,18 @@ void SettingsPage::keyPressEvent(QKeyEvent* e) {
 void SettingsPage::saveAndApply() {
     settings().save();
     emit changed();
+    if (searching_) mark();  // the theme may have changed: the marks in its colours
+}
+
+void SettingsPage::showEvent(QShowEvent* e) {
+    QWidget::showEvent(e);
+    refreshDesktop();
+}
+
+void SettingsPage::refreshDesktop() {
+    if (!desktop_) return;
+    const QSignalBlocker b(desktop_);
+    desktop_->setChecked(winsys::hasDesktopIcon());
 }
 
 // ---------------------------------------------------------------- general
@@ -296,6 +401,16 @@ QWidget* SettingsPage::general() {
             saveAndApply();
         });
         b.row(tx("Start with Windows"), tx("Keepsake starts quietly when you sign in, so nothing you copy is missed."), start);
+
+        desktop_ = new ToggleSwitch;
+        connect(desktop_, &ToggleSwitch::toggled, this, [this](bool on) {
+            if (!winsys::setDesktopIcon(on))
+                emit message(on ? tx("The icon couldn't be put on the desktop.")
+                                : tx("This icon is on the desktop of everyone who uses this PC. Only an administrator can take it away."),
+                             "error");
+            refreshDesktop();
+        });
+        b.row(tx("Icon on the desktop"), tx("Keepsake's icon on your desktop, to open it with a double-click."), desktop_);
     }
 
     auto* keys = new QPushButton(tx("Change keys…"));
@@ -393,7 +508,8 @@ QWidget* SettingsPage::keysPage() {
         });
         b.row(tx("Open with Win+V"), QStringLiteral(" "), winV_, &winVText_);
     }
-    b.heading(tx("Pinned items"));
+    addDoor(Keys, b.heading(tx("Pinned items")), tx("Keys for pinned items"),
+            tx("A pinned item can have a key of its own, which pastes it in any app."));
     pinKeysBox_ = new QWidget;
     auto* pv = new QVBoxLayout(pinKeysBox_);
     pv->setContentsMargins(0, 0, 0, 0);
@@ -510,6 +626,7 @@ void SettingsPage::resetAllKeys() {
 }
 
 void SettingsPage::refreshKeys() {
+    field_->setToolTip(theme::tip(tx("Find a setting"), keymap::text(QStringLiteral("search"))));
     bool any = false;
     for (auto it = keyFields_.cbegin(); it != keyFields_.cend(); ++it) {
         it.value()->setKeys(keymap::of(it.key()));
@@ -625,7 +742,8 @@ QWidget* SettingsPage::kept() {
     });
     b.row(tx("Longest text"), tx("Longer copies aren't kept. 1 MB is about 500 pages."), text);
 
-    b.heading(tx("Rules"));
+    addDoor(Kept, b.heading(tx("Rules")), tx("Rules"),
+            tx("Tag, hide or pin what you copy from an app or a site, or leave out what matches a pattern."));
     rulesBox_ = new QWidget;
     auto* rv = new QVBoxLayout(rulesBox_);
     rv->setContentsMargins(0, 0, 0, 0);

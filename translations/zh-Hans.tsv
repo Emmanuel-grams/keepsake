@@ -1041,3 +1041,80 @@ Clear the search	清除搜索
 Licence	许可证
 Keepsake's licence	Keepsake 的许可证
 Keepsake is free software: you may use, change and share it under the GNU General Public License v3.0. It comes without any warranty.	Keepsake 是自由软件：你可以依据 GNU General Public License v3.0 使用、修改和分享它。它不附带任何担保。
+Find a setting	查找设置
+Icon on the desktop	桌面图标
+Keepsake's icon on your desktop, to open it with a double-click.	在桌面上放置 Keepsake 的图标，双击即可打开。
+The icon couldn't be put on the desktop.	无法将图标放到桌面上。
+This icon is on the desktop of everyone who uses this PC. Only an administrator can take it away.	此图标位于这台电脑所有用户的桌面上。只有管理员才能将其移除。
+A pinned item can have a key of its own, which pastes it in any app.	已固定的项目可以有自己的快捷键，在任何应用中按下即可粘贴。
+Tag, hide or pin what you copy from an app or a site, or leave out what matches a pattern.	为从某个应用或网站复制的内容添加标签、隐藏或固定，或排除与某个模式匹配的内容。
+%1 settings found	找到 %1 项设置
+1 setting found	找到 1 项设置
+No setting found	未找到设置
+Nothing fits exactly. These come close.	没有完全匹配的结果。以下是相近的设置。
+Show it on its page	在其所在页面中显示
+Try another word, or a shorter one.	试试换个词，或用更短的词。
+1Password, Bitwarden, KeePass, LastPass, secrets	1Password, Bitwarden, KeePass, LastPass, 机密, 密码管理器
+age, days, expire, delete old, automatic	时间, 天, 过期, 删除旧项目, 自动
+always on top, pin window, float	始终置顶, 置顶, 固定窗口
+animations, reduce motion, effects	动画, 减少动态效果, 效果
+auto paste, automatic paste, Enter	自动粘贴, 回车
+autostart, startup, boot, sign in, launch	开机启动, 自动启动, 登录, 启动
+backup encryption	备份加密
+backup location, OneDrive, USB drive	备份位置, OneDrive, U 盘
+backup schedule, daily, weekly	备份计划, 每天, 每周
+backup, OneDrive, USB, copy, sync	备份, OneDrive, U 盘, 副本, 同步
+bug, error, diagnostics	错误, 崩溃, 诊断
+characters, size, limit	字符, 大小, 限制
+credits, Qt, third party, licences, open source	致谢, Qt, 第三方, 许可证, 开源
+dark mode, light mode, night, colours, look	深色模式, 浅色模式, 夜间, 颜色, 外观
+data folder, location, files, path	数据文件夹, 位置, 文件, 路径
+defaults, shortcuts, hotkeys	默认, 快捷方式, 快捷键
+delete all, wipe, empty, remove everything	全部删除, 清除, 清空
+desktop shortcut, desktop icon, shortcut, link	桌面快捷方式, 桌面图标, 快捷方式
+face, fingerprint, PIN, biometrics	面部, 指纹, PIN, 生物识别
+file association, file type, double-click, import	文件关联, 文件类型, 双击, 导入
+focus ring, outline, keyboard navigation, accessibility	焦点框, 轮廓, 键盘导航, 辅助功能
+global hotkey, number menu, popup	全局快捷键, 数字菜单, 弹出窗口
+global hotkey, shortcut	全局快捷键, 快捷键
+highlight, orange, colours	强调色, 橙色, 颜色
+ignore, exclude, apps	忽略, 排除, 应用
+image size, screenshot, megabytes, limit	图片大小, 截图, 兆字节, 限制
+images, screenshots, photos, PNG	图像, 截图, 照片, PNG
+import backup, recover, bring back	导入备份, 恢复, 找回
+incognito, InPrivate, private browsing	无痕, InPrivate, 隐私浏览
+license, licence, GPL, open source, free software, warranty	许可证, GPL, 开源, 自由软件, 担保
+limit, number of items, how many, size	限制, 项目数, 多少, 大小
+lock, encryption, PIN, protect	锁定, 加密, PIN, 保护
+new version, upgrade, check for updates	新版本, 升级, 检查更新
+notification, popup, confirmation, toast	通知, 弹出窗口, 确认
+notifications, duration, timeout	通知, 时长, 超时
+OCR, screenshot, capture, text recognition, global hotkey	OCR, 截图, 捕获, 文字识别, 全局快捷键
+OCR, text recognition, screen text	OCR, 文字识别, 屏幕文字
+OCR, text recognition, screenshots, search	OCR, 文字识别, 截图, 搜索
+old backups, how many	旧备份, 多少
+paths, documents, copied files	路径, 文档, 复制的文件
+pinned, hotkey, shortcut, paste	已固定, 快捷键, 粘贴
+privacy, meeting, Teams, Zoom, capture	隐私, 会议, Teams, Zoom, 捕获
+queue, one after another, sequence	队列, 依次, 顺序
+release notes, changelog, new features	发行说明, 更新日志, 新功能
+report a problem, bug, feedback, support, help	报告问题, 错误, 反馈, 支持, 帮助
+rich text, HTML, RTF, fonts, colours	富文本, HTML, RTF, 字体, 颜色
+secure delete, shred, wipe	安全删除, 粉碎, 擦除
+sensitive, secrets, credit card, API key, hide	敏感, 机密, 信用卡, API 密钥, 隐藏
+sensitive, secrets, expire	敏感, 机密, 过期
+sensitive, secrets, password	敏感, 机密, 密码
+shortcuts, hotkeys, key bindings	快捷方式, 快捷键, 按键绑定
+tag, hide, pin, automatic, filter, pattern, regex	标签, 隐藏, 固定, 自动, 筛选, 模式, 正则表达式
+timeout, auto lock, idle	超时, 自动锁定, 空闲
+tracking, utm, URL, privacy	跟踪, utm, URL, 隐私
+translation, Spanish, French, German, Japanese, Chinese, Portuguese	翻译, 西班牙语, 法语, 德语, 日语, 中文, 葡萄牙语
+tray, notification area, system tray, background, minimise, quit	托盘, 通知区域, 系统托盘, 后台, 最小化, 退出
+unformatted, formatting, rich text, Word, Outlook	无格式, 格式, 富文本, Word, Outlook
+updates, check for updates, upgrade, automatic	更新, 检查更新, 升级, 自动
+visibility, low vision, accessibility	可见性, 低视力, 辅助功能
+Win+L, sleep, screen saver	Win+L, 睡眠, 屏幕保护程序
+Windows clipboard history, replace, take over	Windows 剪贴板历史记录, 替换, 接管
+wipe, exit, close, temporary	清除, 退出, 关闭, 临时
+wipe, guesses, self-destruct	清除, 猜测, 自毁
+wipe, reset, delete all, factory reset	清除, 重置, 全部删除, 恢复出厂设置

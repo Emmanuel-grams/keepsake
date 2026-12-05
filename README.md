@@ -66,6 +66,9 @@ with buttons to try some of it there and then.
 - **Looks right everywhere:** Dark, Graphite, Midnight, Light and high contrast, seven accent colours, and any
   display scale.
 - **Speaks your language:** English, Español, Deutsch, Français, Português (Brasil), 日本語 and 简体中文.
+- **Settings you can search:** type in **Find a setting** (Ctrl+F in Settings) and every setting that fits shows on one
+  page, ready to change. It knows other words for them too: "dark mode" finds Theme, "autostart" finds Start with Windows.
+- **An icon on the desktop**, if you want one: Settings › General › Icon on the desktop puts it there or takes it away.
 
 | | |
 |---|---|

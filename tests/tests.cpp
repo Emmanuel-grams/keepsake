@@ -25,6 +25,10 @@
 #include <QTextDocument>
 #include <QToolButton>
 #include <QToolTip>
+#include <QComboBox>
+#include <QListWidget>
+#include <QScrollArea>
+#include <QLineEdit>
 #include <QVBoxLayout>
 
 #include "crypto.h"
@@ -2758,9 +2762,9 @@ private slots:
         SettingsPage page(&h, &host);
         auto* nav = page.findChild<QListWidget*>("navList");
         QVERIFY(nav);
-        QStackedWidget* stack = nullptr;  // the pages' own (one of them has another inside)
+        QStackedWidget* stack = nullptr;  // the pages' own, and the settings found (one of them has another inside)
         for (QStackedWidget* s : page.findChildren<QStackedWidget*>())
-            if (s->count() == nav->count()) stack = s;
+            if (s->count() == nav->count() + 1) stack = s;
         QVERIFY(stack);
         nav->selectionModel()->select(nav->model()->index(SettingsPage::About, 0), QItemSelectionModel::ClearAndSelect);
         QCOMPARE(page.page(), int(SettingsPage::About));
@@ -2768,6 +2772,98 @@ private slots:
         nav->setCurrentRow(0);  // and the keys still work as they did
         QCOMPARE(stack->currentIndex(), 0);
         QCOMPARE(nav->selectedItems().size(), 1);
+    }
+
+    // Settings › Find a setting: the rows that fit, with their own controls, then back on their pages
+    void findSetting() {
+        History h(path("h-find.egvault"));
+        h.open();
+        QTRY_COMPARE(h.state(), History::State::Ready);
+        Host host;
+        SettingsPage page(&h, &host);
+        auto* field = page.findChild<QLineEdit*>("findSetting");
+        auto* nav = page.findChild<QListWidget*>("navList");
+        auto* results = page.findChild<QScrollArea*>("foundSettings");
+        QVERIFY(field && nav && results);
+        Segmented* theme = nullptr;
+        for (Segmented* c : page.findChildren<Segmented*>())
+            if (c->accessibleName() == "Theme") theme = c;
+        QVERIFY(theme);
+        QWidget* home = theme->parentWidget()->parentWidget();  // the row's card
+        nav->setCurrentRow(SettingsPage::Appearance);
+
+        field->setText("dark mode");  // a word people use for it
+        QVERIFY(page.searching());
+        QCOMPARE(page.found().value(0), QString("Theme"));
+        QVERIFY(results->isAncestorOf(theme));
+        QCOMPARE(nav->currentRow(), -1);
+        QVERIFY(nav->item(SettingsPage::Appearance)->data(Qt::UserRole + 1).toInt() >= 1);
+        QCOMPARE(nav->item(SettingsPage::Backups)->data(Qt::UserRole + 1).toInt(), 0);
+        field->setText("pasword");  // a letter missing
+        QVERIFY(page.found().contains("Password"));
+        field->setText("ctrl+l");  // its keys
+        QCOMPARE(page.found().value(0), QString("Lock"));
+        field->setText("lock");
+        QVERIFY(page.found().contains("Lock when Windows locks"));
+        QVERIFY(page.found().contains("Lock"));
+        field->setText("rules");  // a part of a page, with a way there
+        QCOMPARE(page.found().value(0), QString("Rules"));
+        field->setText("qwertyuiop");
+        QVERIFY(page.searching());
+        QVERIFY(page.found().isEmpty());
+        if (!portable()) {
+            field->setText("desktop shortcut");
+            QCOMPARE(page.found().value(0), QString("Icon on the desktop"));
+        }
+        field->setText("password");  // what changes while it's shown stays changed afterwards
+        QLabel* changing = nullptr;
+        for (QLabel* l : results->findChildren<QLabel*>())
+            if (l->textFormat() == Qt::RichText && l->text().contains("<span")) changing = l;
+        QVERIFY(changing);
+        changing->setText("Changed meanwhile");
+        field->setText("passwords");
+        QCOMPARE(changing->text(), QString("Changed meanwhile"));  // no word of it fits now
+        field->setText("password");
+        QCOMPARE(changing->text(), QString("Changed meanwhile"));
+        field->setText("light");  // one of its choices
+        QCOMPARE(page.found().value(0), QString("Theme"));
+        QVERIFY(results->isAncestorOf(theme));
+
+        QVERIFY(page.endFinding());  // Esc: everything back where it was
+        QVERIFY(!page.searching());
+        QVERIFY(field->text().isEmpty());
+        QCOMPARE(nav->currentRow(), int(SettingsPage::Appearance));
+        QCOMPARE(theme->parentWidget()->parentWidget(), home);
+        QVERIFY(!page.endFinding());
+        QCOMPARE(changing->text(), QString("Changed meanwhile"));
+        QVERIFY(nav->item(SettingsPage::Backups)->data(Qt::UserRole + 1).isNull());
+
+        field->setText("backup");  // a page chosen while looking: the search ends there
+        QVERIFY(page.searching());
+        nav->setCurrentRow(SettingsPage::Backups);
+        QVERIFY(!page.searching());
+        QCOMPARE(page.page(), int(SettingsPage::Backups));
+        QCOMPARE(theme->parentWidget()->parentWidget(), home);
+    }
+
+    // Settings › General › Icon on the desktop: a shortcut as the installer makes it, and only ours is taken away
+    void desktopIcon() {
+        const QString dir = path("desktop");
+        QVERIFY(QDir().mkpath(dir));
+        const QString link = dir + "/Keepsake.lnk";
+        QVERIFY(!winsys::hasDesktopIcon(dir));
+        QVERIFY(winsys::setDesktopIcon(true, dir));
+        QVERIFY(QFileInfo(link).isShortcut());
+        QCOMPARE(QFileInfo(link).symLinkTarget(), QCoreApplication::applicationFilePath());
+        QVERIFY(winsys::hasDesktopIcon(dir));
+        QVERIFY(winsys::setDesktopIcon(true, dir));  // there already
+        QVERIFY(winsys::setDesktopIcon(false, dir));
+        QVERIFY(!QFileInfo(link).isShortcut());
+        QVERIFY(!winsys::hasDesktopIcon(dir));
+        QVERIFY(QFile::link("C:/Windows/notepad.exe", link));  // someone else's, by that name
+        QVERIFY(!winsys::hasDesktopIcon(dir));
+        QVERIFY(winsys::setDesktopIcon(false, dir));
+        QVERIFY(QFileInfo(link).isShortcut());
     }
 };
 

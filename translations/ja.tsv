@@ -1041,3 +1041,80 @@ Clear the search	検索をクリア
 Licence	ライセンス
 Keepsake's licence	Keepsake のライセンス
 Keepsake is free software: you may use, change and share it under the GNU General Public License v3.0. It comes without any warranty.	Keepsake はフリー ソフトウェアです。GNU General Public License v3.0 の下で、使用、変更、共有できます。保証は一切ありません。
+Find a setting	設定を検索
+Icon on the desktop	デスクトップのアイコン
+Keepsake's icon on your desktop, to open it with a double-click.	デスクトップに Keepsake のアイコンを置き、ダブルクリックで開けるようにします。
+The icon couldn't be put on the desktop.	デスクトップにアイコンを置けませんでした。
+This icon is on the desktop of everyone who uses this PC. Only an administrator can take it away.	このアイコンは、この PC を使うすべての人のデスクトップにあります。削除できるのは管理者だけです。
+A pinned item can have a key of its own, which pastes it in any app.	ピン留めした項目には専用のキーを割り当てられ、どのアプリでもそのキーで貼り付けられます。
+Tag, hide or pin what you copy from an app or a site, or leave out what matches a pattern.	アプリやサイトからコピーしたものにタグを付けたり、隠したり、ピン留めしたりできます。パターンに一致するものを除外することもできます。
+%1 settings found	%1 件の設定が見つかりました
+1 setting found	1 件の設定が見つかりました
+No setting found	設定が見つかりませんでした
+Nothing fits exactly. These come close.	完全に一致するものはありません。近いものを表示しています。
+Show it on its page	そのページで表示
+Try another word, or a shorter one.	別の言葉か、もっと短い言葉で試してください。
+1Password, Bitwarden, KeePass, LastPass, secrets	1Password, Bitwarden, KeePass, LastPass, 秘密, パスワード マネージャー
+age, days, expire, delete old, automatic	経過日数, 日, 期限, 古いものを削除, 自動
+always on top, pin window, float	常に手前, 最前面, ウィンドウを固定
+animations, reduce motion, effects	アニメーション, 動きを減らす, 効果
+auto paste, automatic paste, Enter	自動貼り付け, Enter
+autostart, startup, boot, sign in, launch	自動起動, スタートアップ, サインイン, 起動
+backup encryption	バックアップの暗号化
+backup location, OneDrive, USB drive	バックアップの場所, OneDrive, USB ドライブ
+backup schedule, daily, weekly	バックアップの間隔, 毎日, 毎週
+backup, OneDrive, USB, copy, sync	バックアップ, OneDrive, USB, コピー, 同期
+bug, error, diagnostics	バグ, エラー, クラッシュ, 診断
+characters, size, limit	文字数, サイズ, 上限
+credits, Qt, third party, licences, open source	クレジット, Qt, サードパーティ, ライセンス, オープンソース
+dark mode, light mode, night, colours, look	ダーク モード, ライト モード, 夜, 色, 外観
+data folder, location, files, path	データ フォルダー, 場所, ファイル, パス
+defaults, shortcuts, hotkeys	既定, ショートカット, ホットキー
+delete all, wipe, empty, remove everything	すべて削除, 消去, 空にする
+desktop shortcut, desktop icon, shortcut, link	デスクトップ ショートカット, デスクトップ アイコン, ショートカット
+face, fingerprint, PIN, biometrics	顔, 指紋, PIN, 生体認証
+file association, file type, double-click, import	ファイルの関連付け, ファイルの種類, ダブルクリック, インポート
+focus ring, outline, keyboard navigation, accessibility	フォーカス枠, 輪郭, キーボード操作, アクセシビリティ
+global hotkey, number menu, popup	グローバル ホットキー, 番号メニュー, ポップアップ
+global hotkey, shortcut	グローバル ホットキー, ショートカット
+highlight, orange, colours	強調色, オレンジ, 色
+ignore, exclude, apps	無視, 除外, アプリ
+image size, screenshot, megabytes, limit	画像サイズ, スクリーンショット, メガバイト, 上限
+images, screenshots, photos, PNG	画像, スクリーンショット, 写真, PNG
+import backup, recover, bring back	バックアップをインポート, 復元, 取り戻す
+incognito, InPrivate, private browsing	シークレット, InPrivate, プライベート ブラウズ
+license, licence, GPL, open source, free software, warranty	ライセンス, GPL, オープンソース, フリー ソフトウェア, 保証
+limit, number of items, how many, size	上限, 項目数, いくつ, サイズ
+lock, encryption, PIN, protect	ロック, 暗号化, PIN, 保護
+new version, upgrade, check for updates	新しいバージョン, アップグレード, 更新の確認
+notification, popup, confirmation, toast	通知, ポップアップ, 確認
+notifications, duration, timeout	通知, 表示時間, タイムアウト
+OCR, screenshot, capture, text recognition, global hotkey	OCR, スクリーンショット, キャプチャ, 文字認識, グローバル ホットキー
+OCR, text recognition, screen text	OCR, 文字認識, 画面の文字
+OCR, text recognition, screenshots, search	OCR, 文字認識, スクリーンショット, 検索
+old backups, how many	古いバックアップ, いくつ
+paths, documents, copied files	パス, ドキュメント, コピーしたファイル
+pinned, hotkey, shortcut, paste	ピン留め, ホットキー, ショートカット, 貼り付け
+privacy, meeting, Teams, Zoom, capture	プライバシー, 会議, Teams, Zoom, キャプチャ
+queue, one after another, sequence	キュー, 順番に, 連続
+release notes, changelog, new features	リリース ノート, 変更履歴, 新機能
+report a problem, bug, feedback, support, help	問題を報告, バグ, フィードバック, サポート, ヘルプ
+rich text, HTML, RTF, fonts, colours	リッチ テキスト, HTML, RTF, フォント, 色
+secure delete, shred, wipe	完全削除, シュレッダー, 消去
+sensitive, secrets, credit card, API key, hide	機密, 秘密, クレジット カード, API キー, 隠す
+sensitive, secrets, expire	機密, 秘密, 期限
+sensitive, secrets, password	機密, 秘密, パスワード
+shortcuts, hotkeys, key bindings	ショートカット, ホットキー, キー割り当て
+tag, hide, pin, automatic, filter, pattern, regex	タグ, 隠す, ピン留め, 自動, フィルター, パターン, 正規表現
+timeout, auto lock, idle	タイムアウト, 自動ロック, 放置
+tracking, utm, URL, privacy	トラッキング, utm, URL, プライバシー
+translation, Spanish, French, German, Japanese, Chinese, Portuguese	翻訳, スペイン語, フランス語, ドイツ語, 日本語, 中国語, ポルトガル語
+tray, notification area, system tray, background, minimise, quit	通知領域, システム トレイ, バックグラウンド, 最小化, 終了
+unformatted, formatting, rich text, Word, Outlook	書式なし, 書式, リッチ テキスト, Word, Outlook
+updates, check for updates, upgrade, automatic	更新, 更新の確認, アップグレード, 自動
+visibility, low vision, accessibility	見やすさ, ロービジョン, アクセシビリティ
+Win+L, sleep, screen saver	Win+L, スリープ, スクリーン セーバー
+Windows clipboard history, replace, take over	Windows のクリップボードの履歴, 置き換え, 乗っ取り
+wipe, exit, close, temporary	消去, 終了, 閉じる, 一時的
+wipe, guesses, self-destruct	消去, 推測, 自己消去
+wipe, reset, delete all, factory reset	消去, リセット, すべて削除, 初期化

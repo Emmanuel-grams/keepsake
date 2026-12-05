@@ -28,6 +28,8 @@
 #include <sddl.h>
 #include <shellapi.h>
 #include <shlobj.h>
+#include <shobjidl.h>
+#include <propsys.h>
 #include <wtsapi32.h>
 
 #ifndef WDA_EXCLUDEFROMCAPTURE
@@ -354,6 +356,112 @@ void setStartWithWindows(bool on) {
     QSettings s = runKey();
     if (on) s.setValue("Keepsake", command("--hidden"));
     else s.remove("Keepsake");
+}
+
+// ---------------------------------------------------------------- the icon on the desktop
+namespace {
+// FOLDERID_Desktop and FOLDERID_PublicDesktop (written out: libuuid, which has them, has IID_IAccessible as well, and so has
+// oleacc)
+const KNOWNFOLDERID desktopFolder = {0xB4BFCC3A, 0xDB2C, 0x424C, {0xB0, 0x29, 0x7F, 0xE9, 0x9A, 0x87, 0xC6, 0x41}};
+const KNOWNFOLDERID publicDesktopFolder = {0xC4AA340D, 0xF20F, 0x4863, {0xAF, 0xEF, 0xF8, 0x7E, 0xF2, 0xE6, 0xBA, 0x25}};
+
+QString knownFolder(REFKNOWNFOLDERID id) {
+    PWSTR p = nullptr;
+    QString r;
+    if (SUCCEEDED(SHGetKnownFolderPath(id, KF_FLAG_DEFAULT, nullptr, &p)) && p) r = QDir::fromNativeSeparators(QString::fromWCharArray(p));
+    CoTaskMemFree(p);
+    return r;
+}
+
+// the desktops a shortcut to Keepsake may be on: this account's (where Keepsake puts it), and everyone's (where an
+// installer for everyone on the PC puts it)
+QStringList desktopLinks(const QString& folder) {
+    if (!folder.isEmpty()) return {folder + QStringLiteral("/Keepsake.lnk")};
+    QStringList r;
+    for (const QString& d : {knownFolder(desktopFolder), knownFolder(publicDesktopFolder)})
+        if (!d.isEmpty()) r << d + QStringLiteral("/Keepsake.lnk");
+    return r;
+}
+
+bool fileThere(const QString& path) { return GetFileAttributesW(reinterpret_cast<LPCWSTR>(QDir::toNativeSeparators(path).utf16())) != INVALID_FILE_ATTRIBUTES; }
+
+// a shortcut called Keepsake that opens a program called as this one is: ours, wherever that copy of Keepsake is
+bool ours(const QString& link) {
+    if (!fileThere(link)) return false;
+    const QString to = QFileInfo(link).symLinkTarget();
+    return to.section(u'/', -1).compare(QCoreApplication::applicationFilePath().section(u'/', -1), Qt::CaseInsensitive) == 0;
+}
+
+// as the installer makes it (installer\Keepsake.iss): with Keepsake's AppUserModelID, so Windows groups the window,
+// pins and notifications with it
+// (the GUIDs written out, as above)
+const GUID shellLink = {0x00021401, 0x0000, 0x0000, {0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x46}};
+const GUID shellLinkW = {0x000214F9, 0x0000, 0x0000, {0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x46}};
+const GUID propertyStore = {0x886D8EEB, 0x8CF2, 0x4446, {0x8D, 0x02, 0xCD, 0xBA, 0x1D, 0xBD, 0xCF, 0x99}};
+const GUID persistFile = {0x0000010B, 0x0000, 0x0000, {0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x46}};
+
+bool makeLink(const QString& path) {
+    const HRESULT co = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE);
+    bool ok = false;
+    IShellLinkW* link = nullptr;
+    if (SUCCEEDED(CoCreateInstance(shellLink, nullptr, CLSCTX_INPROC_SERVER, shellLinkW, reinterpret_cast<void**>(&link))) && link) {
+        const QString exe = QDir::toNativeSeparators(QCoreApplication::applicationFilePath());
+        const QString dir = QDir::toNativeSeparators(QCoreApplication::applicationDirPath());
+        link->SetPath(reinterpret_cast<LPCWSTR>(exe.utf16()));
+        link->SetWorkingDirectory(reinterpret_cast<LPCWSTR>(dir.utf16()));
+        link->SetIconLocation(reinterpret_cast<LPCWSTR>(exe.utf16()), 0);
+        link->SetDescription(L"Everything you copy, encrypted, on this PC");
+        IPropertyStore* props = nullptr;
+        if (SUCCEEDED(link->QueryInterface(propertyStore, reinterpret_cast<void**>(&props))) && props) {
+            // PKEY_AppUserModel_ID
+            const PROPERTYKEY appId = {{0x9F4C2855, 0x9F79, 0x4B39, {0xA8, 0xD0, 0xE1, 0xD4, 0x2D, 0xE1, 0xD5, 0xF3}}, 5};
+            PROPVARIANT v;
+            PropVariantInit(&v);
+            v.vt = VT_LPWSTR;
+            v.pwszVal = const_cast<LPWSTR>(L"EG.Keepsake");  // not to be freed: PropVariantClear isn't called
+            ok = SUCCEEDED(props->SetValue(appId, v)) && SUCCEEDED(props->Commit());
+            props->Release();
+        }
+        IPersistFile* file = nullptr;
+        if (ok && SUCCEEDED(link->QueryInterface(persistFile, reinterpret_cast<void**>(&file))) && file) {
+            const QString to = QDir::toNativeSeparators(path);
+            ok = SUCCEEDED(file->Save(reinterpret_cast<LPCWSTR>(to.utf16()), TRUE));
+            file->Release();
+        } else {
+            ok = false;
+        }
+        link->Release();
+    }
+    if (SUCCEEDED(co)) CoUninitialize();
+    return ok;
+}
+}  // namespace
+
+bool hasDesktopIcon(const QString& folder) {
+    for (const QString& l : desktopLinks(folder))
+        if (ours(l)) return true;
+    return false;
+}
+
+bool setDesktopIcon(bool on, const QString& folder) {
+    const QStringList links = desktopLinks(folder);
+    if (links.isEmpty()) return false;
+    if (on) {
+        for (const QString& l : links)
+            if (ours(l)) return true;  // there is one already: everyone's, perhaps
+        if (!makeLink(links.first())) return false;
+        SHChangeNotify(SHCNE_CREATE, SHCNF_PATHW, reinterpret_cast<LPCWSTR>(QDir::toNativeSeparators(links.first()).utf16()), nullptr);
+        return true;
+    }
+    bool gone = true;
+    for (const QString& l : links) {
+        if (!ours(l)) continue;
+        const QString n = QDir::toNativeSeparators(l);
+        // everyone's desktop: only an administrator may take things from it
+        if (DeleteFileW(reinterpret_cast<LPCWSTR>(n.utf16()))) SHChangeNotify(SHCNE_DELETE, SHCNF_PATHW, reinterpret_cast<LPCWSTR>(n.utf16()), nullptr);
+        else gone = false;
+    }
+    return gone;
 }
 
 void associate(bool on) {

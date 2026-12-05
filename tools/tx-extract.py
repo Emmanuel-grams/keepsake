@@ -87,6 +87,8 @@ TABLES = {
     'textops.cpp': (lambda e: len(e) == 4 and e[0][0] == ('I', 'Change'), [1]),
     'theme.cpp': (lambda e: len(e) in (2, 3) and e[0][0][0] == 'S' and e[0][0][1].islower(), [1]),
     'sensitive.cpp': (lambda e: len(e) == 2 and e[0][0] == ('I', 'rx'), [1]),
+    # other words people use for a setting, found as well
+    'settingssearch.cpp': (lambda e: len(e) == 2 and len(e[0]) == 1 and e[0][0][0] == 'S' and len(e[1]) == 1 and e[1][0][0] == 'S', [1]),
 }
 for name, (fits, at) in TABLES.items():
     toks = lex(open(os.path.join(SRC, name), encoding='utf-8').read())

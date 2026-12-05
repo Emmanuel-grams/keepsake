@@ -129,7 +129,7 @@ set(UI
   src/rowdelegate.cpp src/rowdelegate.h
   src/detailpanel.cpp src/detailpanel.h
   src/dialogs.cpp src/dialogs.h
-  src/settingsdialog.cpp src/settingsdialog.h
+  src/settingsdialog.cpp src/settingsdialog.h src/settingsfind.cpp src/settingssearch.cpp src/settingssearch.h
   src/screentext.cpp src/screentext.h
   src/quicklist.cpp src/quicklist.h
   src/welcome.cpp src/welcome.h

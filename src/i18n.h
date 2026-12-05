@@ -18,5 +18,6 @@ const QVector<Language>& languages();  // English first
 void setFolder(const QString& dir);    // where other people's translations may be: <id>.tsv
 void set(const QString& id);           // "" follows Windows
 QString current();
+QString english(const QString& shown);  // the English of what tx() gave; the same if it has none
 QLocale locale();  // for dates and names of days
 }  // namespace i18n

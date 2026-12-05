@@ -1041,3 +1041,80 @@ Clear the search	Borrar la búsqueda
 Licence	Licencia
 Keepsake's licence	Licencia de Keepsake
 Keepsake is free software: you may use, change and share it under the GNU General Public License v3.0. It comes without any warranty.	Keepsake es software libre: puedes usarlo, modificarlo y compartirlo bajo la GNU General Public License v3.0. Se ofrece sin ninguna garantía.
+Find a setting	Buscar un ajuste
+Icon on the desktop	Icono en el escritorio
+Keepsake's icon on your desktop, to open it with a double-click.	El icono de Keepsake en tu escritorio, para abrirlo con un doble clic.
+The icon couldn't be put on the desktop.	No se pudo poner el icono en el escritorio.
+This icon is on the desktop of everyone who uses this PC. Only an administrator can take it away.	Este icono está en el escritorio de todas las personas que usan este PC. Solo un administrador puede quitarlo.
+A pinned item can have a key of its own, which pastes it in any app.	Un elemento fijado puede tener su propia tecla, que lo pega en cualquier app.
+Tag, hide or pin what you copy from an app or a site, or leave out what matches a pattern.	Etiqueta, oculta o fija lo que copias de una app o un sitio, o deja fuera lo que coincida con un patrón.
+%1 settings found	%1 ajustes encontrados
+1 setting found	1 ajuste encontrado
+No setting found	No se encontró ningún ajuste
+Nothing fits exactly. These come close.	Nada coincide exactamente. Estos se acercan.
+Show it on its page	Mostrarlo en su página
+Try another word, or a shorter one.	Prueba con otra palabra o con una más corta.
+1Password, Bitwarden, KeePass, LastPass, secrets	1Password, Bitwarden, KeePass, LastPass, secretos, gestor de contraseñas
+age, days, expire, delete old, automatic	antigüedad, días, caducar, borrar antiguos, automático
+always on top, pin window, float	siempre visible, siempre encima, fijar ventana
+animations, reduce motion, effects	animaciones, reducir movimiento, efectos
+auto paste, automatic paste, Enter	pegado automático, pegar automáticamente, Intro
+autostart, startup, boot, sign in, launch	inicio automático, arranque, iniciar sesión, abrir al iniciar
+backup encryption	cifrado de la copia de seguridad
+backup location, OneDrive, USB drive	ubicación de la copia, OneDrive, unidad USB
+backup schedule, daily, weekly	programación de copias, diario, semanal
+backup, OneDrive, USB, copy, sync	copia de seguridad, OneDrive, USB, copia, sincronizar
+bug, error, diagnostics	error, fallo, diagnóstico
+characters, size, limit	caracteres, tamaño, límite
+credits, Qt, third party, licences, open source	créditos, Qt, terceros, licencias, código abierto
+dark mode, light mode, night, colours, look	modo oscuro, modo claro, noche, colores, aspecto
+data folder, location, files, path	carpeta de datos, ubicación, archivos, ruta
+defaults, shortcuts, hotkeys	predeterminados, atajos, teclas de acceso rápido
+delete all, wipe, empty, remove everything	borrar todo, vaciar, eliminar todo
+desktop shortcut, desktop icon, shortcut, link	acceso directo, icono del escritorio, enlace
+face, fingerprint, PIN, biometrics	cara, huella digital, PIN, biometría
+file association, file type, double-click, import	asociación de archivos, tipo de archivo, doble clic, importar
+focus ring, outline, keyboard navigation, accessibility	indicador de foco, contorno, navegación con teclado, accesibilidad
+global hotkey, number menu, popup	tecla global, menú de números, ventana emergente
+global hotkey, shortcut	tecla global, atajo
+highlight, orange, colours	resaltado, naranja, colores
+ignore, exclude, apps	ignorar, excluir, apps
+image size, screenshot, megabytes, limit	tamaño de imagen, captura de pantalla, megabytes, límite
+images, screenshots, photos, PNG	imágenes, capturas de pantalla, fotos, PNG
+import backup, recover, bring back	importar copia de seguridad, recuperar, restaurar
+incognito, InPrivate, private browsing	incógnito, InPrivate, navegación privada
+license, licence, GPL, open source, free software, warranty	licencia, GPL, código abierto, software libre, garantía
+limit, number of items, how many, size	límite, número de elementos, cuántos, tamaño
+lock, encryption, PIN, protect	bloquear, cifrado, PIN, proteger
+new version, upgrade, check for updates	nueva versión, actualizar, buscar actualizaciones
+notification, popup, confirmation, toast	notificación, ventana emergente, confirmación
+notifications, duration, timeout	notificaciones, duración, tiempo
+OCR, screenshot, capture, text recognition, global hotkey	OCR, captura de pantalla, capturar, reconocimiento de texto, tecla global
+OCR, text recognition, screen text	OCR, reconocimiento de texto, texto de la pantalla
+OCR, text recognition, screenshots, search	OCR, reconocimiento de texto, capturas de pantalla, búsqueda
+old backups, how many	copias antiguas, cuántas
+paths, documents, copied files	rutas, documentos, archivos copiados
+pinned, hotkey, shortcut, paste	fijado, tecla, atajo, pegar
+privacy, meeting, Teams, Zoom, capture	privacidad, reunión, Teams, Zoom, captura
+queue, one after another, sequence	cola, uno tras otro, secuencia
+release notes, changelog, new features	notas de la versión, cambios, novedades
+report a problem, bug, feedback, support, help	informar de un problema, error, comentarios, soporte, ayuda
+rich text, HTML, RTF, fonts, colours	texto enriquecido, HTML, RTF, fuentes, colores
+secure delete, shred, wipe	borrado seguro, triturar, borrar
+sensitive, secrets, credit card, API key, hide	confidencial, secretos, tarjeta de crédito, clave de API, ocultar
+sensitive, secrets, expire	confidencial, secretos, caducar
+sensitive, secrets, password	confidencial, secretos, contraseña
+shortcuts, hotkeys, key bindings	atajos, teclas de acceso rápido, combinaciones de teclas
+tag, hide, pin, automatic, filter, pattern, regex	etiquetar, ocultar, fijar, automático, filtro, patrón, regex
+timeout, auto lock, idle	tiempo de espera, bloqueo automático, inactividad
+tracking, utm, URL, privacy	rastreo, utm, URL, privacidad
+translation, Spanish, French, German, Japanese, Chinese, Portuguese	traducción, español, francés, alemán, japonés, chino, portugués
+tray, notification area, system tray, background, minimise, quit	bandeja, área de notificación, bandeja del sistema, segundo plano, minimizar, salir
+unformatted, formatting, rich text, Word, Outlook	sin formato, formato, texto enriquecido, Word, Outlook
+updates, check for updates, upgrade, automatic	actualizaciones, buscar actualizaciones, actualizar, automático
+visibility, low vision, accessibility	visibilidad, baja visión, accesibilidad
+Win+L, sleep, screen saver	Win+L, suspender, protector de pantalla
+Windows clipboard history, replace, take over	historial del portapapeles de Windows, reemplazar, sustituir
+wipe, exit, close, temporary	borrar, salir, cerrar, temporal
+wipe, guesses, self-destruct	borrar, intentos, autodestrucción
+wipe, reset, delete all, factory reset	borrar, restablecer, borrar todo, restablecer de fábrica

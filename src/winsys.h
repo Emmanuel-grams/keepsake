@@ -47,6 +47,11 @@ void frame(QWidget* w, bool dark);  // Windows' frame and shadow in the theme's 
 bool startsWithWindows();
 void setStartWithWindows(bool on);
 void associate(bool on);            // .keepsake files open with Keepsake
+// Keepsake's icon on the desktop: on this account's desktop, or on everyone's (an installer for everyone puts it there).
+// false: it couldn't be made, or it's on everyone's desktop and only an administrator may take it away. folder: another
+// one, for the tests
+bool hasDesktopIcon(const QString& folder = {});
+bool setDesktopIcon(bool on, const QString& folder = {});
 QString keysText(const QKeySequence& k);  // "Win+Alt+V"
 // Win+V: Windows' own clipboard history gives it up (Explorer's DisabledHotkeys gets a V), or has it back. Explorer
 // reads that when it starts: after signing in again. false: the setting couldn't be changed

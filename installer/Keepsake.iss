@@ -66,9 +66,10 @@ ChangesEnvironment=yes
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
-; only the first time: after that, Settings decides
+; only the first time: after that, Settings decides (General > Icon on the desktop), and an update never brings back an
+; icon that was taken away
 Name: "startup"; Description: "Start Keepsake when I sign in to Windows, so nothing I copy is missed"; GroupDescription: "When to run:"; Check: not IsUpgrade
-Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked; Check: not IsUpgrade
 
 [Files]
 Source: "{#SrcDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs

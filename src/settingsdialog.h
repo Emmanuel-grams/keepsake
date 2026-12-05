@@ -2,9 +2,13 @@
 // keeps it safe, and how it looks. Every change counts at once; there is nothing to save.
 #pragma once
 #include <QHash>
+#include <QPointer>
+#include <QVector>
 #include <QStringList>
 #include <QWidget>
 #include <functional>
+
+#include "settingssearch.h"
 
 class History;
 class KeyField;
@@ -15,6 +19,10 @@ class QComboBox;
 class QLabel;
 class QListWidget;
 class QPushButton;
+class QScrollArea;
+class QTimer;
+class QVBoxLayout;
+class SearchField;
 class QStackedWidget;
 class ToggleSwitch;
 
@@ -36,6 +44,10 @@ public:
     void setUpBackups();        // a folder and a password for backups, then the first backup; off again if either is missing
     void refreshBackups();
     void setBackupProblem(const QString& why);  // the last backup failed: why; empty: it worked
+    void findSetting();         // Ctrl+F: to the field that finds a setting
+    bool endFinding();          // Esc: false if nothing was being looked for
+    bool searching() const { return searching_; }
+    QStringList found() const;  // the titles of the settings that fit what's typed, as shown (for the tests)
 
 signals:
     void changed();  // the window applies what it has to
@@ -55,6 +67,9 @@ signals:
 
 protected:
     void keyPressEvent(QKeyEvent* e) override;
+    void showEvent(QShowEvent* e) override;
+    bool eventFilter(QObject* o, QEvent* e) override;
+    bool focusNextPrevChild(bool next) override;
 
 private:
     QWidget* general();
@@ -84,6 +99,38 @@ private:
     void refreshKeys();
     void refreshPinKeys();  // the pinned items that have keys of their own (pinkeys.h)
     void setHello(bool on);
+    void refreshDesktop();  // whether there's an icon on the desktop (someone may have taken it away)
+
+    // finding a setting (settingsfind.cpp): what fits is shown with its own controls, borrowed from their pages while
+    // something is typed
+    struct Setting {
+        QPointer<QWidget> row;
+        QVBoxLayout* home;  // where it lives
+        int page;
+        QString group, title, text;  // as shown
+        QLabel *titleLabel, *textLabel;
+        QPointer<QWidget> target = {};  // where "go" shows it, if not the row itself (a door to a part of a page)
+        settingssearch::Words words = {};
+        QString titleShown = {}, textShown = {};
+        int score = 0;
+    };
+    struct Taken {
+        QPointer<QWidget> row;
+        QVBoxLayout* home;
+        int at;
+    };
+    void addSetting(QWidget* row, QVBoxLayout* home, const QString& group, const QString& title, const QString& text, QLabel* titleLabel,
+                    QLabel* textLabel);
+    void addDoor(int page, QWidget* target, const QString& title, const QString& text);  // a row that goes to a part of a page
+    void index();
+    void find(const QString& text);
+    void endSearch(bool back);
+    void fill(const QStringList& query);
+    void take(QWidget* row, QVBoxLayout* home, QVBoxLayout* to);
+    void giveBack();
+    void mark();
+    void go(QWidget* row, int page);
+    QList<QWidget*> reachable() const;
 
     History* history_;
     Host* host_;
@@ -118,4 +165,20 @@ private:
     QWidget* pinKeysBox_ = nullptr;
     QWidget* rulesBox_ = nullptr;
     QList<quint64> pinKeysShown_;
+    ToggleSwitch* desktop_ = nullptr;
+    QLabel* desktopText_ = nullptr;
+
+    SearchField* field_ = nullptr;
+    QScrollArea* results_ = nullptr;
+    QWidget* doors_ = nullptr;  // where the doors live while they aren't shown
+    QTimer* say_ = nullptr;
+    QString said_;
+    QVector<Setting> findable_;
+    QVector<Taken> taken_;
+    QVector<int> shown_;
+    QList<QPointer<QWidget>> blocks_;  // what's on the page of results, in order, for Tab
+    QStringList query_;
+    bool searching_ = false;
+    int before_ = 0;    // the page that was open before
+    int building_ = 0;  // the page being made
 };

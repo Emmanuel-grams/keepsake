@@ -12,6 +12,7 @@
 
 namespace {
 QHash<QString, QString> g_words;
+QHash<QString, QString> g_back;  // the other way round, made when first asked
 QString g_current = QStringLiteral("en");
 QString g_folder;
 QFile* g_missing = nullptr;  // EGCLIP_TX_MISSING: what was asked for and isn't there, for the translators
@@ -127,6 +128,7 @@ void set(const QString& id) {
         }
     if (chosen.isEmpty()) chosen = QStringLiteral("en");
     g_words.clear();
+    g_back.clear();
     g_current = chosen;
     if (chosen != u"en")
         for (const QString& f : filesFor(chosen)) load(f, &g_words);
@@ -141,6 +143,13 @@ void set(const QString& id) {
 }
 
 QString current() { return g_current; }
+
+QString english(const QString& shown) {
+    if (g_words.isEmpty()) return shown;
+    if (g_back.isEmpty())
+        for (auto it = g_words.cbegin(); it != g_words.cend(); ++it) g_back.insert(it.value(), it.key());
+    return g_back.value(shown, shown);
+}
 
 QLocale locale() {
     // dates and numbers as Windows says, unless Keepsake speaks another language than Windows does
