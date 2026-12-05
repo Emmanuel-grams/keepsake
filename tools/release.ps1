@@ -60,7 +60,10 @@ if ($NoPublish) {
     return
 }
 $files = @("releases\$setupName", "releases\$zipName", "releases\update.json", "releases\update.json.sig")
-$ghArgs = @("release", "create", $tag) + $files + @("--repo", $Repo, "--title", "Keepsake $version", "--notes", $(if ($Notes) { $Notes } else { "Keepsake $version" }))
+# the notes from a file: Windows PowerShell breaks an argument with quotation marks in it ("dark mode") into pieces
+$notesFile = Join-Path (Resolve-Path releases) "notes.md"
+[IO.File]::WriteAllText($notesFile, $(if ($Notes) { $Notes } else { "Keepsake $version" }), (New-Object Text.UTF8Encoding $false))
+$ghArgs = @("release", "create", $tag) + $files + @("--repo", $Repo, "--title", "Keepsake $version", "--notes-file", $notesFile)
 if ($Draft) { $ghArgs += "--draft" }
 & gh @ghArgs
 if ($LASTEXITCODE -ne 0) { throw "The release couldn't be published" }
