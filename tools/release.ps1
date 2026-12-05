@@ -17,7 +17,7 @@
 # The copies already installed find it only if they were built with the same address and key: the first version made
 # this way is installed by hand, and every later one comes by itself.
 param([Parameter(Mandatory = $true)][string]$Repo, [string]$Notes = "", [string]$Sign, [switch]$Draft, [switch]$NoPublish,
-    [string]$License = "GPL-3.0")
+    [string]$License = "GPL-3.0-only")
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)
 

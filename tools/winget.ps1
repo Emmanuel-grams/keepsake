@@ -18,7 +18,7 @@ if (-not $Version) { $Version = (Select-String CMakeLists.txt -Pattern 'VERSION 
 if (-not $Setup) { $Setup = "releases\Keepsake-Setup-$Version.exe" }
 if (-not (Test-Path $Setup)) { throw "There's no ${Setup}: build it first (.\build.ps1 -Installer)" }
 
-$id = "EG.Keepsake"
+$id = "$owner.Keepsake"  # as the owner's other packages: Emmanuel-grams.Downstream
 $schema = "1.10.0"
 # the installer's AppId (installer\Keepsake.iss), as Windows lists it under Apps
 $guid = (Select-String installer\Keepsake.iss -Pattern '#define AppGuid "(\{[0-9A-F-]+\})"').Matches[0].Groups[1].Value
@@ -27,7 +27,7 @@ $productCode = "${guid}_is1"
 $url = "https://github.com/$Repo/releases/download/v$Version/$(Split-Path $Setup -Leaf)"
 $sha = (Get-FileHash $Setup -Algorithm SHA256).Hash
 $date = (Get-Item $Setup).LastWriteTime.ToString("yyyy-MM-dd")
-$out = "releases\winget\manifests\e\EG\Keepsake\$Version"
+$out = "releases\winget\manifests\$($owner.Substring(0, 1).ToLower())\$owner\Keepsake\$Version"
 if (Test-Path $out) { Remove-Item -Recurse -Force $out }
 New-Item -ItemType Directory $out -Force | Out-Null
 
@@ -89,18 +89,19 @@ $locale = @(
     "PackageIdentifier: $id"
     "PackageVersion: $Version"
     "PackageLocale: en-US"
-    "Publisher: EG"
+    "Publisher: $owner"
     "PublisherUrl: https://github.com/$owner"
     "PublisherSupportUrl: https://github.com/$Repo/issues"
     "PrivacyUrl: https://github.com/$Repo/blob/HEAD/PRIVACY.md"
     "PackageName: Keepsake"
     "PackageUrl: https://github.com/$Repo"
     "License: $License"
+    "LicenseUrl: https://github.com/$Repo/blob/HEAD/LICENSE"
     "ShortDescription: Everything you copy, kept and encrypted on your PC."
     "Description: |-"
     "  Keepsake is a clipboard history for Windows. Press Win+Alt+V in any app, find what you copied, and press Enter"
     "  to paste it where you were. It keeps text, links, pictures, files and colours, copies text from the screen, and"
-    "  keeps everything encrypted on your PC: nothing is sent anywhere. What password managers mark as private is never"
+    "  keeps everything encrypted on your PC: nothing you copy is ever sent anywhere. What password managers mark as private is never"
     "  kept, and what looks like a password is hidden."
     "Moniker: keepsake"
     "Tags:"
