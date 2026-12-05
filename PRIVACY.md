@@ -1,6 +1,6 @@
 # Keepsake privacy statement
 
-*Keepsake 1.2. Last changed: December 2026.*
+*Keepsake 1.3. Last changed: December 2026.*
 
 Keepsake keeps what you copy on your PC, encrypted. It has no accounts, no ads, no analytics and no tracking. Nothing
 you copy is ever sent anywhere by Keepsake.

@@ -378,6 +378,11 @@ void SettingsPage::showEvent(QShowEvent* e) {
     refreshDesktop();
 }
 
+void SettingsPage::showDesktopIcon() {
+    if (desktop_) go(desktop_->parentWidget(), General);
+    else showPage(General);
+}
+
 void SettingsPage::refreshDesktop() {
     if (!desktop_) return;
     const QSignalBlocker b(desktop_);

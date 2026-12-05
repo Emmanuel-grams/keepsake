@@ -1014,14 +1014,12 @@ Changing and copying	Alterar e copiar
 Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	Escolha vários itens e depois Preencher um formulário: eles são colados um após o outro, com Tab entre eles.
 Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	Copie texto formatado como Markdown. JSON, codificação Base64 e URL, e recuo extra removido.
 Finding	Encontrar
-Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	Dê a um item um nome que a pesquisa encontre. Faça um item ser apagado em uma hora, amanhã ou depois de colado.
 Give any item a name that search finds.	Dê a qualquer item um nome que a pesquisa encontre.
 Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	Dê uma tecla a ela em Configurações › Teclas. Ela mostra seus nove itens mais recentes onde você digita: uma tecla numérica cola um, e digitar pesquisa.
 In an hour, tomorrow, or once it's pasted. The list says when each item goes.	Em uma hora, amanhã ou depois de colado. A lista mostra quando cada item sai.
 Keeping	Guardar
 Markdown, and more changes	Markdown, e mais alterações
 Names	Nomes
-Names, and erasing later	Nomes, e apagar mais tarde
 Open rules	Abrir as regras
 Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	Cole uma imagem como PNG, ou texto como arquivo .txt, em uma pasta, um e-mail ou uma caixa de envio.
 Pasting	Colar
@@ -1118,3 +1116,8 @@ Windows clipboard history, replace, take over	histórico da área de transferên
 wipe, exit, close, temporary	apagar, sair, fechar, temporário
 wipe, guesses, self-destruct	apagar, tentativas, autodestruição
 wipe, reset, delete all, factory reset	apagar, redefinir, apagar tudo, restaurar padrões de fábrica
+See more	Ver mais
+See what's new, with what came before	Ver as novidades, com as da versão anterior
+Settings › General puts Keepsake's icon on your desktop, or takes it away.	Configurações › Geral coloca o ícone do Keepsake na sua área de trabalho ou o remove.
+Show me	Mostrar
+Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo.	Digite uma palavra no topo das Configurações. Cada configuração que corresponde aparece em uma só página, pronta para mudar, mesmo com um erro de digitação.

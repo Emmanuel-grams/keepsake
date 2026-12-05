@@ -1248,7 +1248,9 @@ private slots:
         QVERIFY(WhatsNew::due());   // from a version that had no note
         settings().seenVersion = "1.1.0";
         QVERIFY(WhatsNew::due());
-        settings().seenVersion = "1.10.0";  // newer than 1.2.0, not older
+        settings().seenVersion = "1.2.0";  // the first version published
+        QVERIFY(WhatsNew::due());
+        settings().seenVersion = "1.10.0";  // newer than 1.3.0, not older
         QVERIFY(!WhatsNew::due());
         settings().seenVersion = "1.1.9";
         QVERIFY(WhatsNew::due());
@@ -1265,11 +1267,15 @@ private slots:
         for (QPushButton* b : page.findChildren<QPushButton*>())
             if (b->text() == "Open rules") b->click();
         QCOMPARE(tried.size(), 1);
-        QCOMPARE(tried.first().first().value<whatsnew::Try>(), whatsnew::Try::Rules);
+        QCOMPARE(tried.first().first().value<whatsnew::Try>(), whatsnew::Try::Rules);  // 1.2's, still there
+        for (QPushButton* b : page.findChildren<QPushButton*>())
+            if (b->text() == "Find a setting") b->click();
+        QCOMPARE(tried.size(), 2);
+        QCOMPARE(tried.last().first().value<whatsnew::Try>(), whatsnew::Try::FindSetting);
         QPushButton* all = nullptr;
         QPushButton* got = nullptr;
         for (QPushButton* b : w.findChildren<QPushButton*>())
-            if (b->text().startsWith("See all")) all = b;
+            if (b->text() == "See more") all = b;  // the card has all of 1.3; the page has 1.2 as well
         QVERIFY(all);
         all->click();
         QCOMPARE(more.size(), 1);

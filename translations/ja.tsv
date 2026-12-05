@@ -1014,14 +1014,12 @@ Changing and copying	変更とコピー
 Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	複数の項目を選んで「フォームに入力」を選ぶと、Tab をはさみながら順番に貼り付けます。
 Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	書式付きテキストを Markdown としてコピー。JSON、Base64 と URL のエンコード、余分なインデントの削除も。
 Finding	検索
-Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	項目に名前を付けると検索で見つかります。1 時間後、明日、貼り付けた後に項目を消去することもできます。
 Give any item a name that search finds.	どの項目にも、検索で見つかる名前を付けられます。
 Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	設定 › キー でキーを割り当ててください。入力中の場所に最新の 9 項目を表示します。数字キーで貼り付け、文字を入力すると検索します。
 In an hour, tomorrow, or once it's pasted. The list says when each item goes.	1 時間後、明日、または貼り付けた後。各項目がいつ消えるかはリストに表示されます。
 Keeping	保存
 Markdown, and more changes	Markdown など、さまざまな変換
 Names	名前
-Names, and erasing later	名前と、あとで消去
 Open rules	ルールを開く
 Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	画像は PNG、テキストは .txt ファイルとして、フォルダー、メール、アップロード欄に貼り付けられます。
 Pasting	貼り付け
@@ -1118,3 +1116,8 @@ Windows clipboard history, replace, take over	Windows のクリップボード�
 wipe, exit, close, temporary	消去, 終了, 閉じる, 一時的
 wipe, guesses, self-destruct	消去, 推測, 自己消去
 wipe, reset, delete all, factory reset	消去, リセット, すべて削除, 初期化
+See more	もっと見る
+See what's new, with what came before	新機能を見る（前のバージョンの分も含む）
+Settings › General puts Keepsake's icon on your desktop, or takes it away.	設定 › 全般 で、Keepsake のアイコンをデスクトップに置いたり、削除したりできます。
+Show me	表示する
+Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo.	設定の上部に言葉を入力すると、一致する設定がすべて 1 ページに表示され、その場で変更できます。入力ミスがあっても見つかります。

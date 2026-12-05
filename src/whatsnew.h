@@ -1,4 +1,4 @@
-// What's new: what VERSION brought, in two places.
+// What's new: what VERSION brought (and the version before it, on the page), in two places.
 //   WhatsNew      a small card above the history, once, after Keepsake was updated to a version that brings something
 //                 worth saying: its biggest few things, with "See all" and "Got it".
 //   WhatsNewPage  all of it, as a page like Settings', grouped by what people do; some things can be tried from there.
@@ -11,14 +11,14 @@ class QPushButton;
 class QScrollArea;
 
 namespace whatsnew {
-enum class Try { Nothing, Rules, Colour, Windows };  // what a row's button does: the window does it (MainWindow)
+enum class Try { Nothing, Rules, Colour, Windows, FindSetting, DesktopIcon };  // what a row's button does: the window does it (MainWindow)
 int count();  // how many new things VERSION has
 }  // namespace whatsnew
 
 class WhatsNew : public QWidget {
     Q_OBJECT
 public:
-    static constexpr const char* VERSION = "1.2.0";  // the version these notes are about
+    static constexpr const char* VERSION = "1.3.0";  // the version these notes are about
     explicit WhatsNew(QWidget* parent = nullptr);
     static bool due();   // updated from an older version, and not put away since
     static void seen();  // put away; also after a new install's welcome

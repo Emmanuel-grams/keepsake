@@ -1014,14 +1014,12 @@ Changing and copying	更改与复制
 Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	选择多个项目，然后选“填写表单”：它们会逐个粘贴，中间用 Tab 分隔。
 Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	将带格式的文本复制为 Markdown。还有 JSON、Base64 和 URL 编码，以及去除多余缩进。
 Finding	查找
-Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	给项目起一个搜索能找到的名字。可让项目在一小时后、明天或粘贴后清除。
 Give any item a name that search finds.	可以给任何项目起一个搜索能找到的名字。
 Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	请在“设置 › 快捷键”中为它设置快捷键。它会在你输入的位置显示最近的九个项目：按数字键即可粘贴其中一个，直接打字则开始搜索。
 In an hour, tomorrow, or once it's pasted. The list says when each item goes.	一小时后、明天或粘贴后。列表会显示每个项目何时清除。
 Keeping	保存
 Markdown, and more changes	Markdown 及更多转换
 Names	名称
-Names, and erasing later	名称与稍后清除
 Open rules	打开规则
 Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	将图片作为 PNG、文字作为 .txt 文件粘贴到文件夹、邮件或上传框中。
 Pasting	粘贴
@@ -1118,3 +1116,8 @@ Windows clipboard history, replace, take over	Windows 剪贴板历史记录, 替
 wipe, exit, close, temporary	清除, 退出, 关闭, 临时
 wipe, guesses, self-destruct	清除, 猜测, 自毁
 wipe, reset, delete all, factory reset	清除, 重置, 全部删除, 恢复出厂设置
+See more	查看更多
+See what's new, with what came before	查看新功能，以及上一版本的新功能
+Settings › General puts Keepsake's icon on your desktop, or takes it away.	在“设置 › 常规”中，可以将 Keepsake 的图标放到桌面上，或将其移除。
+Show me	带我去看
+Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo.	在设置顶部输入一个词，所有匹配的设置都会显示在同一页上，可直接更改，即使有错别字也能找到。

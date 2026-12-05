@@ -33,6 +33,17 @@ struct Group {
 
 // what's new in VERSION, by what people do with it
 QList<Group> groups() {
+    QList<Thing> settingsThings = {{"search", tx("Find a setting"),
+                                    tx("Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo."),
+                                    {}, Try::FindSetting, tx("Find a setting")}};
+    if (!portable())  // the portable one leaves nothing on the PC
+        settingsThings << Thing{"monitor", tx("Icon on the desktop"), tx("Settings › General puts Keepsake's icon on your desktop, or takes it away."), {},
+                                Try::DesktopIcon, tx("Show me")};
+    return {{tx("Settings"), settingsThings}};
+}
+
+// what the version before brought: on the page too, below
+QList<Group> before() {
     const QString quick = keymap::text(QStringLiteral("quick"));
     return {
         {tx("Pasting"),
@@ -63,15 +74,13 @@ QList<Group> groups() {
 
 // the card's few: what changes how people work, not the smaller touches
 QList<Thing> highlights() {
-    return {{"filter", tx("Rules for what you copy"), tx("Tag, hide or pin what comes from an app or a site, or never keep what matches a pattern.")},
-            {"eyedropper", tx("Pick a colour from the screen"), tx("A magnifier shows each pixel. Copy the colour as HEX, RGB or HSL.")},
-            {"form", tx("Fill in a form"), tx("Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.")},
-            {"rename", tx("Names, and erasing later"),
-             tx("Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.")}};
+    QList<Thing> few = groups().first().things;
+    for (Thing& t : few) t.action = Try::Nothing;
+    return few;
 }
 
-QString versionName() {  // "1.2": what people call it
-    const QVersionNumber v = QVersionNumber::fromString(QLatin1String(WhatsNew::VERSION));
+QString versionName(const char* version = WhatsNew::VERSION) {  // "1.3": what people call it
+    const QVersionNumber v = QVersionNumber::fromString(QLatin1String(version));
     return QStringLiteral("%1.%2").arg(v.majorVersion()).arg(v.minorVersion());
 }
 
@@ -166,8 +175,13 @@ void WhatsNew::refresh() {
     title_->setText(tx("New in Keepsake %1").arg(versionName()));
     setAccessibleName(title_->text());
     const int all = whatsnew::count();
-    more_->setText(tx("See all %1").arg(all));
-    more_->setAccessibleName(tx("See all %1 new things").arg(all));
+    if (all > rows_.size()) {
+        more_->setText(tx("See all %1").arg(all));
+        more_->setAccessibleName(tx("See all %1 new things").arg(all));
+    } else {  // the card says it all: the page has the version before as well
+        more_->setText(tx("See more"));
+        more_->setAccessibleName(tx("See what's new, with what came before"));
+    }
     const theme::Tokens& k = theme::t();
     const QList<Thing> few = highlights();
     for (int i = 0; i < rows_.size() && i < few.size(); ++i) {
@@ -229,7 +243,15 @@ void WhatsNewPage::refresh() {
     col->addLayout(hero);
     col->addSpacing(theme::S1);
 
-    for (const Group& g : groups()) {
+    QList<Group> all = groups();
+    const int newer = int(all.size());
+    all << before();
+    for (int gi = 0; gi < all.size(); ++gi) {
+        const Group& g = all[gi];
+        if (gi == newer) {  // the version before
+            col->addSpacing(theme::S6);
+            col->addWidget(theme::label(tx("New in Keepsake %1").arg(QStringLiteral("1.2")), theme::Type::Subtitle));
+        }
         col->addSpacing(theme::S2);
         col->addWidget(theme::label(g.name, theme::Type::Strong));
         auto* card = new Card;

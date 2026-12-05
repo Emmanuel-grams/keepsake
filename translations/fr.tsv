@@ -1014,14 +1014,12 @@ Changing and copying	Modifier et copier
 Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	Choisissez plusieurs éléments, puis Remplir un formulaire : ils sont collés l’un après l’autre, avec Tab entre eux.
 Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	Copiez du texte mis en forme en Markdown. JSON, encodage Base64 et URL, et retrait superflu supprimé.
 Finding	Trouver
-Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	Donnez à un élément un nom que la recherche trouve. Faites effacer un élément dans une heure, demain ou une fois collé.
 Give any item a name that search finds.	Donnez à n’importe quel élément un nom que la recherche trouve.
 Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	Donnez-lui une touche dans Paramètres › Touches. Elle affiche vos neuf éléments les plus récents là où vous tapez : une touche numérique en colle un, et taper lance une recherche.
 In an hour, tomorrow, or once it's pasted. The list says when each item goes.	Dans une heure, demain ou une fois collé. La liste indique quand chaque élément disparaît.
 Keeping	Conserver
 Markdown, and more changes	Markdown, et d’autres modifications
 Names	Noms
-Names, and erasing later	Des noms, et l’effacement plus tard
 Open rules	Ouvrir les règles
 Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	Collez une image en PNG, ou du texte en fichier .txt, dans un dossier, un e-mail ou une zone d’envoi.
 Pasting	Coller
@@ -1118,3 +1116,8 @@ Windows clipboard history, replace, take over	historique du presse-papiers de Wi
 wipe, exit, close, temporary	effacer, quitter, fermer, temporaire
 wipe, guesses, self-destruct	effacer, tentatives, autodestruction
 wipe, reset, delete all, factory reset	effacer, réinitialiser, tout supprimer, réinitialisation complète
+See more	En voir plus
+See what's new, with what came before	Voir les nouveautés, avec celles d’avant
+Settings › General puts Keepsake's icon on your desktop, or takes it away.	Paramètres › Général place l’icône de Keepsake sur votre bureau, ou la retire.
+Show me	Me montrer
+Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo.	Tapez un mot en haut des Paramètres. Chaque paramètre qui correspond s’affiche sur une seule page, prêt à être modifié, même avec une faute de frappe.

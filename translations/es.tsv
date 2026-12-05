@@ -1014,14 +1014,12 @@ Changing and copying	Cambiar y copiar
 Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	Elige varios elementos y luego Rellenar un formulario: se pegan uno tras otro, con Tab entre ellos.
 Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	Copia texto con formato como Markdown. JSON, codificación Base64 y URL, y sangría sobrante eliminada.
 Finding	Encontrar
-Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	Dale a un elemento un nombre que la búsqueda encuentre. Haz que un elemento se borre en una hora, mañana o una vez pegado.
 Give any item a name that search finds.	Dale a cualquier elemento un nombre que la búsqueda encuentre.
 Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	Dale una tecla en Configuración › Teclas. Muestra tus nueve elementos más recientes donde escribes: una tecla numérica pega uno, y al escribir buscas.
 In an hour, tomorrow, or once it's pasted. The list says when each item goes.	En una hora, mañana o una vez pegado. La lista indica cuándo se va cada elemento.
 Keeping	Guardar
 Markdown, and more changes	Markdown, y más cambios
 Names	Nombres
-Names, and erasing later	Nombres, y borrar más tarde
 Open rules	Abrir las reglas
 Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	Pega una imagen como PNG, o texto como archivo .txt, en una carpeta, un correo o un cuadro de subida.
 Pasting	Pegar
@@ -1118,3 +1116,8 @@ Windows clipboard history, replace, take over	historial del portapapeles de Wind
 wipe, exit, close, temporary	borrar, salir, cerrar, temporal
 wipe, guesses, self-destruct	borrar, intentos, autodestrucción
 wipe, reset, delete all, factory reset	borrar, restablecer, borrar todo, restablecer de fábrica
+See more	Ver más
+See what's new, with what came before	Ver las novedades, con las de la versión anterior
+Settings › General puts Keepsake's icon on your desktop, or takes it away.	Configuración › General pone el icono de Keepsake en tu escritorio o lo quita.
+Show me	Muéstramelo
+Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo.	Escribe una palabra arriba en Configuración. Cada ajuste que coincida aparece en una sola página, listo para cambiarlo, incluso con una errata.

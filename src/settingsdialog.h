@@ -45,6 +45,7 @@ public:
     void refreshBackups();
     void setBackupProblem(const QString& why);  // the last backup failed: why; empty: it worked
     void findSetting();         // Ctrl+F: to the field that finds a setting
+    void showDesktopIcon();     // General's "Icon on the desktop", lit up for a moment
     bool endFinding();          // Esc: false if nothing was being looked for
     bool searching() const { return searching_; }
     QStringList found() const;  // the titles of the settings that fit what's typed, as shown (for the tests)

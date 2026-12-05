@@ -1014,14 +1014,12 @@ Changing and copying	Ändern und kopieren
 Choose several items, then Fill in a form: they're pasted one after another, with Tab between them.	Wähle mehrere Einträge und dann „Formular ausfüllen“: Sie werden nacheinander eingefügt, mit Tab dazwischen.
 Copy formatted text as Markdown. JSON, Base64 and URL encoding, and extra indentation taken out.	Formatierten Text als Markdown kopieren. JSON, Base64- und URL-Kodierung, und überflüssige Einrückung entfernt.
 Finding	Finden
-Give an item a name that search finds. Have an item erased in an hour, tomorrow, or once it's pasted.	Gib einem Eintrag einen Namen, den die Suche findet. Lass einen Eintrag in einer Stunde, morgen oder nach dem Einfügen löschen.
 Give any item a name that search finds.	Gib jedem Eintrag einen Namen, den die Suche findet.
 Give it a key in Settings › Keys. It shows your nine newest items where you type: a number key pastes one, and typing searches.	Lege dafür in Einstellungen › Tasten eine Taste fest. Sie zeigt deine neun neuesten Einträge dort, wo du tippst: Eine Zahlentaste fügt einen ein, und Tippen sucht.
 In an hour, tomorrow, or once it's pasted. The list says when each item goes.	In einer Stunde, morgen oder nach dem Einfügen. Die Liste zeigt, wann jeder Eintrag verschwindet.
 Keeping	Aufbewahren
 Markdown, and more changes	Markdown und weitere Änderungen
 Names	Namen
-Names, and erasing later	Namen, und später löschen
 Open rules	Regeln öffnen
 Paste a picture as a PNG, or text as a .txt file, into a folder, a mail or an upload box.	Füge ein Bild als PNG oder Text als .txt-Datei in einen Ordner, eine Mail oder ein Upload-Feld ein.
 Pasting	Einfügen
@@ -1118,3 +1116,8 @@ Windows clipboard history, replace, take over	Windows-Zwischenablageverlauf, ers
 wipe, exit, close, temporary	löschen, beenden, schließen, vorübergehend
 wipe, guesses, self-destruct	löschen, Rateversuche, Selbstzerstörung
 wipe, reset, delete all, factory reset	löschen, zurücksetzen, alles löschen, Werkseinstellungen
+See more	Mehr ansehen
+See what's new, with what came before	Neuigkeiten ansehen, mit denen der Version davor
+Settings › General puts Keepsake's icon on your desktop, or takes it away.	Einstellungen › Allgemein legt das Symbol von Keepsake auf deinen Desktop oder entfernt es wieder.
+Show me	Zeig es mir
+Type a word at the top of Settings. Every setting that fits shows on one page, ready to change, even with a typo.	Gib oben in den Einstellungen ein Wort ein. Jede passende Einstellung erscheint auf einer Seite, bereit zum Ändern, auch mit einem Tippfehler.

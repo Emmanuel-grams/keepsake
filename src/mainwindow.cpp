@@ -166,6 +166,14 @@ MainWindow::MainWindow(History* history, Watcher* watcher, Host* host) : history
     connect(news_, &WhatsNewPage::tryIt, this, [this](whatsnew::Try what) {
         switch (what) {
         case whatsnew::Try::Rules: openSettings(SettingsPage::Kept); break;
+        case whatsnew::Try::FindSetting:
+            openSettings(SettingsPage::General);
+            settings_->findSetting();
+            break;
+        case whatsnew::Try::DesktopIcon:
+            openSettings(SettingsPage::General);
+            settings_->showDesktopIcon();
+            break;
         case whatsnew::Try::Colour:
             closeSettings();
             pickColor(From::Window);
@@ -2529,7 +2537,7 @@ void MainWindow::takeShots(const QString& folder, std::function<void()> done) {
                            }, true};
             if (update::enabled()) {  // a build that looks for new versions (a test build): a new one, found
                 update::Release r;
-                r.version = QStringLiteral("1.2.1");
+                r.version = QStringLiteral("1.3.1");
                 r.notes = QStringLiteral("The quick list opens on the screen you're working on.");
                 *shots << Shot{"update-offer-dark", [this, history, r] {
                     history();
