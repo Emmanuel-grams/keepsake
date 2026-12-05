@@ -31,14 +31,20 @@ $zipName = "Keepsake-$version-portable.zip"
 
 if (-not (Test-Path installer\update-key.txt)) { throw "No release key yet: make it once with .\tools\update-key.ps1 -New" }
 if (-not $NoPublish) {
+    # gh's answer, and whether it said yes. (What it says on stderr, such as "release not found", isn't an error here:
+    # with "Stop", Windows PowerShell would make it one.)
+    function Ask-Gh {
+        $ErrorActionPreference = "Continue"
+        $out = & gh @args 2>$null
+        return @{ Ok = $LASTEXITCODE -eq 0; Out = "$out".Trim() }
+    }
     if (-not (Get-Command gh -ErrorAction SilentlyContinue)) { throw "The GitHub CLI isn't installed (winget install GitHub.cli)" }
-    gh auth status 2>$null | Out-Null
-    if ($LASTEXITCODE -ne 0) { throw "Sign in to GitHub first: gh auth login" }
-    $visibility = gh repo view $Repo --json visibility --jq .visibility 2>$null
-    if ($LASTEXITCODE -ne 0) { throw "There's no repository $Repo (or no access to it)" }
+    if (-not (Ask-Gh auth status).Ok) { throw "Sign in to GitHub first: gh auth login" }
+    $repoView = Ask-Gh repo view $Repo --json visibility --jq .visibility
+    if (-not $repoView.Ok) { throw "There's no repository $Repo (or no access to it)" }
+    $visibility = $repoView.Out
     if ($visibility -ne "PUBLIC") { throw "$Repo is $($visibility.ToLower()): Keepsake can only download from a public one" }
-    gh release view $tag --repo $Repo 2>$null | Out-Null
-    if ($LASTEXITCODE -eq 0) { throw "$Repo has a release $tag already. Raise the version in CMakeLists.txt first." }
+    if ((Ask-Gh release view $tag --repo $Repo).Ok) { throw "$Repo has a release $tag already. Raise the version in CMakeLists.txt first." }
 }
 
 "Keepsake $version, looking for updates at $updateUrl"
